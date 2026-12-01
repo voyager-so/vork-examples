@@ -1,0 +1,506 @@
+{
+  "repository": "voyager-so/vork-examples",
+  "tag": "assets-v1",
+  "files": [
+    {
+      "file": "4k_ceres_fictional.jpg",
+      "sha256": "e4452a4f84830a30d7a9b8be1b59c5a568e0aae8ed6ba5ebb7be0c3f672e7553",
+      "bytes": 5345847
+    },
+    {
+      "file": "4k_eris_fictional.jpg",
+      "sha256": "682787869e69dfcf41ce5f4db2a9b54fb00bd7e28b97b7b61e6a0296956c1278",
+      "bytes": 3542916
+    },
+    {
+      "file": "4k_haumea_fictional.jpg",
+      "sha256": "1e039b82323030cda110eb21e47e38f46a4e9c46dc24eb545428eb0263c28292",
+      "bytes": 2731510
+    },
+    {
+      "file": "4k_makemake_fictional.jpg",
+      "sha256": "d94c950da2614aa643f88db24437d706c1e3975aa38f7943620141f14301625c",
+      "bytes": 3631372
+    },
+    {
+      "file": "7d41d8f334f144dda0ff784478ab0903.glb",
+      "sha256": "e0196a51f28bc8a638b27dc690b1ea8477b3f0dd07768976425430a959d956a7",
+      "bytes": 26248464
+    },
+    {
+      "file": "8k_saturn.jpg",
+      "sha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853",
+      "bytes": 1098204
+    },
+    {
+      "file": "8k_saturn_ring_alpha.png",
+      "sha256": "f1f826933c9ff87d64ecf0518d6256b8ed990b003722794f67e96e3d2b876ae4",
+      "bytes": 64790
+    },
+    {
+      "file": "8k_stars_milky_way.jpg",
+      "sha256": "1fd005ddd6d53364cc5106e0121b83fd3bca236b1503f6b51f5501d9d51eafaf",
+      "bytes": 1905513
+    },
+    {
+      "file": "acorns_3d_scan.glb",
+      "sha256": "7ce0ac624d3fa49405b8d5a3060b9802457213e358ca05e9205c19a56cf3c769",
+      "bytes": 32677808
+    },
+    {
+      "file": "armored_truck_bank_security.glb",
+      "sha256": "f51cb2fed8ed8c8b7239e65efac16dc68ede12a14d2f9452ca8ae17fffc81ee4",
+      "bytes": 16510820
+    },
+    {
+      "file": "bandana.jpg",
+      "sha256": "e6b3f1199080d9fd56ea126c8814175c5bb261d1a40ab9692f9ee5f7d307ddc2",
+      "bytes": 396807
+    },
+    {
+      "file": "bandana_mask.obj",
+      "sha256": "4da459e51ee7c5980d0bef2c725cebedf23bbc9bec173965837989c06c579c44",
+      "bytes": 70597
+    },
+    {
+      "file": "bandana_normal.png",
+      "sha256": "885e5c99aff227306d05d2d7a0a268f13fd16f346c52092acc017beea1fd1548",
+      "bytes": 2029200
+    },
+    {
+      "file": "base.obj",
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+      "bytes": 1749303
+    },
+    {
+      "file": "base_basic_pbr.glb",
+      "sha256": "10c1f404f08913929615602e18a270240c2366019dd633bd8e4b2630917699bf",
+      "bytes": 14520192
+    },
+    {
+      "file": "brown_eye.png",
+      "sha256": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+      "bytes": 610817
+    },
+    {
+      "file": "bunch_of_mushrooms.glb",
+      "sha256": "332a9a93deef81a34dec3372032c12042310cf6ff098907143c375842ad47f6e",
+      "bytes": 81251028
+    },
+    {
+      "file": "caucasian-male-young.target",
+      "sha256": "70e228ba7164737dae664454394536fc5935fa48d333c1a97d77e2dc6eacc5f5",
+      "bytes": 396479
+    },
+    {
+      "file": "cc0__apple_moss_bartramia_pomiformis.glb",
+      "sha256": "721a426a454ff437e863ae3109f70c1873977835eacccdaef48a4794ad9c4f0e",
+      "bytes": 134005632
+    },
+    {
+      "file": "cc0__rose_moss_rhodobryum_giganteum.glb",
+      "sha256": "d971f3fb29f60bb864b3249f3b55e506b359bd39608dbd71ac12c410cb168518",
+      "bytes": 185067448
+    },
+    {
+      "file": "culturalibre_bandana_mask.mhclo",
+      "sha256": "10383d1cd9182038fdf8340728c40c4598e24648f85a66d22cb18911fc600ee5",
+      "bytes": 49456
+    },
+    {
+      "file": "culturalibre_hero-heroine_hood_2.mhclo",
+      "sha256": "cf9634009125531fe2902eaa6881f00ba15b5c8d4c860171df3bec7b7dd45df2",
+      "bytes": 134755
+    },
+    {
+      "file": "culturalibre_motorcycle_helmet.mhclo",
+      "sha256": "ff52889238e6c8a266ad4ed40df4d82d653b70d66eb23ed6f1c96f5d0f99b390",
+      "bytes": 1520025
+    },
+    {
+      "file": "default.mhskel",
+      "sha256": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24",
+      "bytes": 117790
+    },
+    {
+      "file": "default_weights.mhw",
+      "sha256": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625",
+      "bytes": 897521
+    },
+    {
+      "file": "elvs_male_coveralls_1.mhclo",
+      "sha256": "485df177de375374b7a94f22426129e6cb8469c638439fab6d3bcf503fe932ca",
+      "bytes": 1085614
+    },
+    {
+      "file": "elvs_male_mechanics_coverall1a.obj",
+      "sha256": "e9520302fb3470cb8b37a90dc793da79603cb6aa627721cfd5a899bfbaebc97e",
+      "bytes": 2294696
+    },
+    {
+      "file": "fishing.glb",
+      "sha256": "dda7afc6ed41df085819be43eb759a41f08c39da0862260589fba6ccee2f6c97",
+      "bytes": 11396080
+    },
+    {
+      "file": "gloves_hand.obj",
+      "sha256": "a8b6fdd27ccb8f912dfe970ee59e7d19b242611aab9ba849f9ad074742c1a7b3",
+      "bytes": 191976
+    },
+    {
+      "file": "gymnopilus_junonius.glb",
+      "sha256": "60fd37bc45996a26d3ce0b84dc2955b7d230c945b89c8c9eee643b6a5de3cb11",
+      "bytes": 39980580
+    },
+    {
+      "file": "hero-heroine_hood_2.obj",
+      "sha256": "2c30751e224585f47af3fdee68fd9bbd8ae8d6b7efc8e2dd91d4ebcd3ad168e4",
+      "bytes": 157025
+    },
+    {
+      "file": "high-poly.mhclo",
+      "sha256": "b183cfe37120ab726f9b3f2ea6cd3a64c44ce7b4bd91a77c841cf70c04f83a0d",
+      "bytes": 72490
+    },
+    {
+      "file": "high-poly.obj",
+      "sha256": "da2493215b708a344c33dc72f2a9a5b8fa985dcc5a70ad3b208995cf871da8e1",
+      "bytes": 100882
+    },
+    {
+      "file": "honeybee-worker.glb",
+      "sha256": "d280f3e2d5a51749795e1e1e61b313e73977ee6ec0d6bd25ddc67ab705e38e47",
+      "bytes": 23248616
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99.zip",
+      "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+      "bytes": 142903898
+    },
+    {
+      "file": "isa_element_parts.txt",
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "bytes": 1142159
+    },
+    {
+      "file": "learning-to-walk-01.npz",
+      "sha256": "2596530e322b379b69d8b0f23d095b4082b46654f6f5f2e804c4a9fcad397302",
+      "bytes": 582373
+    },
+    {
+      "file": "learning-to-walk-02.npz",
+      "sha256": "6039affb88f5de5095cae4a966573d512a8773a9042f67c7144b8fd201b9c4c3",
+      "bytes": 582100
+    },
+    {
+      "file": "learning-to-walk-03.npz",
+      "sha256": "8a8b27d8ab58d2110cfd6d3b1f39bb65407efafa1999efd446aa37f44b5d7ec9",
+      "bytes": 565458
+    },
+    {
+      "file": "learning-to-walk-04.npz",
+      "sha256": "2e951650cbf4eab3474d9ec369041ecf23a60d4884e93b7021c0496d728b99f3",
+      "bytes": 578321
+    },
+    {
+      "file": "learning-to-walk-05.npz",
+      "sha256": "51a80eda435c4eb3ac4c7f570d3684e688acc0e6e71a8a9183ba56dda99cd379",
+      "bytes": 622657
+    },
+    {
+      "file": "learning-to-walk-06.npz",
+      "sha256": "b02edde158991c670aa3e043cb491c8282d98f94699970351d004b78e2542f7c",
+      "bytes": 621512
+    },
+    {
+      "file": "learning-to-walk-07.npz",
+      "sha256": "620eccee5fc2131a075ceba78d7ebe1996a971ef9bfafa27c5bc7d5e6ae76a9a",
+      "bytes": 852465
+    },
+    {
+      "file": "learning-to-walk-08.npz",
+      "sha256": "d95168a2e12583c351b86d42771cf486967eafe40797abc74eebb6ca3aa00695",
+      "bytes": 898140
+    },
+    {
+      "file": "learning-to-walk-09.npz",
+      "sha256": "cd1c623bbc32bbe1494002e015ab5d65ffadfce5b7f51f0c20643b64e7cade55",
+      "bytes": 898269
+    },
+    {
+      "file": "learning-to-walk-10.npz",
+      "sha256": "73d287379c0d55f630bdae27478c43e885dad78774736d5dd5b7e34adce1324e",
+      "bytes": 898514
+    },
+    {
+      "file": "learning-to-walk-11.npz",
+      "sha256": "1cf7867faed6a230820deffa26326c19b1f9ffc317de7d4df15e4b37a34ec945",
+      "bytes": 896515
+    },
+    {
+      "file": "learning-to-walk-12.npz",
+      "sha256": "76fc11aed34a5cde252ff05f3fb74a44a527b1a982f91e6f88bd3f2aa7fde71c",
+      "bytes": 518766
+    },
+    {
+      "file": "learning-to-walk-13.npz",
+      "sha256": "49ac471809964389ce93aaa104820f201ac5a498f7be7b67de6a43a01d27cd26",
+      "bytes": 946490
+    },
+    {
+      "file": "learning-to-walk-14.npz",
+      "sha256": "bb99fa817898d50a81c2593323910cd4501b9517f529b56ca17d28567ea09786",
+      "bytes": 948556
+    },
+    {
+      "file": "learning-to-walk-15.npz",
+      "sha256": "b0a0993cc10a6e447f48eecafb0a329eb85b0c91aef49c9c7fccfdcd4d6ff51a",
+      "bytes": 997001
+    },
+    {
+      "file": "learning-to-walk-16.npz",
+      "sha256": "64b856af2e6e28dea51ee93e81ecb0d2e33d634ff171537802bb7ae69972ca3b",
+      "bytes": 1006463
+    },
+    {
+      "file": "learning-to-walk-17.npz",
+      "sha256": "d92522b8344b43098c8fd5eb50a9e7289b6f71241794d2360ccb7060ece1732c",
+      "bytes": 1057646
+    },
+    {
+      "file": "learning-to-walk-18.npz",
+      "sha256": "7e54bdecdec59c90913f86a7a747554437508a5701fb357e4b119c6aafe3bee2",
+      "bytes": 1140702
+    },
+    {
+      "file": "learning-to-walk-19.npz",
+      "sha256": "bd8cb1e7498d7daff3c49b99052b85eed264ffe5dd24836cd628948710d85c42",
+      "bytes": 1237732
+    },
+    {
+      "file": "learning-to-walk-20.npz",
+      "sha256": "ef8fac66cdcfd41bfe9c06a0c136186ecc5935300a1b1f6d2fff7d46974c692d",
+      "bytes": 2230326
+    },
+    {
+      "file": "learning-to-walk-hip-150.json",
+      "sha256": "2ca3f2c512e1b9b3c7f7c51abb3b710330597be90df2598f2ffaa8757b76372c",
+      "bytes": 11360
+    },
+    {
+      "file": "learning-to-walk-hip-300.json",
+      "sha256": "e090a1d9336f0f45196cf52961dd49e8d212e12e0919a35684679e7fa09b2d26",
+      "bytes": 6324
+    },
+    {
+      "file": "learning-to-walk-stock.json",
+      "sha256": "184dde4d88e26fc731a9144629aad024b300d86ce24785f87d2c2dd5d68d37aa",
+      "bytes": 21643
+    },
+    {
+      "file": "LICENSE.ASSETS.md",
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
+      "bytes": 6962
+    },
+    {
+      "file": "male-young-averagemuscle-averageweight-maxheight.target",
+      "sha256": "3baacc70187410ebba2b62c56a53775266ab859b7844d47e658d36ee78493621",
+      "bytes": 420920
+    },
+    {
+      "file": "male_casualsuit03.mhclo",
+      "sha256": "ce796e4cc6ac312e0426d793ccc874d0d94c085e1c06764fe096ec8d59ae94c5",
+      "bytes": 170546
+    },
+    {
+      "file": "male_casualsuit03.obj",
+      "sha256": "c55e02caa1f04126606eee5ac704637e9d3461bd527f26ade65e01973dc7aabb",
+      "bytes": 200956
+    },
+    {
+      "file": "male_casualsuit03_diffuse.png",
+      "sha256": "d9079ed2e52d23e1ccce53ddc3d4397e48883729f9324c97c2737f4f79af5153",
+      "bytes": 3439064
+    },
+    {
+      "file": "male_casualsuit03_normal.png",
+      "sha256": "412c4610d3b2ea1cb04aa3c0715e747a7c9f61d865133b7d69f70eaa738cf99b",
+      "bytes": 9610278
+    },
+    {
+      "file": "male_casualsuit05.mhclo",
+      "sha256": "df41c9fba3da054e35b964706ad2f8d189e65cc00a45f4a34f65235946f647f0",
+      "bytes": 217422
+    },
+    {
+      "file": "male_casualsuit05.obj",
+      "sha256": "6069dd8b828591c16f74678c235387954775b815b5b77640d24fb7c9541b85c2",
+      "bytes": 261223
+    },
+    {
+      "file": "male_casualsuit05_diffuse.png",
+      "sha256": "d4345efe9332c23e9302f5a3bca8c895004be841b5ebea593c96189870e3852a",
+      "bytes": 3345738
+    },
+    {
+      "file": "male_casualsuit05_normal.png",
+      "sha256": "aec19a8fa1988aa178e7ead9f9c0b290fc441ed62ce47d5c4dd611a0037a796c",
+      "bytes": 9295328
+    },
+    {
+      "file": "mindfront_tactical_vest_male.mhclo",
+      "sha256": "f5673eeb6c5006f2f7aa8f0360ca6eb415199b520088dffd3e50568454440c60",
+      "bytes": 1363789
+    },
+    {
+      "file": "mmc-sport-coupe.glb",
+      "sha256": "a5edc284d09f27e9a8eb5d9f137cccc798f903bc19b91a461833c339df20277c",
+      "bytes": 39589716
+    },
+    {
+      "file": "moss_clump_3d_scan.glb",
+      "sha256": "8ec277927ed318969c3b4213b96edda2b4ae3c3288bf493cbc7d483bdce0095b",
+      "bytes": 73292328
+    },
+    {
+      "file": "mossy_forest_log_-_photogrammetry_scan.glb",
+      "sha256": "45040dab3ebcb14439254f27291e059347e750a34e32aedeb4508be19d1278a6",
+      "bytes": 249171116
+    },
+    {
+      "file": "mossy_stone_01__scan__mid_poly.glb",
+      "sha256": "762895bcc204199482d1e31a526d91c179294a16bd08cbc8e0d1c8e931d8c6d0",
+      "bytes": 54795636
+    },
+    {
+      "file": "mossy_tree_stump.glb",
+      "sha256": "73496d2e74414cac89a815b1b86f4ceb0d3b3b480cac2e85af402928943bab51",
+      "bytes": 39275860
+    },
+    {
+      "file": "mossy_wet_stone_1.glb",
+      "sha256": "a787cd043d093a90631e15d26eee06dd18e88707d26e42b1e11bca401bae33bb",
+      "bytes": 50843364
+    },
+    {
+      "file": "motorcyclehelmet.obj",
+      "sha256": "351d04c809cdccbf0815e04c16ed81e6260e56747d2eebef5fb251dee9db0fa8",
+      "bytes": 1936355
+    },
+    {
+      "file": "normals.png",
+      "sha256": "723c993b435f63cb00e33ea07542d9a2f435d320b660f17d94bbc00e1385f10a",
+      "bytes": 456590
+    },
+    {
+      "file": "old_mossy_pine_cone.glb",
+      "sha256": "c427873776731c73f6ac520b5dd8b7187ec90a990bbce28f4c49ba5f742a24fc",
+      "bytes": 60681976
+    },
+    {
+      "file": "overallstexture1.png",
+      "sha256": "82558dea6eb19ddff009584f03ce7a9d870161490663744eb18056337c732ab6",
+      "bytes": 371541
+    },
+    {
+      "file": "pine_cone_2.glb",
+      "sha256": "e8d7cedd407c3cde5af07d3dc648bc34dac3a1b4e23035a670d37d9cbdcfba92",
+      "bytes": 4233568
+    },
+    {
+      "file": "realistic_hd_california_fan_palm_1625.glb",
+      "sha256": "d41239ed87ebf641164611ab629a8b2d7c9223499bb2bcd1708ba6c58db1f956",
+      "bytes": 17329260
+    },
+    {
+      "file": "red_oak_acorn.glb",
+      "sha256": "cfe34be13061301259c8e988bb3ba076ccb1d8c74f2fd3a705ce24564f197764",
+      "bytes": 12038128
+    },
+    {
+      "file": "rowing.glb",
+      "sha256": "f5d6658b5e46c079f4240865dbe0eadd153a1d35df07f7dbcca135061053a5f4",
+      "bytes": 9336748
+    },
+    {
+      "file": "sail.glb",
+      "sha256": "23dc231ec22b30516d95abbc3e446105523c906279e0d02f2201fa02a7608466",
+      "bytes": 10348516
+    },
+    {
+      "file": "sf-carabus-auronitens-disc3d.glb",
+      "sha256": "9fab90b55ac4ed62ab8d21c447587546c5336068e20f829eed33674bd1b7808f",
+      "bytes": 20835508
+    },
+    {
+      "file": "sf-prismatic-jumping-spider-3d-model-free-rt699448.glb",
+      "sha256": "c83bd2150278871f36df9979b930f7f26ed2da5feaf6e6e1cf7e64ff4d67f158",
+      "bytes": 75350128
+    },
+    {
+      "file": "shoes03.mhclo",
+      "sha256": "5a388e18e6759db99bcc8c7d062a2b3bed02eecd32705731ba90063a6e35265b",
+      "bytes": 152873
+    },
+    {
+      "file": "shoes03.obj",
+      "sha256": "b03f46c0b5cdc38e4472e4747ba267f101e1e8ae88656180b1334986646108b2",
+      "bytes": 177420
+    },
+    {
+      "file": "shoes03_diffuse.png",
+      "sha256": "fe8216fbd0c34ecd3ac0e1a01970a4ccf844417be5fd1d72c527c9209256db93",
+      "bytes": 309009
+    },
+    {
+      "file": "shoes06.mhclo",
+      "sha256": "c39144d8d9073474fb00a098954e6c4d8cc68c95ff6404eb3a984dd7870be3fd",
+      "bytes": 110217
+    },
+    {
+      "file": "shoes06.obj",
+      "sha256": "5726aabac42ff489998d0a769545dea013961bbb71b9c6024d75170181a98818",
+      "bytes": 125457
+    },
+    {
+      "file": "shoes06_diffuse.png",
+      "sha256": "0be0432efcd3be47c8e6f0015acd7f685735190be6bb8533ceca60b56cc269d1",
+      "bytes": 1463398
+    },
+    {
+      "file": "Tactical_Vest.png",
+      "sha256": "103e3abc5fa017d55a375ef22a9ae03c56986f8b47970d613b1fdcf5fb568cdb",
+      "bytes": 23567530
+    },
+    {
+      "file": "tactical_vest_male.obj",
+      "sha256": "dd84a789d457c6b8f604c6f0ec367778a821739ba4f7f758ac153d3ca7465c3e",
+      "bytes": 1690130
+    },
+    {
+      "file": "Tactical_Vest_NRM.png",
+      "sha256": "76ece6999d54fdfb75ee915df5b16717245158d2085860ccbfdb0ddf3e11a63f",
+      "bytes": 23336624
+    },
+    {
+      "file": "toigo_gloves_short.mhclo",
+      "sha256": "cf06eb65ea34018b629a735c879930e5c41c06737b6fc6794dcd2bb1237b1659",
+      "bytes": 155651
+    },
+    {
+      "file": "universal-male-young-averagemuscle-maxweight.target",
+      "sha256": "3e77ff5a07a9b870db5226507e1cf8a295f0e09c109fb72142770f5f50427b5e",
+      "bytes": 155861
+    },
+    {
+      "file": "universal-male-young-maxmuscle-averageweight.target",
+      "sha256": "c171ff9cc95e96273beb3e3b1969a01988c2d4982ebc6fe04bf81cf72ee3b295",
+      "bytes": 147110
+    },
+    {
+      "file": "young_lightskinned_male_diffuse.png",
+      "sha256": "862a26e335e958b70534cb5f0d7c47ef30ab148a56c42b3e9da969cf76f12963",
+      "bytes": 3693828
+    }
+  ]
+}

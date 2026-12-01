@@ -1,0 +1,40 @@
+{
+  "title": "Miami chase",
+  "slug": "miami-chase",
+  "category": "stylized",
+  "tags": [
+    "pixel-art",
+    "pseudo-3d",
+    "compositor",
+    "sprite-atlas",
+    "procedural-art"
+  ],
+  "resolution": [1920, 1080],
+  "fps": 24,
+  "frames": 264,
+  "render": {
+    "scene": "generated/scene.json",
+    "profile": "std/final",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "backend": "Vulkan",
+      "mean_seconds_per_frame": 0.00382,
+      "frame_range": [0, 263]
+    }
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "frame_range": [72, 73],
+    "resolution": [1920, 1080],
+    "profile": "std/final",
+    "samples": 1,
+    "pipeline_cache": "empty",
+    "elapsed_seconds": 6.095,
+    "scene_install_seconds": 5.443,
+    "frame_loop_seconds": 0.315,
+    "warnings": []
+  },
+  "assets": []
+}

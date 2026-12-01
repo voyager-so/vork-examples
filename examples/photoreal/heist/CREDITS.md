@@ -1,0 +1,29 @@
+# Heist credits
+
+- Metal 027 by Lennart Demes (ambientCG). [Source](https://ambientcg.com/view?id=Metal027) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Painted Metal 002 by Lennart Demes (ambientCG). [Source](https://ambientcg.com/view?id=PaintedMetal002) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Tiled normal and roughness maps for the truck paint.
+- Asphalt 02 by Rob Tuytel. [Source](https://polyhaven.com/a/asphalt_02) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Darkened colour and adjusted roughness for wet asphalt.
+- Concrete Pavement by Charlotte Baglioni. [Source](https://polyhaven.com/a/concrete_pavement) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Fire Hydrant by Gonçalo Felício. [Source](https://polyhaven.com/a/fire_hydrant) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Hand Truck by Mutanzom3D. [Source](https://polyhaven.com/a/hand_truck) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Metal Trash Can by GurJas Studios. [Source](https://polyhaven.com/a/metal_trash_can) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Base mesh, shape targets and rig by MakeHuman team. [Source](https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.ASSETS.md) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Shaped and posed.
+- Bandana mask by culturalibre. [Source](https://static.makehumancommunity.org/assets/assetpacks/masks02.html) · [CC BY (version unspecified)](https://static.makehumancommunity.org/assets/assetpacks/masks02.html) · Modified: Fitted and posed.
+- Hero/heroine hood 2 by culturalibre. [Source](https://static.makehumancommunity.org/assets/assetpacks/masks01.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed; eye opening and material changed.
+- Motorcycle helmet by culturalibre. [Source](https://static.makehumancommunity.org/assets/assetpacks/hats02.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed; material changed.
+- Male coveralls 1 by Elvaerwyn. [Source](https://static.makehumancommunity.org/assets/assetpacks/suits03.html) · [CC BY (version unspecified)](https://static.makehumancommunity.org/assets/assetpacks/suits03.html) · Modified: Fitted and posed; wrinkle detail added and textures adjusted.
+- High-poly eyes and brown iris material by MakeHuman team. [Source](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed; eye texture darkened.
+- Male casual suit 03 by MakeHuman team. [Source](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed; wrinkles and normal map adjusted.
+- Male casual suit 05 by MakeHuman team. [Source](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed; wrinkles and normal map adjusted.
+- Tactical vest male by Mindfront. [Source](https://static.makehumancommunity.org/assets/assetpacks/equipment03.html) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · Modified: Fitted and posed; colour and normal maps adjusted and resized.
+- Shoes 03 by MakeHuman team. [Source](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed.
+- Shoes 06 by MakeHuman team. [Source](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed.
+- Young light-skinned male skin by MakeHuman team. [Source](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Short gloves by Margaret Toigo (MRT). [Source](https://static.makehumancommunity.org/assets/assetpacks/gloves01.html) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Fitted and posed; material changed.
+- Palm Bark by Charlotte Baglioni. [Source](https://polyhaven.com/a/palm_bark) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Armored Truck Bank Security by StlMaster (@patmateee). [Source](https://sketchfab.com/3d-models/armored-truck-bank-security-facd01ceae92485e9d460692b62cea6e) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · Modified: Scaled; lettering, rear door and trim hidden; body repainted and relabelled.
+- Realistic HD California fan palm (16/25) by PlantCatalog (@PlantCatalog). [Source](https://sketchfab.com/3d-models/realistic-hd-california-fan-palm-1625-4713907b63c0432599389b613e85d9e0) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · Modified: Crown placed on procedural trunks.
+- Street Lamp 01 by Josh Dean. [Source](https://polyhaven.com/a/street_lamp_01) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- The Sky Is On Fire by Greg Zaal, Rico Cilliers. [Source](https://polyhaven.com/a/the_sky_is_on_fire) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Rotated; four bright texels weighted down for lighting.
+- Utility Box 01 by James Ray Cock. [Source](https://polyhaven.com/a/utility_box_01) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- White Stucco by Amal Kumar. [Source](https://polyhaven.com/a/white_stucco) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: Colour downsampled and tinted.

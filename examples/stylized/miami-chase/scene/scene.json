@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "composition": {
+    "space": "2d",
+    "compositor": [
+      {
+        "name": "world",
+        "material": "world_mat"
+      },
+      "up_mat"
+    ]
+  },
+  "render": {
+    "background": "transparent"
+  },
+  "images": {
+    "sky": {
+      "file": "pix/sky.png"
+    },
+    "refl": {
+      "file": "pix/refl.png"
+    },
+    "atlas": {
+      "file": "pix/atlas.png"
+    }
+  },
+  "materials": {
+    "world_mat": {
+      "program": "world",
+      "inputs": {
+        "canvas": {
+          "channel": "color"
+        },
+        "sky": {
+          "image": "sky"
+        },
+        "refl": {
+          "image": "refl"
+        },
+        "atlas": {
+          "image": "atlas"
+        }
+      }
+    },
+    "up_mat": {
+      "program": {
+        "file": "up.slang"
+      },
+      "inputs": {
+        "world": {
+          "step": "world"
+        }
+      }
+    }
+  },
+  "nodes": [],
+  "animation": [],
+  "programs": {
+    "world": {
+      "file": "world.slang"
+    }
+  }
+}

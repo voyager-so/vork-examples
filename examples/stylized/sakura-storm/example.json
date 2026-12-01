@@ -1,0 +1,192 @@
+{
+  "title": "Sakura storm",
+  "slug": "sakura-storm",
+  "category": "stylized",
+  "tags": [
+    "cel shading",
+    "compute",
+    "instancing",
+    "compositing",
+    "landscape"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 384,
+  "render": {
+    "scene": "generated/scene.json",
+    "profile": "std/previs",
+    "samples": 8,
+    "denoise": false,
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "595.91.07",
+      "backend": "Vulkan",
+      "frame_range": [
+        0,
+        383
+      ],
+      "seconds_per_frame": 0.41171874999999997,
+      "elapsed_seconds": 187.0,
+      "setup_seconds": 28.9
+    }
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "frame_range": [
+      300,
+      301
+    ],
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/previs",
+    "samples": 4,
+    "denoise": false,
+    "pipeline_cache": "empty",
+    "elapsed_seconds": 109.01,
+    "scene_install_seconds": 98.244,
+    "frame_loop_seconds": 2.083,
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": [
+    {
+      "id": "jacaranda_tree_2k",
+      "file": "polyhaven/jacaranda_tree/jacaranda_tree_2k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/jacaranda_tree/jacaranda_tree_2k.gltf",
+      "sha256": "5c98732eae5a139f3883eca22766c7a523f37c2629cea1d74fd16e43cbf8a472",
+      "bytes": 9526,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "attribution": "Jacaranda Tree by Rob Tuytel, Rico Cilliers",
+      "modifications": "Trunk and limbs reduced to three levels of detail; fronds replaced with blossom cards"
+    },
+    {
+      "id": "jacaranda_tree",
+      "file": "polyhaven/jacaranda_tree/jacaranda_tree.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/jacaranda_tree/jacaranda_tree.bin",
+      "sha256": "4310d1e25db8ac63d6d345afc8154a1df7e85b301dfad228be66d85d6c52bbfc",
+      "bytes": 208307808,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "attribution": "Jacaranda Tree by Rob Tuytel, Rico Cilliers",
+      "modifications": "Trunk and limbs reduced to three levels of detail; fronds replaced with blossom cards"
+    },
+    {
+      "id": "jacaranda_tree_trunk_diff_2k",
+      "file": "polyhaven/jacaranda_tree/textures/jacaranda_tree_trunk_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/jacaranda_tree/jacaranda_tree_trunk_diff_2k.jpg",
+      "sha256": "d3ab4fd9f3d6237a4e7c3d2b7ac0fde9f34a8d09c3aee443c0a3e1a033ce7d96",
+      "bytes": 3397103,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "attribution": "Jacaranda Tree by Rob Tuytel, Rico Cilliers",
+      "modifications": "Trunk and limbs reduced to three levels of detail; fronds replaced with blossom cards"
+    },
+    {
+      "id": "periwinkle_plant_diff_2k",
+      "file": "polyhaven/periwinkle_plant/textures/periwinkle_plant_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/periwinkle_plant/periwinkle_plant_diff_2k.jpg",
+      "sha256": "015ae7b001fa72a2be9a4297590e30d9e29ec4d686ca1f19d8a313671ac3d137",
+      "bytes": 1025276,
+      "license": "CC0-1.0",
+      "creator": "Amal Kumar",
+      "source": "https://polyhaven.com/a/periwinkle_plant",
+      "attribution": "Periwinkle Plant by Amal Kumar",
+      "modifications": "Flower isolated and tiled into a blossom atlas; outline traced into the flying petal mesh"
+    },
+    {
+      "id": "grass_bermuda_01_2k",
+      "file": "polyhaven/grass_bermuda_01/grass_bermuda_01_2k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/grass_bermuda_01/grass_bermuda_01_2k.gltf",
+      "sha256": "52e20d25fc126ebb59e724b49baff7a38737d33ce2a245a39796647e8d0b9f34",
+      "bytes": 32912,
+      "license": "CC0-1.0",
+      "creator": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "attribution": "Grass Bermuda 01 by Rico Cilliers",
+      "modifications": "Four tufts extracted and tinted"
+    },
+    {
+      "id": "grass_bermuda_01",
+      "file": "polyhaven/grass_bermuda_01/grass_bermuda_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_bermuda_01/grass_bermuda_01.bin",
+      "sha256": "b98be48b43afb9d57f6c722d918a49996635064b829b16dc14ef4a48c0f04dae",
+      "bytes": 32260,
+      "license": "CC0-1.0",
+      "creator": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "attribution": "Grass Bermuda 01 by Rico Cilliers",
+      "modifications": "Four tufts extracted and tinted"
+    },
+    {
+      "id": "grass_bermuda_01_diff_2k",
+      "file": "polyhaven/grass_bermuda_01/textures/grass_bermuda_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/grass_bermuda_01/grass_bermuda_01_diff_2k.jpg",
+      "sha256": "30183c203739dee9812b70f21916fcdcd88719dcfe4fa3270d8ce208369ec933",
+      "bytes": 494673,
+      "license": "CC0-1.0",
+      "creator": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "attribution": "Grass Bermuda 01 by Rico Cilliers",
+      "modifications": "Four tufts extracted and tinted"
+    },
+    {
+      "id": "Terrain001_2K",
+      "file": "ambientcg/Terrain001_2K.exr",
+      "url": "https://acg-download.struffelproductions.com/file/ambientCG-Web/download/Terrain001_7okvgz2l/1%5EHeight%20Maps/Terrain001_2K.exr",
+      "sha256": "a13a5a758030de18909c603860bbd43fe71c220f3e1215c1a85db2b00a81f9fc",
+      "bytes": 16874731,
+      "license": "CC0-1.0",
+      "creator": "Lennart Demes (ambientCG)",
+      "source": "https://ambientcg.com/a/Terrain001",
+      "attribution": "Terrain 001 by Lennart Demes (ambientCG)",
+      "modifications": "Height map downsampled and meshed for a distant range"
+    },
+    {
+      "id": "Terrain002_2K",
+      "file": "ambientcg/Terrain002_2K.exr",
+      "url": "https://acg-download.struffelproductions.com/file/ambientCG-Web/download/Terrain002_409aap48/1%5EHeight%20Maps/Terrain002_2K.exr",
+      "sha256": "beb89455ba985b310e92812dc174e27a011098f0e8db76aad6424dca30dee893",
+      "bytes": 16868583,
+      "license": "CC0-1.0",
+      "creator": "Lennart Demes (ambientCG)",
+      "source": "https://ambientcg.com/a/Terrain002",
+      "attribution": "Terrain 002 by Lennart Demes (ambientCG)",
+      "modifications": "Height map downsampled and meshed for a distant range"
+    },
+    {
+      "id": "Terrain004_2K",
+      "file": "ambientcg/Terrain004_2K.exr",
+      "url": "https://acg-download.struffelproductions.com/file/ambientCG-Web/download/Terrain004_qi8fjr6y/1%5EHeight%20Maps/Terrain004_2K.exr",
+      "sha256": "7f3c4b987b6bfabf2de1b43854441bac4681420caa2ed9b4304b860e2875f0b8",
+      "bytes": 16816532,
+      "license": "CC0-1.0",
+      "creator": "Lennart Demes (ambientCG)",
+      "source": "https://ambientcg.com/a/Terrain004",
+      "attribution": "Terrain 004 by Lennart Demes (ambientCG)",
+      "modifications": "Height map meshed and smoothed along the flight line"
+    },
+    {
+      "id": "Terrain005_2K",
+      "file": "ambientcg/Terrain005_2K.exr",
+      "url": "https://acg-download.struffelproductions.com/file/ambientCG-Web/download/Terrain005_a8cvrpy6/1%5EHeight%20Maps/Terrain005_2K.exr",
+      "sha256": "ad4b0c36fe705c8a4ee161f996b7c3165104f4e728ffa0a860d1aaf1c667c1ff",
+      "bytes": 16814374,
+      "license": "CC0-1.0",
+      "creator": "Lennart Demes (ambientCG)",
+      "source": "https://ambientcg.com/a/Terrain005",
+      "attribution": "Terrain 005 by Lennart Demes (ambientCG)",
+      "modifications": "Height map downsampled and meshed for a distant range"
+    }
+  ]
+}

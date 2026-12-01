@@ -1,0 +1,393 @@
+[
+  {
+    "slug": "critter-cam",
+    "title": "Critter cam",
+    "category": "photoreal",
+    "tags": [
+      "fisheye",
+      "rolling-shutter",
+      "volumes",
+      "alpha-cut-foliage",
+      "displacement",
+      "hdri-sun",
+      "instancing"
+    ],
+    "poster": "examples/photoreal/critter-cam/media/poster.jpg"
+  },
+  {
+    "slug": "heist",
+    "title": "Heist",
+    "category": "photoreal",
+    "tags": [
+      "character-posing",
+      "instancing",
+      "hdri",
+      "depth-of-field",
+      "compositing"
+    ],
+    "poster": "examples/photoreal/heist/media/poster.jpg"
+  },
+  {
+    "slug": "macro-insects",
+    "title": "Macro insects",
+    "category": "photoreal",
+    "tags": [
+      "macro",
+      "rack-focus",
+      "hair",
+      "instancing",
+      "thin-film",
+      "compositor"
+    ],
+    "poster": "examples/photoreal/macro-insects/media/poster.jpg",
+    "clip": "examples/photoreal/macro-insects/media/clip.mp4",
+    "shots": [
+      {
+        "id": "spider",
+        "title": "Jumping spider",
+        "media": {
+          "poster": "examples/photoreal/macro-insects/media/spider.jpg"
+        }
+      },
+      {
+        "id": "bee",
+        "title": "Honey bee",
+        "media": {
+          "poster": "examples/photoreal/macro-insects/media/bee.jpg"
+        }
+      },
+      {
+        "id": "beetle",
+        "title": "Ground beetle",
+        "media": {
+          "poster": "examples/photoreal/macro-insects/media/beetle.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "macro-moss",
+    "title": "Macro moss",
+    "category": "photoreal",
+    "tags": [
+      "macro",
+      "depth-of-field",
+      "instancing",
+      "transmission",
+      "volumes",
+      "foliage"
+    ],
+    "poster": "examples/photoreal/macro-moss/media/poster.jpg"
+  },
+  {
+    "slug": "ocean",
+    "title": "Ocean",
+    "category": "photoreal",
+    "tags": [
+      "fft-ocean",
+      "displacement",
+      "volumes",
+      "foam",
+      "boat-motion",
+      "hdri-sun"
+    ],
+    "poster": "examples/photoreal/ocean/media/poster.jpg",
+    "shots": [
+      {
+        "id": "dawn",
+        "title": "Dawn mist",
+        "media": {
+          "poster": "examples/photoreal/ocean/media/dawn_f0060.jpg",
+          "clip": "examples/photoreal/ocean/media/ocean_dawn.mp4"
+        }
+      },
+      {
+        "id": "golden",
+        "title": "Golden swell",
+        "media": {
+          "poster": "examples/photoreal/ocean/media/poster.jpg",
+          "clip": "examples/photoreal/ocean/media/ocean_golden.mp4"
+        }
+      },
+      {
+        "id": "skim",
+        "title": "Sunset skim",
+        "media": {
+          "poster": "examples/photoreal/ocean/media/skim_f0070.jpg",
+          "clip": "examples/photoreal/ocean/media/ocean_skim.mp4"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "workshop-sunbeam",
+    "title": "Workshop sunbeam",
+    "category": "photoreal",
+    "tags": [
+      "volumes",
+      "alpha-cut-foliage",
+      "depth-of-field",
+      "light-linking",
+      "instancing"
+    ],
+    "poster": "examples/photoreal/workshop-sunbeam/media/poster.jpg"
+  },
+  {
+    "slug": "black-hole-transit",
+    "title": "Black-hole transit",
+    "category": "science",
+    "tags": [
+      "gravitational-lensing",
+      "authored-propagation",
+      "accretion-disk",
+      "compositor"
+    ],
+    "poster": "examples/science/black-hole-transit/media/poster.jpg"
+  },
+  {
+    "slug": "learning-to-walk",
+    "title": "Learning to walk",
+    "category": "science",
+    "tags": [
+      "simulation",
+      "skinning",
+      "transmittance",
+      "motion-blur",
+      "canvas"
+    ],
+    "poster": "examples/science/learning-to-walk/media/poster.png",
+    "clip": "examples/science/learning-to-walk/media/clip.mp4",
+    "shots": [
+      {
+        "id": "shot-01",
+        "title": "First attempt",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-01.jpg"
+        }
+      },
+      {
+        "id": "shot-02",
+        "title": "Attempt 02",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-02.jpg"
+        }
+      },
+      {
+        "id": "shot-03",
+        "title": "Attempt 03",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-03.jpg"
+        }
+      },
+      {
+        "id": "shot-04",
+        "title": "Attempt 04",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-04.jpg"
+        }
+      },
+      {
+        "id": "shot-05",
+        "title": "Attempt 05",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-05.jpg"
+        }
+      },
+      {
+        "id": "shot-06",
+        "title": "Attempt 06",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-06.jpg"
+        }
+      },
+      {
+        "id": "shot-07",
+        "title": "Finding balance",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-07.jpg"
+        }
+      },
+      {
+        "id": "shot-08",
+        "title": "Attempt 08",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-08.jpg"
+        }
+      },
+      {
+        "id": "shot-09",
+        "title": "Attempt 09",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-09.jpg"
+        }
+      },
+      {
+        "id": "shot-10",
+        "title": "Attempt 10",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-10.jpg"
+        }
+      },
+      {
+        "id": "shot-11",
+        "title": "Attempt 11",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-11.jpg"
+        }
+      },
+      {
+        "id": "shot-12",
+        "title": "Attempt 12",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-12.jpg"
+        }
+      },
+      {
+        "id": "shot-13",
+        "title": "Attempt 13",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-13.jpg"
+        }
+      },
+      {
+        "id": "shot-14",
+        "title": "Attempt 14",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-14.jpg"
+        }
+      },
+      {
+        "id": "shot-15",
+        "title": "Attempt 15",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-15.jpg"
+        }
+      },
+      {
+        "id": "shot-16",
+        "title": "Attempt 16",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-16.jpg"
+        }
+      },
+      {
+        "id": "shot-17",
+        "title": "Attempt 17",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-17.jpg"
+        }
+      },
+      {
+        "id": "shot-18",
+        "title": "Stock sprint",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-18.jpg"
+        }
+      },
+      {
+        "id": "shot-19",
+        "title": "Hip torque ×1.5",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-19.jpg"
+        }
+      },
+      {
+        "id": "shot-20",
+        "title": "Hip torque ×3",
+        "media": {
+          "poster": "examples/science/learning-to-walk/media/shot-20.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "mirage",
+    "title": "Mirage",
+    "category": "science",
+    "tags": [
+      "curved-propagation",
+      "refraction",
+      "hdri-sun",
+      "procedural-materials"
+    ],
+    "poster": "examples/science/mirage/media/poster.jpg",
+    "clip": "examples/science/mirage/media/clip.mp4"
+  },
+  {
+    "slug": "fable-characters",
+    "title": "Fable characters",
+    "category": "stylized",
+    "tags": [
+      "character animation",
+      "skinning",
+      "inverse kinematics",
+      "procedural modelling",
+      "OpenPBR"
+    ],
+    "poster": "examples/stylized/fable-characters/media/poster.png",
+    "clip": "examples/stylized/fable-characters/media/clip.mp4",
+    "shots": [
+      {
+        "id": "human",
+        "title": "Human",
+        "media": {
+          "poster": "examples/stylized/fable-characters/media/human.png"
+        }
+      },
+      {
+        "id": "alien",
+        "title": "Tripod alien",
+        "media": {
+          "poster": "examples/stylized/fable-characters/media/alien.png"
+        }
+      },
+      {
+        "id": "dragon",
+        "title": "Dragon",
+        "media": {
+          "poster": "examples/stylized/fable-characters/media/dragon.png"
+        }
+      },
+      {
+        "id": "robot",
+        "title": "Robot",
+        "media": {
+          "poster": "examples/stylized/fable-characters/media/robot.png"
+        }
+      },
+      {
+        "id": "beast",
+        "title": "Creature with a cape",
+        "media": {
+          "poster": "examples/stylized/fable-characters/media/beast.png"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "miami-chase",
+    "title": "Miami chase",
+    "category": "stylized",
+    "tags": [
+      "pixel-art",
+      "pseudo-3d",
+      "compositor",
+      "sprite-atlas",
+      "procedural-art"
+    ],
+    "poster": "examples/stylized/miami-chase/media/poster.png"
+  },
+  {
+    "slug": "sakura-storm",
+    "title": "Sakura storm",
+    "category": "stylized",
+    "tags": [
+      "cel shading",
+      "compute",
+      "instancing",
+      "compositing",
+      "landscape"
+    ],
+    "poster": "examples/stylized/sakura-storm/media/poster.jpg"
+  }
+]

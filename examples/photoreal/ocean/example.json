@@ -1,0 +1,221 @@
+{
+  "title": "Ocean",
+  "slug": "ocean",
+  "category": "photoreal",
+  "tags": [
+    "fft-ocean",
+    "displacement",
+    "volumes",
+    "foam",
+    "boat-motion",
+    "hdri-sun"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 288,
+  "render": {
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN"
+  },
+  "shots": [
+    {
+      "id": "dawn",
+      "title": "Dawn mist",
+      "frames": 108,
+      "media": {
+        "poster": "media/dawn_f0060.jpg",
+        "clip": "media/ocean_dawn.mp4"
+      },
+      "render": {
+        "scene": "generated/scene_dawn.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            107
+          ],
+          "median_seconds_per_frame": 208,
+          "seconds_per_frame_range": [
+            199,
+            234
+          ],
+          "median_scene_install_seconds": 8.5,
+          "median_cpu_bake_seconds": 17
+        }
+      }
+    },
+    {
+      "id": "golden",
+      "title": "Golden swell",
+      "frames": 96,
+      "media": {
+        "poster": "media/poster.jpg",
+        "clip": "media/ocean_golden.mp4"
+      },
+      "render": {
+        "scene": "generated/scene_golden.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            95
+          ],
+          "median_seconds_per_frame": 128,
+          "seconds_per_frame_range": [
+            117,
+            134
+          ],
+          "median_scene_install_seconds": 9.8,
+          "median_cpu_bake_seconds": 58
+        }
+      }
+    },
+    {
+      "id": "skim",
+      "title": "Sunset skim",
+      "frames": 84,
+      "media": {
+        "poster": "media/skim_f0070.jpg",
+        "clip": "media/ocean_skim.mp4"
+      },
+      "render": {
+        "scene": "generated/scene_skim.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            83
+          ],
+          "median_seconds_per_frame": 20.4,
+          "seconds_per_frame_range": [
+            18,
+            25
+          ],
+          "median_scene_install_seconds": 7.1,
+          "median_cpu_bake_seconds": 42
+        }
+      }
+    }
+  ],
+  "verification": {
+    "shot": "golden",
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "frame_range": [
+      0,
+      1
+    ],
+    "resolution": [
+      960,
+      540
+    ],
+    "profile": "std/path",
+    "samples": 8,
+    "seed": 7,
+    "denoise": "OIDN",
+    "elapsed_seconds": 454.8,
+    "render_command_seconds": [
+      250.42,
+      204.38
+    ],
+    "scene_install_seconds": [
+      246.633,
+      202.091
+    ],
+    "frame_seconds": [
+      1.14,
+      1.153
+    ],
+    "invalid_pixel_count": 0,
+    "warnings": []
+  },
+  "assets": [
+    {
+      "id": "hdri.qwantani_dawn_puresky",
+      "file": "hdri/qwantani_dawn_puresky/qwantani_dawn_puresky_8k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/qwantani_dawn_puresky_8k.hdr",
+      "sha256": "8021b6813d354cfbde2b8dabe3013dd859565d77d6edae9b5d590c4fab6e8614",
+      "bytes": 65647144,
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal, Jarod Guest",
+      "source": "https://polyhaven.com/a/qwantani_dawn_puresky",
+      "attribution": "\"Qwantani Dawn (Pure Sky)\" by Greg Zaal, Jarod Guest, Poly Haven, CC0 (credit optional)",
+      "modifications": "generated a lighting-weight map"
+    },
+    {
+      "id": "hdri.wasteland_clouds_puresky",
+      "file": "hdri/wasteland_clouds_puresky/wasteland_clouds_puresky_8k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/wasteland_clouds_puresky_8k.hdr",
+      "sha256": "7d5bcce385925f13cf306d2ab248157a0d42a3974257917fd4a9e35f89d80d61",
+      "bytes": 63706314,
+      "license": "CC0-1.0",
+      "creator": "Jarod Guest, Sergej Majboroda",
+      "source": "https://polyhaven.com/a/wasteland_clouds_puresky",
+      "attribution": "\"Wasteland Clouds (Pure Sky)\" by Jarod Guest, Sergej Majboroda, Poly Haven, CC0 (credit optional)",
+      "modifications": "isolated the sun with a lighting-weight map and narrowed the separate sun light"
+    },
+    {
+      "id": "hdri.industrial_sunset_02_puresky",
+      "file": "hdri/industrial_sunset_02_puresky/industrial_sunset_02_puresky_8k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/industrial_sunset_02_puresky_8k.hdr",
+      "sha256": "589f6151b04a4641e88cf485cf6dca68e2adc35031217f77af17219c543ebfbb",
+      "bytes": 58269340,
+      "license": "CC0-1.0",
+      "creator": "Jarod Guest, Sergej Majboroda",
+      "source": "https://polyhaven.com/a/industrial_sunset_02_puresky",
+      "attribution": "\"Industrial Sunset 02 (Pure Sky)\" by Jarod Guest, Sergej Majboroda, Poly Haven, CC0 (credit optional)",
+      "modifications": "isolated the sun with a lighting-weight map and narrowed the separate sun light"
+    },
+    {
+      "id": "fal.rodin.rowing",
+      "file": "boats/rowing.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/rowing.glb",
+      "sha256": "f5d6658b5e46c079f4240865dbe0eadd153a1d35df07f7dbcca135061053a5f4",
+      "bytes": 9336748,
+      "license": "fal-generated",
+      "creator": "Nullframe",
+      "source": "https://fal.ai/models/fal-ai/hyper3d/rodin",
+      "terms_url": "https://fal.ai/legal/terms-of-service",
+      "attribution": "Rowing boat by Nullframe, generated with FLUX.1 [dev] and Hyper3D Rodin through fal",
+      "modifications": "flattened transforms, rescaled and added a wet hull material"
+    },
+    {
+      "id": "fal.rodin.fishing",
+      "file": "boats/fishing.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/fishing.glb",
+      "sha256": "dda7afc6ed41df085819be43eb759a41f08c39da0862260589fba6ccee2f6c97",
+      "bytes": 11396080,
+      "license": "fal-generated",
+      "creator": "Nullframe",
+      "source": "https://fal.ai/models/fal-ai/hyper3d/rodin",
+      "terms_url": "https://fal.ai/legal/terms-of-service",
+      "attribution": "Fishing boat by Nullframe, generated with FLUX.1 [dev] and Hyper3D Rodin through fal",
+      "modifications": "flattened transforms, rescaled and added a wet hull material"
+    },
+    {
+      "id": "fal.rodin.sail",
+      "file": "boats/sail.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/sail.glb",
+      "sha256": "23dc231ec22b30516d95abbc3e446105523c906279e0d02f2201fa02a7608466",
+      "bytes": 10348516,
+      "license": "fal-generated",
+      "creator": "Nullframe",
+      "source": "https://fal.ai/models/fal-ai/hyper3d/rodin",
+      "terms_url": "https://fal.ai/legal/terms-of-service",
+      "attribution": "Sailboat by Nullframe, generated with FLUX.1 [dev] and Hyper3D Rodin through fal",
+      "modifications": "flattened transforms, rescaled and added wet hull and translucent sail materials"
+    }
+  ]
+}

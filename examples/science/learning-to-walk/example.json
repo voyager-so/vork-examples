@@ -1,0 +1,503 @@
+{
+  "title": "Learning to walk",
+  "slug": "learning-to-walk",
+  "category": "science",
+  "tags": [
+    "simulation",
+    "skinning",
+    "transmittance",
+    "motion-blur",
+    "canvas"
+  ],
+  "resolution": [
+    640,
+    360
+  ],
+  "fps": 30,
+  "frames": 1002,
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "render": {
+    "scene": "generated/shot-19-world.json",
+    "profile": "std/path",
+    "samples": 32,
+    "seed": 0,
+    "denoise": "GPU",
+    "shutter_frames": 0.4,
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "backend": "Vulkan",
+      "mean_seconds_per_frame": 0.459,
+      "frame_range": [
+        0,
+        1001
+      ]
+    }
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "shot": "shot-19",
+    "frame_range": [
+      0,
+      1
+    ],
+    "resolution": [
+      640,
+      360
+    ],
+    "profile": "std/path",
+    "samples": 8,
+    "denoise": "GPU",
+    "pipeline_cache": "empty",
+    "elapsed_seconds": 58.29,
+    "world_elapsed_seconds": 57.42,
+    "scene_install_seconds": 56.284,
+    "frame_loop_seconds": 0.241,
+    "canvas_elapsed_seconds": 0.87,
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "shots": [
+    {
+      "id": "shot-01",
+      "title": "First attempt",
+      "frames": 36,
+      "render": {
+        "scene": "generated/shot-01-world.json"
+      },
+      "media": {
+        "poster": "media/shot-01.jpg"
+      }
+    },
+    {
+      "id": "shot-02",
+      "title": "Attempt 02",
+      "frames": 34,
+      "render": {
+        "scene": "generated/shot-02-world.json"
+      },
+      "media": {
+        "poster": "media/shot-02.jpg"
+      }
+    },
+    {
+      "id": "shot-03",
+      "title": "Attempt 03",
+      "frames": 45,
+      "render": {
+        "scene": "generated/shot-03-world.json"
+      },
+      "media": {
+        "poster": "media/shot-03.jpg"
+      }
+    },
+    {
+      "id": "shot-04",
+      "title": "Attempt 04",
+      "frames": 48,
+      "render": {
+        "scene": "generated/shot-04-world.json"
+      },
+      "media": {
+        "poster": "media/shot-04.jpg"
+      }
+    },
+    {
+      "id": "shot-05",
+      "title": "Attempt 05",
+      "frames": 57,
+      "render": {
+        "scene": "generated/shot-05-world.json"
+      },
+      "media": {
+        "poster": "media/shot-05.jpg"
+      }
+    },
+    {
+      "id": "shot-06",
+      "title": "Attempt 06",
+      "frames": 60,
+      "render": {
+        "scene": "generated/shot-06-world.json"
+      },
+      "media": {
+        "poster": "media/shot-06.jpg"
+      }
+    },
+    {
+      "id": "shot-07",
+      "title": "Finding balance",
+      "frames": 78,
+      "render": {
+        "scene": "generated/shot-07-world.json"
+      },
+      "media": {
+        "poster": "media/shot-07.jpg"
+      }
+    },
+    {
+      "id": "shot-08",
+      "title": "Attempt 08",
+      "frames": 39,
+      "render": {
+        "scene": "generated/shot-08-world.json"
+      },
+      "media": {
+        "poster": "media/shot-08.jpg"
+      }
+    },
+    {
+      "id": "shot-09",
+      "title": "Attempt 09",
+      "frames": 42,
+      "render": {
+        "scene": "generated/shot-09-world.json"
+      },
+      "media": {
+        "poster": "media/shot-09.jpg"
+      }
+    },
+    {
+      "id": "shot-10",
+      "title": "Attempt 10",
+      "frames": 42,
+      "render": {
+        "scene": "generated/shot-10-world.json"
+      },
+      "media": {
+        "poster": "media/shot-10.jpg"
+      }
+    },
+    {
+      "id": "shot-11",
+      "title": "Attempt 11",
+      "frames": 40,
+      "render": {
+        "scene": "generated/shot-11-world.json"
+      },
+      "media": {
+        "poster": "media/shot-11.jpg"
+      }
+    },
+    {
+      "id": "shot-12",
+      "title": "Attempt 12",
+      "frames": 36,
+      "render": {
+        "scene": "generated/shot-12-world.json"
+      },
+      "media": {
+        "poster": "media/shot-12.jpg"
+      }
+    },
+    {
+      "id": "shot-13",
+      "title": "Attempt 13",
+      "frames": 39,
+      "render": {
+        "scene": "generated/shot-13-world.json"
+      },
+      "media": {
+        "poster": "media/shot-13.jpg"
+      }
+    },
+    {
+      "id": "shot-14",
+      "title": "Attempt 14",
+      "frames": 39,
+      "render": {
+        "scene": "generated/shot-14-world.json"
+      },
+      "media": {
+        "poster": "media/shot-14.jpg"
+      }
+    },
+    {
+      "id": "shot-15",
+      "title": "Attempt 15",
+      "frames": 42,
+      "render": {
+        "scene": "generated/shot-15-world.json"
+      },
+      "media": {
+        "poster": "media/shot-15.jpg"
+      }
+    },
+    {
+      "id": "shot-16",
+      "title": "Attempt 16",
+      "frames": 43,
+      "render": {
+        "scene": "generated/shot-16-world.json"
+      },
+      "media": {
+        "poster": "media/shot-16.jpg"
+      }
+    },
+    {
+      "id": "shot-17",
+      "title": "Attempt 17",
+      "frames": 42,
+      "render": {
+        "scene": "generated/shot-17-world.json"
+      },
+      "media": {
+        "poster": "media/shot-17.jpg"
+      }
+    },
+    {
+      "id": "shot-18",
+      "title": "Stock sprint",
+      "frames": 64,
+      "render": {
+        "scene": "generated/shot-18-world.json"
+      },
+      "media": {
+        "poster": "media/shot-18.jpg"
+      }
+    },
+    {
+      "id": "shot-19",
+      "title": "Hip torque ×1.5",
+      "frames": 100,
+      "render": {
+        "scene": "generated/shot-19-world.json"
+      },
+      "media": {
+        "poster": "media/shot-19.jpg"
+      }
+    },
+    {
+      "id": "shot-20",
+      "title": "Hip torque ×3",
+      "frames": 76,
+      "render": {
+        "scene": "generated/shot-20-world.json"
+      },
+      "media": {
+        "poster": "media/shot-20.jpg"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "isa_element_parts",
+      "file": "bodyparts3d/isa_element_parts.txt",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/isa_element_parts.txt",
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "bytes": 1142159,
+      "license": "CC-BY-4.0",
+      "creator": "The Database Center for Life Science",
+      "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": "selected skeletal elements and the outer skin surface fitted to the humanoid and weighted to its joints"
+    },
+    {
+      "id": "isa_bp3d_4.0_obj_99",
+      "file": "bodyparts3d/isa_BP3D_4.0_obj_99.zip",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/isa_BP3D_4.0_obj_99.zip",
+      "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+      "bytes": 142903898,
+      "license": "CC-BY-4.0",
+      "creator": "The Database Center for Life Science",
+      "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": "selected skeletal elements and the outer skin surface fitted to the humanoid and weighted to its joints",
+      "unpack_to": "bodyparts3d/meshes"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "poses-01",
+      "file": "rollouts/01.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-01.npz",
+      "sha256": "2596530e322b379b69d8b0f23d095b4082b46654f6f5f2e804c4a9fcad397302",
+      "bytes": 582373
+    },
+    {
+      "id": "poses-02",
+      "file": "rollouts/02.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-02.npz",
+      "sha256": "6039affb88f5de5095cae4a966573d512a8773a9042f67c7144b8fd201b9c4c3",
+      "bytes": 582100
+    },
+    {
+      "id": "poses-03",
+      "file": "rollouts/03.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-03.npz",
+      "sha256": "8a8b27d8ab58d2110cfd6d3b1f39bb65407efafa1999efd446aa37f44b5d7ec9",
+      "bytes": 565458
+    },
+    {
+      "id": "poses-04",
+      "file": "rollouts/04.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-04.npz",
+      "sha256": "2e951650cbf4eab3474d9ec369041ecf23a60d4884e93b7021c0496d728b99f3",
+      "bytes": 578321
+    },
+    {
+      "id": "poses-05",
+      "file": "rollouts/05.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-05.npz",
+      "sha256": "51a80eda435c4eb3ac4c7f570d3684e688acc0e6e71a8a9183ba56dda99cd379",
+      "bytes": 622657
+    },
+    {
+      "id": "poses-06",
+      "file": "rollouts/06.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-06.npz",
+      "sha256": "b02edde158991c670aa3e043cb491c8282d98f94699970351d004b78e2542f7c",
+      "bytes": 621512
+    },
+    {
+      "id": "poses-07",
+      "file": "rollouts/07.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-07.npz",
+      "sha256": "620eccee5fc2131a075ceba78d7ebe1996a971ef9bfafa27c5bc7d5e6ae76a9a",
+      "bytes": 852465
+    },
+    {
+      "id": "poses-08",
+      "file": "rollouts/08.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-08.npz",
+      "sha256": "d95168a2e12583c351b86d42771cf486967eafe40797abc74eebb6ca3aa00695",
+      "bytes": 898140
+    },
+    {
+      "id": "poses-09",
+      "file": "rollouts/09.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-09.npz",
+      "sha256": "cd1c623bbc32bbe1494002e015ab5d65ffadfce5b7f51f0c20643b64e7cade55",
+      "bytes": 898269
+    },
+    {
+      "id": "poses-10",
+      "file": "rollouts/10.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-10.npz",
+      "sha256": "73d287379c0d55f630bdae27478c43e885dad78774736d5dd5b7e34adce1324e",
+      "bytes": 898514
+    },
+    {
+      "id": "poses-11",
+      "file": "rollouts/11.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-11.npz",
+      "sha256": "1cf7867faed6a230820deffa26326c19b1f9ffc317de7d4df15e4b37a34ec945",
+      "bytes": 896515
+    },
+    {
+      "id": "poses-12",
+      "file": "rollouts/12.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-12.npz",
+      "sha256": "76fc11aed34a5cde252ff05f3fb74a44a527b1a982f91e6f88bd3f2aa7fde71c",
+      "bytes": 518766
+    },
+    {
+      "id": "poses-13",
+      "file": "rollouts/13.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-13.npz",
+      "sha256": "49ac471809964389ce93aaa104820f201ac5a498f7be7b67de6a43a01d27cd26",
+      "bytes": 946490
+    },
+    {
+      "id": "poses-14",
+      "file": "rollouts/14.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-14.npz",
+      "sha256": "bb99fa817898d50a81c2593323910cd4501b9517f529b56ca17d28567ea09786",
+      "bytes": 948556
+    },
+    {
+      "id": "poses-15",
+      "file": "rollouts/15.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-15.npz",
+      "sha256": "b0a0993cc10a6e447f48eecafb0a329eb85b0c91aef49c9c7fccfdcd4d6ff51a",
+      "bytes": 997001
+    },
+    {
+      "id": "poses-16",
+      "file": "rollouts/16.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-16.npz",
+      "sha256": "64b856af2e6e28dea51ee93e81ecb0d2e33d634ff171537802bb7ae69972ca3b",
+      "bytes": 1006463
+    },
+    {
+      "id": "poses-17",
+      "file": "rollouts/17.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-17.npz",
+      "sha256": "d92522b8344b43098c8fd5eb50a9e7289b6f71241794d2360ccb7060ece1732c",
+      "bytes": 1057646
+    },
+    {
+      "id": "poses-18",
+      "file": "rollouts/18.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-18.npz",
+      "sha256": "7e54bdecdec59c90913f86a7a747554437508a5701fb357e4b119c6aafe3bee2",
+      "bytes": 1140702
+    },
+    {
+      "id": "poses-19",
+      "file": "rollouts/19.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-19.npz",
+      "sha256": "bd8cb1e7498d7daff3c49b99052b85eed264ffe5dd24836cd628948710d85c42",
+      "bytes": 1237732
+    },
+    {
+      "id": "poses-20",
+      "file": "rollouts/20.npz",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-20.npz",
+      "sha256": "ef8fac66cdcfd41bfe9c06a0c136186ecc5935300a1b1f6d2fff7d46974c692d",
+      "bytes": 2230326
+    },
+    {
+      "id": "metrics-stock",
+      "file": "metrics/stock.json",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-stock.json",
+      "sha256": "184dde4d88e26fc731a9144629aad024b300d86ce24785f87d2c2dd5d68d37aa",
+      "bytes": 21643
+    },
+    {
+      "id": "metrics-hip-150",
+      "file": "metrics/hip-150.json",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-hip-150.json",
+      "sha256": "2ca3f2c512e1b9b3c7f7c51abb3b710330597be90df2598f2ffaa8757b76372c",
+      "bytes": 11360
+    },
+    {
+      "id": "metrics-hip-300",
+      "file": "metrics/hip-300.json",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/learning-to-walk-hip-300.json",
+      "sha256": "e090a1d9336f0f45196cf52961dd49e8d212e12e0919a35684679e7fa09b2d26",
+      "bytes": 6324
+    },
+    {
+      "id": "humanoid_mjx",
+      "file": "humanoid_mjx.xml",
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco/3.3.2/mjx/mujoco/mjx/test_data/humanoid/humanoid.xml",
+      "sha256": "aeed40b690aca4fadb2e969d467e28ac478d42e565e1163a23eb91e6b3821700",
+      "bytes": 11271
+    },
+    {
+      "id": "jetbrainsmono-regular",
+      "file": "fonts/JetBrainsMono-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/v2.304/fonts/ttf/JetBrainsMono-Regular.ttf",
+      "sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "bytes": 273900
+    },
+    {
+      "id": "jetbrainsmono-medium",
+      "file": "fonts/JetBrainsMono-Medium.ttf",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/v2.304/fonts/ttf/JetBrainsMono-Medium.ttf",
+      "sha256": "31c92d01a8a08528b718a43addf0ad3df0af2ca4b7b3290a452f70f358e14d3d",
+      "bytes": 273860
+    },
+    {
+      "id": "ofl",
+      "file": "fonts/OFL.txt",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/v2.304/OFL.txt",
+      "sha256": "30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad",
+      "bytes": 4399
+    }
+  ]
+}

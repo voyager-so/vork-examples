@@ -1,0 +1,162 @@
+{
+  "title": "Fable characters",
+  "slug": "fable-characters",
+  "category": "stylized",
+  "tags": [
+    "character animation",
+    "skinning",
+    "inverse kinematics",
+    "procedural modelling",
+    "OpenPBR"
+  ],
+  "resolution": [
+    960,
+    540
+  ],
+  "fps": 30,
+  "frames": 450,
+  "render": {
+    "profile": "std/final",
+    "samples": 8,
+    "denoise": "GPU OIDN"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "human",
+      "title": "Human",
+      "frames": 90,
+      "media": {
+        "poster": "media/human.png"
+      },
+      "render": {
+        "scene": "generated/human.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            89
+          ],
+          "seconds_per_frame": 0.076,
+          "elapsed_seconds": 9.25
+        }
+      }
+    },
+    {
+      "id": "alien",
+      "title": "Tripod alien",
+      "frames": 90,
+      "media": {
+        "poster": "media/alien.png"
+      },
+      "render": {
+        "scene": "generated/alien.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            89
+          ],
+          "seconds_per_frame": 0.2055,
+          "elapsed_seconds": 21.06
+        }
+      }
+    },
+    {
+      "id": "dragon",
+      "title": "Dragon",
+      "frames": 90,
+      "media": {
+        "poster": "media/dragon.png"
+      },
+      "render": {
+        "scene": "generated/dragon.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            89
+          ],
+          "seconds_per_frame": 0.1043,
+          "elapsed_seconds": 12.16
+        }
+      }
+    },
+    {
+      "id": "robot",
+      "title": "Robot",
+      "frames": 90,
+      "media": {
+        "poster": "media/robot.png"
+      },
+      "render": {
+        "scene": "generated/robot.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            89
+          ],
+          "seconds_per_frame": 0.07,
+          "elapsed_seconds": 8.6
+        }
+      }
+    },
+    {
+      "id": "beast",
+      "title": "Creature with a cape",
+      "frames": 90,
+      "media": {
+        "poster": "media/beast.png"
+      },
+      "render": {
+        "scene": "generated/beast.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            89
+          ],
+          "seconds_per_frame": 0.1154,
+          "elapsed_seconds": 13.65
+        }
+      }
+    }
+  ],
+  "verification": {
+    "shot": "dragon",
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "resolution": [
+      960,
+      540
+    ],
+    "profile": "std/final",
+    "samples": 4,
+    "denoise": true,
+    "frame_range": [
+      45,
+      46
+    ],
+    "elapsed_seconds": 77.23,
+    "pipeline_cache": "accepted",
+    "scene_install_seconds": 74.904,
+    "frame_loop_seconds": 0.161,
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": []
+}

@@ -1,0 +1,8 @@
+# Ocean credits
+
+- "Qwantani Dawn (Pure Sky)" by Greg Zaal, Jarod Guest, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/qwantani_dawn_puresky) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: generated a lighting-weight map.
+- "Wasteland Clouds (Pure Sky)" by Jarod Guest, Sergej Majboroda, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/wasteland_clouds_puresky) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: isolated the sun with a lighting-weight map and narrowed the separate sun light.
+- "Industrial Sunset 02 (Pure Sky)" by Jarod Guest, Sergej Majboroda, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/industrial_sunset_02_puresky) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: isolated the sun with a lighting-weight map and narrowed the separate sun light.
+- Rowing boat by Nullframe, generated with FLUX.1 [dev] and Hyper3D Rodin through fal. [Source](https://fal.ai/models/fal-ai/hyper3d/rodin) · [fal-generated](https://fal.ai/legal/terms-of-service) · Modified: flattened transforms, rescaled and added a wet hull material.
+- Fishing boat by Nullframe, generated with FLUX.1 [dev] and Hyper3D Rodin through fal. [Source](https://fal.ai/models/fal-ai/hyper3d/rodin) · [fal-generated](https://fal.ai/legal/terms-of-service) · Modified: flattened transforms, rescaled and added a wet hull material.
+- Sailboat by Nullframe, generated with FLUX.1 [dev] and Hyper3D Rodin through fal. [Source](https://fal.ai/models/fal-ai/hyper3d/rodin) · [fal-generated](https://fal.ai/legal/terms-of-service) · Modified: flattened transforms, rescaled and added wet hull and translucent sail materials.

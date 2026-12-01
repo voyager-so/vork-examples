@@ -1,0 +1,349 @@
+{
+  "title": "Mirage",
+  "slug": "mirage",
+  "category": "science",
+  "tags": [
+    "curved-propagation",
+    "refraction",
+    "hdri-sun",
+    "procedural-materials"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 180,
+  "render": {
+    "scene": "generated/scene.json",
+    "profile": "std/path",
+    "samples": 96,
+    "denoise": "GPU denoising",
+    "seed": 4803,
+    "encode_filter": "sRGB to limited-range BT.709, DejaVu caption and HUD",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "backend": "Vulkan",
+      "mean_seconds_per_frame": 9.759,
+      "frame_range": [
+        0,
+        179
+      ]
+    }
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "frames": [
+      0,
+      179
+    ],
+    "resolution": [
+      960,
+      540
+    ],
+    "profile": "std/path",
+    "samples": 8,
+    "seed": 4803,
+    "denoise": "GPU denoising",
+    "elapsed_seconds": 101.72,
+    "scene_install_seconds": 92.679,
+    "frame_loop_seconds": 0.702,
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "assets": [
+    {
+      "id": "asphalt_04.asphalt_04.jpg",
+      "file": "asphalt_04.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden, Sergej Majboroda",
+      "source": "https://polyhaven.com/a/asphalt_04",
+      "attribution": "\"Asphalt 04\" by Jenelle van Heerden, Sergej Majboroda, Poly Haven, CC0",
+      "modifications": "shaded with procedural lane paint and tyre wear",
+      "bytes": 3999385,
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+    },
+    {
+      "id": "gravel_floor.gravel_floor.jpg",
+      "file": "gravel_floor.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor/gravel_floor_diff_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden, Matterfield",
+      "source": "https://polyhaven.com/a/gravel_floor",
+      "attribution": "\"Gravel Floor\" by Jenelle van Heerden, Matterfield, Poly Haven, CC0",
+      "modifications": "blended into the sand at the shoulder",
+      "bytes": 4986779,
+      "sha256": "98d19a873c896682fa1c2d5257262fde7630c8e0b5079485c7ca0a4e8738c42b"
+    },
+    {
+      "id": "red_sand.red_sand.jpg",
+      "file": "red_sand.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_sand/red_sand_diff_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Rohit Seervi",
+      "source": "https://polyhaven.com/a/red_sand",
+      "attribution": "\"Red Sand\" by Rohit Seervi, Poly Haven, CC0",
+      "modifications": "diffuse remapped to pale hardpan",
+      "bytes": 2284307,
+      "sha256": "edc4db33e3edbb7b2d1dfad6c9f6337046fe11b75e8943c0fec38b86d14280a4"
+    },
+    {
+      "id": "red_sand.sand_normal.jpg",
+      "file": "sand_normal.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_sand/red_sand_nor_gl_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Rohit Seervi",
+      "source": "https://polyhaven.com/a/red_sand",
+      "attribution": "\"Red Sand\" by Rohit Seervi, Poly Haven, CC0",
+      "modifications": "diffuse remapped to pale hardpan",
+      "bytes": 4550804,
+      "sha256": "45ce515b4f96833d4182b349ab1114a9f50b6a273ebae021fd1eb7a0fa5c5311"
+    },
+    {
+      "id": "wild_rooibos_bush.bush.gltf",
+      "file": "rooibos/bush.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wild_rooibos_bush/wild_rooibos_bush_1k.gltf",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "attribution": "\"Wild Rooibos Bush\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 23122,
+      "sha256": "7f3fb17e4606e33d0bc4239c4901c9610b4bd17fe26b6780ba11ab4493f25d29"
+    },
+    {
+      "id": "wild_rooibos_bush.wild_rooibos_bush_arm_1k.jpg",
+      "file": "rooibos/textures/wild_rooibos_bush_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wild_rooibos_bush/wild_rooibos_bush_arm_1k.jpg",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "attribution": "\"Wild Rooibos Bush\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 367273,
+      "sha256": "e0e512f263b8f1fe1c485e61912ba1ce5d42b397cf9a4e2b1786677e732bb84b"
+    },
+    {
+      "id": "wild_rooibos_bush.wild_rooibos_bush_diff_1k.jpg",
+      "file": "rooibos/textures/wild_rooibos_bush_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wild_rooibos_bush/wild_rooibos_bush_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "attribution": "\"Wild Rooibos Bush\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 374003,
+      "sha256": "d963cdaf769bc39bb57295d518b37cd9456168cf5e3b82fd59f58c98d3faf596"
+    },
+    {
+      "id": "wild_rooibos_bush.wild_rooibos_bush_nor_gl_1k.jpg",
+      "file": "rooibos/textures/wild_rooibos_bush_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wild_rooibos_bush/wild_rooibos_bush_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "attribution": "\"Wild Rooibos Bush\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 463170,
+      "sha256": "ffd557b4cb732d24988d41741398df150567f3ac9d1433f11b88d60158c953d4"
+    },
+    {
+      "id": "wild_rooibos_bush.wild_rooibos_bush.bin",
+      "file": "rooibos/wild_rooibos_bush.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wild_rooibos_bush/wild_rooibos_bush.bin",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "attribution": "\"Wild Rooibos Bush\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 1236928,
+      "sha256": "7a3471b4d110fe9927f4a200191eae86fa3c0a08f8e8e797d22e94a1703322e1"
+    },
+    {
+      "id": "wild_rooibos_bush.alpha.png",
+      "file": "rooibos/alpha.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/wild_rooibos_bush/wild_rooibos_bush_alpha_1k.png",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/wild_rooibos_bush",
+      "attribution": "\"Wild Rooibos Bush\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 90888,
+      "sha256": "6a9fcd7a62aab1366b0ae50273c4a638591e932049a647ccadce6687ce657b72"
+    },
+    {
+      "id": "cheiridopsis_succulent.source.gltf",
+      "file": "succulent/source.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cheiridopsis_succulent/cheiridopsis_succulent_1k.gltf",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "attribution": "\"Cheiridopsis Succulent\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 21966,
+      "sha256": "4db4005db3e8fea6fc7b99cddbd0904fd3f5f5ddceccbabe05b7fa04ede9bcd8"
+    },
+    {
+      "id": "cheiridopsis_succulent.cheiridopsis_succulent.bin",
+      "file": "succulent/cheiridopsis_succulent.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/cheiridopsis_succulent/cheiridopsis_succulent.bin",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "attribution": "\"Cheiridopsis Succulent\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 2504328,
+      "sha256": "9f6dcd10acd9799d0cfe17edbaf3350f10028f2ecde152aafde86bd95513d347"
+    },
+    {
+      "id": "cheiridopsis_succulent.cheiridopsis_succulent_arm_1k.jpg",
+      "file": "succulent/textures/cheiridopsis_succulent_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cheiridopsis_succulent/cheiridopsis_succulent_arm_1k.jpg",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "attribution": "\"Cheiridopsis Succulent\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 484264,
+      "sha256": "f008b584bec837d7b6472cf682c31e2a3620d180070d61c79f4adb5dbb9a2269"
+    },
+    {
+      "id": "cheiridopsis_succulent.cheiridopsis_succulent_diff_1k.jpg",
+      "file": "succulent/textures/cheiridopsis_succulent_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cheiridopsis_succulent/cheiridopsis_succulent_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "attribution": "\"Cheiridopsis Succulent\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 526293,
+      "sha256": "b58531b626a09af4e74e5c9763f5133cf92bed1ade2801936ebc901b54b4f245"
+    },
+    {
+      "id": "cheiridopsis_succulent.cheiridopsis_succulent_nor_gl_1k.jpg",
+      "file": "succulent/textures/cheiridopsis_succulent_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cheiridopsis_succulent/cheiridopsis_succulent_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "attribution": "\"Cheiridopsis Succulent\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 724619,
+      "sha256": "aa2167206898b59410af2d7823c77a8b1f5409a659121ff4c7c82978a7b9f2b4"
+    },
+    {
+      "id": "cheiridopsis_succulent.alpha.png",
+      "file": "succulent/alpha.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/cheiridopsis_succulent/cheiridopsis_succulent_alpha_1k.png",
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "attribution": "\"Cheiridopsis Succulent\" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "restored foliage coverage, split and instanced specimens",
+      "bytes": 19603,
+      "sha256": "a116a204847a3e1c461b90ceec5000e03700a0293768bd3c1e2c8e3ea620753e"
+    },
+    {
+      "id": "namaqualand_boulders_01.namaqualand_boulders_01.gltf",
+      "file": "namaqualand_boulders_01/namaqualand_boulders_01.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_boulders_01/namaqualand_boulders_01_2k.gltf",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_boulders_01",
+      "attribution": "\"Namaqualand Boulders 01\" by Greg Zaal, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "rescaled and instanced",
+      "bytes": 4427,
+      "sha256": "d419fb3aaf5477c475eff7f25c40114d003222d465f30eafebefd3af4dd66168"
+    },
+    {
+      "id": "namaqualand_boulders_01.namaqualand_boulders_01.bin",
+      "file": "namaqualand_boulders_01/namaqualand_boulders_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulders_01/namaqualand_boulders_01.bin",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_boulders_01",
+      "attribution": "\"Namaqualand Boulders 01\" by Greg Zaal, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "rescaled and instanced",
+      "bytes": 927724,
+      "sha256": "0c37e75570ec72a1e8b76fdfc1fa7d5ae62cc4ff1363f244fe06892d12618b78"
+    },
+    {
+      "id": "namaqualand_boulders_01.namaqualand_boulders_01_arm_2k.jpg",
+      "file": "namaqualand_boulders_01/textures/namaqualand_boulders_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulders_01/namaqualand_boulders_01_arm_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_boulders_01",
+      "attribution": "\"Namaqualand Boulders 01\" by Greg Zaal, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "rescaled and instanced",
+      "bytes": 2568715,
+      "sha256": "681fe95cb8c454230c72fecc204f43e08ae3b6f37499faa67ad1b5540f6810b3"
+    },
+    {
+      "id": "namaqualand_boulders_01.namaqualand_boulders_01_diff_2k.jpg",
+      "file": "namaqualand_boulders_01/textures/namaqualand_boulders_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulders_01/namaqualand_boulders_01_diff_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_boulders_01",
+      "attribution": "\"Namaqualand Boulders 01\" by Greg Zaal, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "rescaled and instanced",
+      "bytes": 2855649,
+      "sha256": "50b0df89cd96e47f22c7723ef822f712c2cb3071ec114bd4fb7981c0be0b74be"
+    },
+    {
+      "id": "namaqualand_boulders_01.namaqualand_boulders_01_nor_gl_2k.jpg",
+      "file": "namaqualand_boulders_01/textures/namaqualand_boulders_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulders_01/namaqualand_boulders_01_nor_gl_2k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal, Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/namaqualand_boulders_01",
+      "attribution": "\"Namaqualand Boulders 01\" by Greg Zaal, Jenelle van Heerden, Poly Haven, CC0",
+      "modifications": "rescaled and instanced",
+      "bytes": 4153995,
+      "sha256": "5e242a15447bb350ef1bb6ca7f62270078ba8ef3ad1b440432c9013dbc5a520d"
+    },
+    {
+      "id": "goegap.goegap_16k.hdr",
+      "file": "goegap_16k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/16k%2B/goegap_16k.hdr",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal",
+      "source": "https://polyhaven.com/a/goegap",
+      "attribution": "\"Goegap\" by Greg Zaal, Poly Haven, CC0",
+      "modifications": "cropped, masked and warmed to form the distant ridge",
+      "bytes": 327998143,
+      "sha256": "9053b3e4ee94dee4266c40f15a38d07c9f1685caf57957555e451622eba3f4bc"
+    },
+    {
+      "id": "nowhere_road.nowhere_road.hdr",
+      "file": "nowhere_road.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/nowhere_road_8k.hdr",
+      "license": "CC0-1.0",
+      "creator": "Dario Barresi",
+      "source": "https://polyhaven.com/a/nowhere_road",
+      "attribution": "\"Nowhere Road\" by Dario Barresi, Poly Haven, CC0",
+      "modifications": "reframed for the visible sky and masked and scaled for lighting",
+      "bytes": 100823681,
+      "sha256": "1b11be16f9e313f1a98988904ba27bb23752659de3138b7f8e3b820f39862940"
+    },
+    {
+      "id": "mmc-works.generic-sport-coupe",
+      "file": "mmc-sport-coupe.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/mmc-sport-coupe.glb",
+      "sha256": "a5edc284d09f27e9a8eb5d9f137cccc798f903bc19b91a461833c339df20277c",
+      "bytes": 39589716,
+      "license": "CC-BY-4.0",
+      "creator": "MMC Works (Márcio Meireles)",
+      "source": "https://sketchfab.com/3d-models/generic-sport-coupe-car-820a13c4831c41959ce75e6c2014e882",
+      "attribution": "\"Generic Sport Coupé Car\" by MMC Works (Márcio Meireles), licensed under CC BY 4.0",
+      "modifications": "rescaled, added vermilion clearcoat and transmissive glazing, recoloured seats"
+    }
+  ]
+}

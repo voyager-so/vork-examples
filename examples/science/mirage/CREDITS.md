@@ -1,0 +1,11 @@
+# Mirage credits
+
+- "Asphalt 04" by Jenelle van Heerden, Sergej Majboroda, Poly Haven, CC0. [Source](https://polyhaven.com/a/asphalt_04) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: shaded with procedural lane paint and tyre wear.
+- "Gravel Floor" by Jenelle van Heerden, Matterfield, Poly Haven, CC0. [Source](https://polyhaven.com/a/gravel_floor) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: blended into the sand at the shoulder.
+- "Red Sand" by Rohit Seervi, Poly Haven, CC0. [Source](https://polyhaven.com/a/red_sand) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: diffuse remapped to pale hardpan.
+- "Wild Rooibos Bush" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0. [Source](https://polyhaven.com/a/wild_rooibos_bush) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: restored foliage coverage, split and instanced specimens.
+- "Cheiridopsis Succulent" by James Ray Cock, Jenelle van Heerden, Poly Haven, CC0. [Source](https://polyhaven.com/a/cheiridopsis_succulent) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: restored foliage coverage, split and instanced specimens.
+- "Namaqualand Boulders 01" by Greg Zaal, Jenelle van Heerden, Poly Haven, CC0. [Source](https://polyhaven.com/a/namaqualand_boulders_01) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: rescaled and instanced.
+- "Goegap" by Greg Zaal, Poly Haven, CC0. [Source](https://polyhaven.com/a/goegap) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: cropped, masked and warmed to form the distant ridge.
+- "Nowhere Road" by Dario Barresi, Poly Haven, CC0. [Source](https://polyhaven.com/a/nowhere_road) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: reframed for the visible sky and masked and scaled for lighting.
+- "Generic Sport Coupé Car" by MMC Works (Márcio Meireles), licensed under CC BY 4.0. [Source](https://sketchfab.com/3d-models/generic-sport-coupe-car-820a13c4831c41959ce75e6c2014e882) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · Modified: rescaled, added vermilion clearcoat and transmissive glazing, recoloured seats.

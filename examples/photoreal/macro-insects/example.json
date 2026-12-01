@@ -1,0 +1,419 @@
+{
+  "title": "Macro insects",
+  "slug": "macro-insects",
+  "category": "photoreal",
+  "tags": [
+    "macro",
+    "rack-focus",
+    "hair",
+    "instancing",
+    "thin-film",
+    "compositor"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 288,
+  "render": {
+    "profile": "std/path",
+    "samples": 512,
+    "denoise": "OIDN",
+    "encode_filter": "Two 12-frame crossfades at clip frames 92 and 184"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "spider",
+      "title": "Jumping spider",
+      "frames": 104,
+      "media": {
+        "poster": "media/spider.jpg"
+      },
+      "render": {
+        "scene": "generated/spider.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "pipeline_cache": "warm",
+          "frame_range": [
+            0,
+            103
+          ],
+          "median_seconds_per_frame": 67.4,
+          "seconds_per_frame_range": [
+            64.8,
+            69.7
+          ]
+        }
+      }
+    },
+    {
+      "id": "bee",
+      "title": "Honey bee",
+      "frames": 104,
+      "media": {
+        "poster": "media/bee.jpg"
+      },
+      "render": {
+        "scene": "generated/bee.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "pipeline_cache": "warm",
+          "frame_range": [
+            0,
+            103
+          ],
+          "median_seconds_per_frame": 68.9,
+          "seconds_per_frame_range": [
+            15.9,
+            94.4
+          ]
+        }
+      }
+    },
+    {
+      "id": "beetle",
+      "title": "Ground beetle",
+      "frames": 104,
+      "media": {
+        "poster": "media/beetle.jpg"
+      },
+      "render": {
+        "scene": "generated/beetle.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "pipeline_cache": "warm",
+          "frame_range": [
+            0,
+            103
+          ],
+          "median_seconds_per_frame": 10.9,
+          "seconds_per_frame_range": [
+            9.7,
+            22.9
+          ]
+        }
+      }
+    }
+  ],
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "resolution": [
+      960,
+      540
+    ],
+    "profile": "std/path",
+    "samples": 16,
+    "denoise": "OIDN",
+    "elapsed_seconds": 276.73,
+    "shots": [
+      {
+        "shot": "spider",
+        "frame_range": [
+          65,
+          65
+        ],
+        "elapsed_seconds": 145.54,
+        "scene_install_seconds": 139.741,
+        "frame_loop_seconds": 0.83,
+        "pipeline_cache": "empty"
+      },
+      {
+        "shot": "bee",
+        "frame_range": [
+          50,
+          50
+        ],
+        "elapsed_seconds": 131.19,
+        "scene_install_seconds": 127.997,
+        "frame_loop_seconds": 1.054,
+        "pipeline_cache": "accepted"
+      }
+    ],
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": [
+    {
+      "id": "sf-prismatic-jumping-spider-3d-model-free-rt699448.sf-prismatic-jumping-spider-3d-model-free-rt699448.glb",
+      "file": "insects/sf-prismatic-jumping-spider-3d-model-free-rt699448/sf-prismatic-jumping-spider-3d-model-free-rt699448.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/sf-prismatic-jumping-spider-3d-model-free-rt699448.glb",
+      "sha256": "c83bd2150278871f36df9979b930f7f26ed2da5feaf6e6e1cf7e64ff4d67f158",
+      "bytes": 75350128,
+      "creator": "iRahulRajput (@rt699448)",
+      "source": "https://sketchfab.com/3d-models/5989a39c18024824a244864a3b33c45a",
+      "attribution": "\"Prismatic Jumping Spider 3D Model Free\" (https://sketchfab.com/3d-models/5989a39c18024824a244864a3b33c45a) by iRahulRajput (@rt699448), licensed under CC BY 4.0",
+      "modifications": "rescaled, materials re-authored",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "sf-carabus-auronitens-disc3d.sf-carabus-auronitens-disc3d.glb",
+      "file": "insects/sf-carabus-auronitens-disc3d/sf-carabus-auronitens-disc3d.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/sf-carabus-auronitens-disc3d.glb",
+      "sha256": "9fab90b55ac4ed62ab8d21c447587546c5336068e20f829eed33674bd1b7808f",
+      "bytes": 20835508,
+      "creator": "Digital Archive of Natural History (DiNArDa) (@disc3d)",
+      "source": "https://sketchfab.com/3d-models/138f12e0c10549bba03ec372e0e945dd",
+      "attribution": "\"Carabus auronitens\" (https://sketchfab.com/3d-models/138f12e0c10549bba03ec372e0e945dd) by Digital Archive of Natural History (DiNArDa) (@disc3d), licensed under CC BY 4.0",
+      "modifications": "rescaled, materials authored for the untextured scan",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "gen2-honeybee-worker.honeybee-worker.glb",
+      "file": "generated/gen2-honeybee-worker/honeybee-worker.glb",
+      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/honeybee-worker.glb",
+      "sha256": "d280f3e2d5a51749795e1e1e61b313e73977ee6ec0d6bd25ddc67ab705e38e47",
+      "bytes": 23248616,
+      "creator": "Nullframe",
+      "source": "https://fal.ai/models/tripo3d/tripo/v2.5/image-to-3d",
+      "attribution": "\"Honey bee worker\" by Nullframe, generated with FLUX.1 [dev] and Tripo v2.5 on fal",
+      "modifications": "rescaled, wings masked and replaced, materials re-authored, fur and pollen added",
+      "license": "fal-generated",
+      "terms_url": "https://fal.ai/legal/terms-of-service"
+    },
+    {
+      "id": "forest_grove.forest_grove_4k.hdr",
+      "file": "hdri/forest_grove/forest_grove_4k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/forest_grove_4k.hdr",
+      "sha256": "a25bd4c0b6de3a8c7100fe1e24fbb8fedb8ece012bc9d34f3c65e945cf5472b5",
+      "bytes": 29836683,
+      "creator": "Dimitrios Savva, Jarod Guest",
+      "source": "https://polyhaven.com/a/forest_grove",
+      "attribution": "\"Forest Grove\" by Dimitrios Savva, Jarod Guest, Poly Haven, CC0 (credit optional)",
+      "modifications": "bright texels capped, blurred, with a warmed copy for dawn",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "acg-leaf001.Leaf001_4K-JPG_Color.jpg",
+      "file": "material/acg-leaf001/Leaf001_4K-JPG_Color.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf001_4K-JPG.zip",
+      "sha256": "269951aa91be4cfdec6d640deeaec84b3f1d064a22f56f756f6144ee5134baca",
+      "bytes": 5227690,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf001",
+      "attribution": "\"Leaf 001\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf001_4K-JPG_Color.jpg"
+    },
+    {
+      "id": "acg-leaf001.Leaf001_4K-JPG_Opacity.jpg",
+      "file": "material/acg-leaf001/Leaf001_4K-JPG_Opacity.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf001_4K-JPG.zip",
+      "sha256": "846ebee61dee86812ba7b6fc2f492ca2cdf9e5bcf79ca62fac2b08e33024891f",
+      "bytes": 255254,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf001",
+      "attribution": "\"Leaf 001\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf001_4K-JPG_Opacity.jpg"
+    },
+    {
+      "id": "acg-leaf001.Leaf001_4K-JPG_NormalGL.jpg",
+      "file": "material/acg-leaf001/Leaf001_4K-JPG_NormalGL.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf001_4K-JPG.zip",
+      "sha256": "f5872bc9c1482419211d6ed1e117834ab2101aba677ecc70f3ab90575334bd58",
+      "bytes": 24062625,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf001",
+      "attribution": "\"Leaf 001\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf001_4K-JPG_NormalGL.jpg"
+    },
+    {
+      "id": "acg-leaf001.Leaf001_4K-JPG_Roughness.jpg",
+      "file": "material/acg-leaf001/Leaf001_4K-JPG_Roughness.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf001_4K-JPG.zip",
+      "sha256": "ee6f55733479765c52f1d05db7d044e7c0bbc31715dc894136fca1ff6b9a7e81",
+      "bytes": 11094422,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf001",
+      "attribution": "\"Leaf 001\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf001_4K-JPG_Roughness.jpg"
+    },
+    {
+      "id": "acg-leaf003.Leaf003_4K-JPG_Color.jpg",
+      "file": "material/acg-leaf003/Leaf003_4K-JPG_Color.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf003_4K-JPG.zip",
+      "sha256": "2c2722655cdfbb783f0275cebfbb578be555866e23a7f74bc870a598c459f555",
+      "bytes": 4051452,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf003",
+      "attribution": "\"Leaf 003\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf003_4K-JPG_Color.jpg"
+    },
+    {
+      "id": "acg-leaf003.Leaf003_4K-JPG_Opacity.jpg",
+      "file": "material/acg-leaf003/Leaf003_4K-JPG_Opacity.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf003_4K-JPG.zip",
+      "sha256": "37f601aa843156217aed41d1971a9d936c215ebaeff25954615e9cf5c7bbb1dc",
+      "bytes": 833006,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf003",
+      "attribution": "\"Leaf 003\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf003_4K-JPG_Opacity.jpg"
+    },
+    {
+      "id": "acg-leaf003.Leaf003_4K-JPG_NormalGL.jpg",
+      "file": "material/acg-leaf003/Leaf003_4K-JPG_NormalGL.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf003_4K-JPG.zip",
+      "sha256": "32e901e75928077422db370d5c3954f0f8d5f0a120a001f59cfcea8ce4b82890",
+      "bytes": 28751203,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf003",
+      "attribution": "\"Leaf 003\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf003_4K-JPG_NormalGL.jpg"
+    },
+    {
+      "id": "acg-leaf003.Leaf003_4K-JPG_Roughness.jpg",
+      "file": "material/acg-leaf003/Leaf003_4K-JPG_Roughness.jpg",
+      "url": "https://ambientcg.com/get?file=Leaf003_4K-JPG.zip",
+      "sha256": "9ccf74901fa92be2930edb2cdd4db41dc7d5d6cff45a9fe04b4e27e7791dc3bb",
+      "bytes": 12593442,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/Leaf003",
+      "attribution": "\"Leaf 003\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "Leaf003_4K-JPG_Roughness.jpg"
+    },
+    {
+      "id": "acg-leafset014.LeafSet014_4K-JPG_Color.jpg",
+      "file": "material/acg-leafset014/LeafSet014_4K-JPG_Color.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet014_4K-JPG.zip",
+      "sha256": "9917a06f1c90580280c421a1dce767bd940997edf8be06324fb76a7844eec7b2",
+      "bytes": 7827390,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet014",
+      "attribution": "\"Leaf Set 014\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet014_4K-JPG_Color.jpg"
+    },
+    {
+      "id": "acg-leafset014.LeafSet014_4K-JPG_Opacity.jpg",
+      "file": "material/acg-leafset014/LeafSet014_4K-JPG_Opacity.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet014_4K-JPG.zip",
+      "sha256": "e6a12609cd50a9416d0f5dab9578b0cee6d798aa0da4f13ceb739214b4ea5479",
+      "bytes": 486521,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet014",
+      "attribution": "\"Leaf Set 014\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet014_4K-JPG_Opacity.jpg"
+    },
+    {
+      "id": "acg-leafset014.LeafSet014_4K-JPG_NormalGL.jpg",
+      "file": "material/acg-leafset014/LeafSet014_4K-JPG_NormalGL.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet014_4K-JPG.zip",
+      "sha256": "f959cdced478981219075f82ef988864d06b68b41ad3dfa0c87c0054487bcaae",
+      "bytes": 11053706,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet014",
+      "attribution": "\"Leaf Set 014\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet014_4K-JPG_NormalGL.jpg"
+    },
+    {
+      "id": "acg-leafset022.LeafSet022_4K-JPG_Color.jpg",
+      "file": "material/acg-leafset022/LeafSet022_4K-JPG_Color.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet022_4K-JPG.zip",
+      "sha256": "45a3e1c1946e3a4f349428c1ffd5ef35b60db479489e44488d063279b2d6f223",
+      "bytes": 7729501,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet022",
+      "attribution": "\"Leaf Set 022\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet022_4K-JPG_Color.jpg"
+    },
+    {
+      "id": "acg-leafset022.LeafSet022_4K-JPG_Opacity.jpg",
+      "file": "material/acg-leafset022/LeafSet022_4K-JPG_Opacity.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet022_4K-JPG.zip",
+      "sha256": "1dfa2b5d4c0f4df9bf7bab456b135031984df4a7a60550a7729537dd5eb90fc2",
+      "bytes": 300414,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet022",
+      "attribution": "\"Leaf Set 022\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet022_4K-JPG_Opacity.jpg"
+    },
+    {
+      "id": "acg-leafset022.LeafSet022_4K-JPG_NormalGL.jpg",
+      "file": "material/acg-leafset022/LeafSet022_4K-JPG_NormalGL.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet022_4K-JPG.zip",
+      "sha256": "04f678fac02889ee2b0d8e11680a053f7c0b4fa546f135f354663b15ad868fce",
+      "bytes": 6668118,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet022",
+      "attribution": "\"Leaf Set 022\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet022_4K-JPG_NormalGL.jpg"
+    },
+    {
+      "id": "acg-leafset026.LeafSet026_4K-JPG_Color.jpg",
+      "file": "material/acg-leafset026/LeafSet026_4K-JPG_Color.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet026_4K-JPG.zip",
+      "sha256": "732a71b79060eb7781c390fdc2ee4195c1fbff28df6e8917e96cf2a3e632d224",
+      "bytes": 3316971,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet026",
+      "attribution": "\"Leaf Set 026\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet026_4K-JPG_Color.jpg"
+    },
+    {
+      "id": "acg-leafset026.LeafSet026_4K-JPG_Opacity.jpg",
+      "file": "material/acg-leafset026/LeafSet026_4K-JPG_Opacity.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet026_4K-JPG.zip",
+      "sha256": "5d2c51146c8132e54a777e80aefa8afbc116a0623147246d93a75af5fe1913e0",
+      "bytes": 283721,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet026",
+      "attribution": "\"Leaf Set 026\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet026_4K-JPG_Opacity.jpg"
+    },
+    {
+      "id": "acg-leafset026.LeafSet026_4K-JPG_NormalGL.jpg",
+      "file": "material/acg-leafset026/LeafSet026_4K-JPG_NormalGL.jpg",
+      "url": "https://ambientcg.com/get?file=LeafSet026_4K-JPG.zip",
+      "sha256": "3c44b813c47ac04f7bd807ba340fd2004c34c20fa6b1cade76894e1479b43f63",
+      "bytes": 4273158,
+      "creator": "ambientCG (Lennart Demes)",
+      "source": "https://ambientcg.com/a/LeafSet026",
+      "attribution": "\"Leaf Set 026\", ambientCG.com, CC0 (credit optional)",
+      "modifications": "resampled and cut into foliage meshes",
+      "license": "CC0-1.0",
+      "zip_member": "LeafSet026_4K-JPG_NormalGL.jpg"
+    }
+  ]
+}

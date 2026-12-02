@@ -7,14 +7,12 @@ You need Git, Python 3.10 or newer, and a GPU supported by vork. The commands be
 The release installer puts vork and its tools together. These commands install it on Apple Silicon or x86-64 Linux.
 
 ```sh
-curl -fL https://github.com/voyager-so/vork/releases/latest/download/install.sh -o vork-install.sh
-sh vork-install.sh
+curl -fsSL https://vork.world/install | sh
 export PATH="$HOME/.local/bin:$PATH"
 vork --version
-vork setup
 ```
 
-Check the adapter reported by setup. For a source build, follow the [vork build guide](https://github.com/voyager-so/vork/blob/main/docs/BUILD.md).
+The installer runs `vork setup` for you. Check the adapter it reports. For a source build, follow the [vork build guide](https://github.com/voyager-so/vork/blob/main/docs/BUILD.md).
 
 ## Clone and fetch the tree climb
 

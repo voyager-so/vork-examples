@@ -25,6 +25,9 @@ Fork an example to change its camera, lighting or materials yourself or with a c
 <td><a href="examples/stylized/miami-chase"><img src="examples/stylized/miami-chase/media/poster.png" alt="Miami chase" width="320"><br>Miami chase</a></td>
 <td><a href="examples/stylized/sakura-storm"><img src="examples/stylized/sakura-storm/media/poster.jpg" alt="Sakura storm" width="320"><br>Sakura storm</a></td>
 </tr>
+<tr>
+<td><a href="examples/stylized/lamplighter"><img src="examples/stylized/lamplighter/media/poster.jpg" alt="Lamplighter" width="320"><br>Lamplighter</a></td>
+</tr>
 </table>
 <!-- gallery:end -->
 

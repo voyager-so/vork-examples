@@ -1,0 +1,388 @@
+{
+  "title": "Lamplighter",
+  "slug": "lamplighter",
+  "category": "stylized",
+  "tags": [
+    "short-film",
+    "character-animation",
+    "procedural-modelling",
+    "procedural-textures",
+    "volumes",
+    "rain",
+    "hair",
+    "depth-of-field",
+    "rack-focus",
+    "motion-blur",
+    "instancing",
+    "light-linking",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 714,
+  "render": {
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN",
+    "shutter_frames": 0.5,
+    "encode_filter": "0.5 s fade in and 0.9 s fade out; shots joined in story order with the generated sound mix"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "title": "Arrival in the drizzle",
+      "frames": 78,
+      "media": {
+        "poster": "media/frame-030.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s1.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            77
+          ],
+          "mean_seconds_per_frame": 35.8,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            40,
+            38
+          ]
+        }
+      }
+    },
+    {
+      "id": "s1b",
+      "title": "The mouse",
+      "frames": 72,
+      "media": {
+        "poster": "media/frame-097.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s1b.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            71
+          ],
+          "mean_seconds_per_frame": 28.7,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Too tall",
+      "frames": 36,
+      "media": {
+        "poster": "media/shot-s2.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s2.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            35
+          ],
+          "mean_seconds_per_frame": 30.1,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "title": "The crates",
+      "frames": 60,
+      "media": {
+        "poster": "media/shot-s3.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s3.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            59
+          ],
+          "mean_seconds_per_frame": 22.9,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "title": "The landing",
+      "frames": 30,
+      "media": {
+        "poster": "media/shot-s4.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s4.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            29
+          ],
+          "mean_seconds_per_frame": 11.6,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s5r",
+      "title": "Rain on Pip",
+      "frames": 60,
+      "media": {
+        "poster": "media/frame-306.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s5r.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            59
+          ],
+          "mean_seconds_per_frame": 15.5,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "title": "The moth",
+      "frames": 84,
+      "media": {
+        "poster": "media/poster.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s5.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            83
+          ],
+          "mean_seconds_per_frame": 12.8,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s6a",
+      "title": "The climb",
+      "frames": 36,
+      "media": {
+        "poster": "media/shot-s6a.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s6a.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            35
+          ],
+          "mean_seconds_per_frame": 31.8,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s6b",
+      "title": "The hop",
+      "frames": 42,
+      "media": {
+        "poster": "media/shot-s6b.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s6b.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            41
+          ],
+          "mean_seconds_per_frame": 15.4,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s7",
+      "title": "The lighting",
+      "frames": 60,
+      "media": {
+        "poster": "media/shot-s7.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s7.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            59
+          ],
+          "mean_seconds_per_frame": 9.9,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s8",
+      "title": "The plop",
+      "frames": 72,
+      "media": {
+        "poster": "media/frame-620.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s8.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            71
+          ],
+          "mean_seconds_per_frame": 12.8,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s9",
+      "title": "The cone",
+      "frames": 84,
+      "media": {
+        "poster": "media/frame-672.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s9.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            83
+          ],
+          "mean_seconds_per_frame": 17.8,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            24,
+            60
+          ]
+        }
+      }
+    }
+  ],
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN",
+    "elapsed_seconds": 795.74,
+    "shots": [
+      {
+        "shot": "s9",
+        "frame_range": [
+          42,
+          42
+        ],
+        "elapsed_seconds": 160.02,
+        "scene_install_seconds": 140.812,
+        "frame_loop_seconds": 15.723,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5",
+        "frame_range": [
+          44,
+          44
+        ],
+        "elapsed_seconds": 102.29,
+        "scene_install_seconds": 86.045,
+        "frame_loop_seconds": 12.67,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s1",
+        "frame_range": [
+          30,
+          30
+        ],
+        "elapsed_seconds": 169.88,
+        "scene_install_seconds": 135.38,
+        "frame_loop_seconds": 31.214,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s2",
+        "frame_range": [
+          20,
+          20
+        ],
+        "elapsed_seconds": 111.59,
+        "scene_install_seconds": 86.439,
+        "frame_loop_seconds": 22.313,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s3",
+        "frame_range": [
+          40,
+          40
+        ],
+        "elapsed_seconds": 144.71,
+        "scene_install_seconds": 125.269,
+        "frame_loop_seconds": 16.352,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s6a",
+        "frame_range": [
+          20,
+          20
+        ],
+        "elapsed_seconds": 107.25,
+        "scene_install_seconds": 80.813,
+        "frame_loop_seconds": 23.58,
+        "pipeline_cache": "accepted"
+      }
+    ],
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": []
+}

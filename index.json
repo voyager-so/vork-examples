@@ -314,6 +314,91 @@
     "clip": "examples/science/mirage/media/clip.mp4"
   },
   {
+    "slug": "clank",
+    "title": "Clank: One More Turn",
+    "category": "stylized",
+    "tags": [
+      "short-film",
+      "character-animation",
+      "procedural-modelling",
+      "procedural-textures",
+      "custom-shaders",
+      "thin-walled",
+      "volumes",
+      "light-linking",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/stylized/clank/media/poster.jpg",
+    "clip": "examples/stylized/clank/media/clip.mp4",
+    "shots": [
+      {
+        "id": "s1",
+        "title": "The desk",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-040.jpg"
+        }
+      },
+      {
+        "id": "s2",
+        "title": "His friend",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-100.jpg"
+        }
+      },
+      {
+        "id": "s3",
+        "title": "The idea",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-150.jpg"
+        }
+      },
+      {
+        "id": "s4",
+        "title": "Winding",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-260.jpg"
+        }
+      },
+      {
+        "id": "s5",
+        "title": "Winding down",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-340.jpg"
+        }
+      },
+      {
+        "id": "s6",
+        "title": "Peep wakes",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-426.jpg"
+        }
+      },
+      {
+        "id": "s7",
+        "title": "Nothing",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-462.jpg"
+        }
+      },
+      {
+        "id": "s8",
+        "title": "One more turn",
+        "media": {
+          "poster": "examples/stylized/clank/media/frame-544.jpg"
+        }
+      },
+      {
+        "id": "s9",
+        "title": "Together",
+        "media": {
+          "poster": "examples/stylized/clank/media/poster.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "fable-characters",
     "title": "Fable characters",
     "category": "stylized",
@@ -365,6 +450,114 @@
     ]
   },
   {
+    "slug": "lamplighter",
+    "title": "Lamplighter",
+    "category": "stylized",
+    "tags": [
+      "short-film",
+      "character-animation",
+      "procedural-modelling",
+      "procedural-textures",
+      "volumes",
+      "rain",
+      "hair",
+      "depth-of-field",
+      "rack-focus",
+      "motion-blur",
+      "instancing",
+      "light-linking",
+      "procedural-sound"
+    ],
+    "poster": "examples/stylized/lamplighter/media/poster.jpg",
+    "clip": "examples/stylized/lamplighter/media/clip.mp4",
+    "shots": [
+      {
+        "id": "s1",
+        "title": "Arrival in the drizzle",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/frame-030.jpg"
+        }
+      },
+      {
+        "id": "s1b",
+        "title": "The mouse",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/frame-097.jpg"
+        }
+      },
+      {
+        "id": "s2",
+        "title": "Too tall",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/shot-s2.jpg"
+        }
+      },
+      {
+        "id": "s3",
+        "title": "The crates",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/shot-s3.jpg"
+        }
+      },
+      {
+        "id": "s4",
+        "title": "The landing",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/shot-s4.jpg"
+        }
+      },
+      {
+        "id": "s5r",
+        "title": "Rain on Pip",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/frame-306.jpg"
+        }
+      },
+      {
+        "id": "s5",
+        "title": "The moth",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/poster.jpg"
+        }
+      },
+      {
+        "id": "s6a",
+        "title": "The climb",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/shot-s6a.jpg"
+        }
+      },
+      {
+        "id": "s6b",
+        "title": "The hop",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/shot-s6b.jpg"
+        }
+      },
+      {
+        "id": "s7",
+        "title": "The lighting",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/shot-s7.jpg"
+        }
+      },
+      {
+        "id": "s8",
+        "title": "The plop",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/frame-620.jpg"
+        }
+      },
+      {
+        "id": "s9",
+        "title": "The cone",
+        "media": {
+          "poster": "examples/stylized/lamplighter/media/frame-672.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "miami-chase",
     "title": "Miami chase",
     "category": "stylized",
@@ -389,5 +582,81 @@
       "landscape"
     ],
     "poster": "examples/stylized/sakura-storm/media/poster.jpg"
+  },
+  {
+    "slug": "toro",
+    "title": "Toro: A Place on the River",
+    "category": "stylized",
+    "tags": [
+      "short-film",
+      "character-animation",
+      "replacement-animation",
+      "procedural-modelling",
+      "procedural-textures",
+      "subsurface",
+      "thin-walled",
+      "decals",
+      "hair",
+      "volumes",
+      "custom-shaders",
+      "morph-targets",
+      "many-lights",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/stylized/toro/media/poster.jpg",
+    "clip": "examples/stylized/toro/media/clip.mp4",
+    "shots": [
+      {
+        "id": "s1",
+        "title": "The river",
+        "media": {
+          "poster": "examples/stylized/toro/media/frame-062.jpg"
+        }
+      },
+      {
+        "id": "s2",
+        "title": "They come",
+        "media": {
+          "poster": "examples/stylized/toro/media/frame-108.jpg"
+        }
+      },
+      {
+        "id": "s3",
+        "title": "The stones",
+        "media": {
+          "poster": "examples/stylized/toro/media/frame-186.jpg"
+        }
+      },
+      {
+        "id": "s4",
+        "title": "Out of stones",
+        "media": {
+          "poster": "examples/stylized/toro/media/frame-258.jpg"
+        }
+      },
+      {
+        "id": "s5",
+        "title": "Gone",
+        "media": {
+          "poster": "examples/stylized/toro/media/frame-374.jpg"
+        }
+      },
+      {
+        "id": "s6",
+        "title": "The hop aboard",
+        "media": {
+          "poster": "examples/stylized/toro/media/poster.jpg"
+        }
+      },
+      {
+        "id": "s7",
+        "title": "Among them",
+        "media": {
+          "poster": "examples/stylized/toro/media/frame-594.jpg"
+        }
+      }
+    ]
   }
 ]

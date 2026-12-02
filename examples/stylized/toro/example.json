@@ -1,0 +1,230 @@
+{
+  "title": "Toro: A Place on the River",
+  "slug": "toro",
+  "category": "stylized",
+  "tags": [
+    "short-film",
+    "character-animation",
+    "replacement-animation",
+    "procedural-modelling",
+    "procedural-textures",
+    "subsurface",
+    "thin-walled",
+    "decals",
+    "hair",
+    "volumes",
+    "custom-shaders",
+    "morph-targets",
+    "many-lights",
+    "depth-of-field",
+    "motion-blur",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 624,
+  "render": {
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN",
+    "shutter_frames": 0.5,
+    "encode_filter": "0.6 s fade in and 1.1 s fade out; shots joined in story order with the generated sound mix"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "title": "The river",
+      "frames": 84,
+      "media": {
+        "poster": "media/frame-062.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s1.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            83
+          ],
+          "mean_seconds_per_frame": 10.2,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "title": "They come",
+      "frames": 72,
+      "media": {
+        "poster": "media/frame-108.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s2.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            41
+          ],
+          "mean_seconds_per_frame": 18.2,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "title": "The stones",
+      "frames": 72,
+      "media": {
+        "poster": "media/frame-186.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s3.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            71
+          ],
+          "mean_seconds_per_frame": 13.1,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Out of stones",
+      "frames": 72,
+      "media": {
+        "poster": "media/frame-258.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s4.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            23
+          ],
+          "mean_seconds_per_frame": 19.3,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "title": "Gone",
+      "frames": 84,
+      "media": {
+        "poster": "media/frame-374.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s5.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            77
+          ],
+          "mean_seconds_per_frame": 11.9,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "title": "The hop aboard",
+      "frames": 144,
+      "media": {
+        "poster": "media/poster.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s6.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            119
+          ],
+          "mean_seconds_per_frame": 12.9,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s7",
+      "title": "Among them",
+      "frames": 96,
+      "media": {
+        "poster": "media/frame-594.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s7.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            95
+          ],
+          "mean_seconds_per_frame": 12.0,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    }
+  ],
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN",
+    "elapsed_seconds": 67.79,
+    "shots": [
+      {
+        "shot": "s1",
+        "frame_range": [
+          62,
+          62
+        ],
+        "elapsed_seconds": 34.78,
+        "scene_install_seconds": 18.931,
+        "frame_loop_seconds": 12.981,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s2",
+        "frame_range": [
+          24,
+          24
+        ],
+        "elapsed_seconds": 33.01,
+        "scene_install_seconds": 8.256,
+        "frame_loop_seconds": 23.365,
+        "pipeline_cache": "accepted"
+      }
+    ],
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": []
+}

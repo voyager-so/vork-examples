@@ -1,0 +1,267 @@
+{
+  "title": "Clank: One More Turn",
+  "slug": "clank",
+  "category": "stylized",
+  "tags": [
+    "short-film",
+    "character-animation",
+    "procedural-modelling",
+    "procedural-textures",
+    "custom-shaders",
+    "thin-walled",
+    "volumes",
+    "light-linking",
+    "depth-of-field",
+    "motion-blur",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 696,
+  "render": {
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN",
+    "shutter_frames": 0.5,
+    "encode_filter": "0.4 s fade in and 0.8 s fade out; shots joined in story order with the generated sound mix"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "title": "The desk",
+      "frames": 72,
+      "media": {
+        "poster": "media/frame-040.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s1.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            71
+          ],
+          "mean_seconds_per_frame": 7.5,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "title": "His friend",
+      "frames": 60,
+      "media": {
+        "poster": "media/frame-100.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s2.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            72,
+            131
+          ],
+          "mean_seconds_per_frame": 7.6,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "title": "The idea",
+      "frames": 48,
+      "media": {
+        "poster": "media/frame-150.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s3.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            132,
+            179
+          ],
+          "mean_seconds_per_frame": 7.0,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Winding",
+      "frames": 108,
+      "media": {
+        "poster": "media/frame-260.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s4.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            107
+          ],
+          "mean_seconds_per_frame": 7.4,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "title": "Winding down",
+      "frames": 74,
+      "media": {
+        "poster": "media/frame-340.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s5.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            108,
+            181
+          ],
+          "mean_seconds_per_frame": 11.4,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "title": "Peep wakes",
+      "frames": 70,
+      "media": {
+        "poster": "media/frame-426.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s6.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            182,
+            251
+          ],
+          "mean_seconds_per_frame": 15.9,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s7",
+      "title": "Nothing",
+      "frames": 48,
+      "media": {
+        "poster": "media/frame-462.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s7.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            47
+          ],
+          "mean_seconds_per_frame": 20.8,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s8",
+      "title": "One more turn",
+      "frames": 96,
+      "media": {
+        "poster": "media/frame-544.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s8.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            48,
+            143
+          ],
+          "mean_seconds_per_frame": 18.8,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    },
+    {
+      "id": "s9",
+      "title": "Together",
+      "frames": 120,
+      "media": {
+        "poster": "media/poster.jpg"
+      },
+      "render": {
+        "scene": "generated/shot_s9.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            144,
+            263
+          ],
+          "mean_seconds_per_frame": 7.6,
+          "includes": "scene install and shader preparation of each vork render command"
+        }
+      }
+    }
+  ],
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 128,
+    "seed": 7,
+    "denoise": "OIDN",
+    "elapsed_seconds": 34.36,
+    "shots": [
+      {
+        "shot": "s1",
+        "frame_range": [
+          40,
+          40
+        ],
+        "elapsed_seconds": 21.74,
+        "scene_install_seconds": 9.472,
+        "frame_loop_seconds": 8.77,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s3",
+        "frame_range": [
+          150,
+          150
+        ],
+        "elapsed_seconds": 12.62,
+        "scene_install_seconds": 1.39,
+        "frame_loop_seconds": 9.538,
+        "pipeline_cache": "accepted"
+      }
+    ],
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": []
+}

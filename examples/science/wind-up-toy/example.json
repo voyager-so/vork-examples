@@ -1,0 +1,316 @@
+{
+  "title": "How does a wind-up toy keep time?",
+  "slug": "wind-up-toy",
+  "category": "science",
+  "tags": [
+    "explainer",
+    "narration",
+    "motion-graphics",
+    "2d-over-3d",
+    "labels",
+    "character-animation",
+    "mechanism",
+    "clockwork",
+    "procedural-modelling",
+    "procedural-textures",
+    "custom-shaders",
+    "volumes",
+    "depth-of-field",
+    "motion-blur",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 2122,
+  "render": {
+    "profile": "std/path",
+    "samples": 256,
+    "denoise": "OIDN",
+    "shutter_frames": 0.5,
+    "encode_filter": "none; the fades, cards and labels are in the 2D pass; shots joined in story order with the generated sound mix"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "title": "Clank",
+      "frames": 204,
+      "media": {
+        "poster": "media/frame-0108.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s01.json",
+        "overlay": "generated/o_s01.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            203
+          ],
+          "mean_seconds_per_frame": 33.2,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples",
+          "note": "measured on 181 of 204 frames; 23 frames came back without a timings sidecar"
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "title": "Let's look inside",
+      "frames": 114,
+      "media": {
+        "poster": "media/frame-0305.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s02.json",
+        "overlay": "generated/o_s02.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            113
+          ],
+          "mean_seconds_per_frame": 21.8,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "title": "The mainspring",
+      "frames": 140,
+      "media": {
+        "poster": "media/frame-0444.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s03.json",
+        "overlay": "generated/o_s03.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            139
+          ],
+          "mean_seconds_per_frame": 37.8,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "title": "A few frantic turns",
+      "frames": 154,
+      "media": {
+        "poster": "media/frame-0564.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s04.json",
+        "overlay": "generated/o_s04.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            153
+          ],
+          "mean_seconds_per_frame": 38.4,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "title": "The gear train",
+      "frames": 275,
+      "media": {
+        "poster": "media/frame-0811.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s05.json",
+        "overlay": "generated/o_s05.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            274
+          ],
+          "mean_seconds_per_frame": 38.4,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "title": "The escapement",
+      "frames": 366,
+      "media": {
+        "poster": "media/frame-1138.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s06.json",
+        "overlay": "generated/o_s06.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            365
+          ],
+          "mean_seconds_per_frame": 35.3,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "title": "A tiny shove",
+      "frames": 191,
+      "media": {
+        "poster": "media/frame-1332.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s07.json",
+        "overlay": "generated/o_s07.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            190
+          ],
+          "mean_seconds_per_frame": 35.2,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "title": "The pendulum",
+      "frames": 270,
+      "media": {
+        "poster": "media/frame-1644.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s08.json",
+        "overlay": "generated/o_s08.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            269
+          ],
+          "mean_seconds_per_frame": 35.0,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "title": "Eight a second",
+      "frames": 150,
+      "media": {
+        "poster": "media/frame-1860.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s09.json",
+        "overlay": "generated/o_s09.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            149
+          ],
+          "mean_seconds_per_frame": 37.1,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "title": "By stopping",
+      "frames": 258,
+      "media": {
+        "poster": "media/frame-2004.jpg"
+      },
+      "render": {
+        "scene": "generated/f_s10.json",
+        "overlay": "generated/o_s10.json",
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "frame_range": [
+            0,
+            257
+          ],
+          "mean_seconds_per_frame": 25.0,
+          "includes": "GPU time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 256 samples"
+        }
+      }
+    }
+  ],
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "vork": "0.7.0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 256,
+    "denoise": "OIDN",
+    "shots": [
+      {
+        "shot": "s03",
+        "frame_range": [
+          126,
+          126
+        ],
+        "elapsed_seconds": 55.48,
+        "scene_install_seconds": 4.014,
+        "frame_loop_seconds": 48.969,
+        "pipeline_cache": "accepted",
+        "overlay_elapsed_seconds": 0.69
+      },
+      {
+        "shot": "s06",
+        "frame_range": [
+          251,
+          251
+        ],
+        "elapsed_seconds": 42.47,
+        "scene_install_seconds": 0.779,
+        "frame_loop_seconds": 40.3,
+        "pipeline_cache": "accepted",
+        "overlay_elapsed_seconds": 0.75
+      },
+      {
+        "shot": "s10",
+        "frame_range": [
+          140,
+          140
+        ],
+        "elapsed_seconds": 47.94,
+        "scene_install_seconds": 8.674,
+        "frame_loop_seconds": 35.995,
+        "pipeline_cache": "accepted",
+        "overlay_elapsed_seconds": 0.69
+      }
+    ],
+    "elapsed_seconds": 148.02,
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": []
+}

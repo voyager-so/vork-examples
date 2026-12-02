@@ -314,6 +314,102 @@
     "clip": "examples/science/mirage/media/clip.mp4"
   },
   {
+    "slug": "wind-up-toy",
+    "title": "How does a wind-up toy keep time?",
+    "category": "science",
+    "tags": [
+      "explainer",
+      "narration",
+      "motion-graphics",
+      "2d-over-3d",
+      "labels",
+      "character-animation",
+      "mechanism",
+      "clockwork",
+      "procedural-modelling",
+      "procedural-textures",
+      "custom-shaders",
+      "volumes",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/science/wind-up-toy/media/poster.jpg",
+    "clip": "examples/science/wind-up-toy/media/clip.mp4",
+    "shots": [
+      {
+        "id": "s01",
+        "title": "Clank",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-0108.jpg"
+        }
+      },
+      {
+        "id": "s02",
+        "title": "Let's look inside",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-0305.jpg"
+        }
+      },
+      {
+        "id": "s03",
+        "title": "The mainspring",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-0444.jpg"
+        }
+      },
+      {
+        "id": "s04",
+        "title": "A few frantic turns",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-0564.jpg"
+        }
+      },
+      {
+        "id": "s05",
+        "title": "The gear train",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-0811.jpg"
+        }
+      },
+      {
+        "id": "s06",
+        "title": "The escapement",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-1138.jpg"
+        }
+      },
+      {
+        "id": "s07",
+        "title": "A tiny shove",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-1332.jpg"
+        }
+      },
+      {
+        "id": "s08",
+        "title": "The pendulum",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-1644.jpg"
+        }
+      },
+      {
+        "id": "s09",
+        "title": "Eight a second",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-1860.jpg"
+        }
+      },
+      {
+        "id": "s10",
+        "title": "By stopping",
+        "media": {
+          "poster": "examples/science/wind-up-toy/media/frame-2004.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "clank",
     "title": "Clank: One More Turn",
     "category": "stylized",

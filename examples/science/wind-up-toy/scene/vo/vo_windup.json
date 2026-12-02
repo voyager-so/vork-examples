@@ -1,0 +1,60 @@
+{
+ "total_seconds": 88.421,
+ "voice": "ElevenLabs multilingual v2 \"Brian\" via fal",
+ "lines": [
+  {
+   "line": 1,
+   "start": 1.0,
+   "end": 8.34,
+   "text": "This is Clank. Wind him up and he doesn't fire across the desk in one go. He ticks along, step by step, until he runs down."
+  },
+  {
+   "line": 2,
+   "start": 9.04,
+   "end": 13.063,
+   "text": "So why doesn't all that energy come out at once? Let's look inside."
+  },
+  {
+   "line": 3,
+   "start": 13.763,
+   "end": 25.309,
+   "text": "Every turn of the key coils a ribbon of steel tighter: the mainspring, Clank's battery. And it is impatient. Hook it straight to a wheel, and it spins out in a few frantic turns."
+  },
+  {
+   "line": 4,
+   "start": 26.009,
+   "end": 36.693,
+   "text": "So the spring drives a chain of gears. Each big wheel turns a smaller one faster, until a strong, slow pull becomes a quick, gentle spin. But fast is exactly what we don't want\u2026"
+  },
+  {
+   "line": 5,
+   "start": 37.393,
+   "end": 51.97,
+   "text": "\u2026so the last wheel is a prisoner. This is the escapement: a wheel with hooked teeth, and an anchor rocking over it. It catches a tooth\u2026 rocks\u2026 lets it slip\u2026 and catches the next. Tick. Tock."
+  },
+  {
+   "line": 6,
+   "start": 52.67,
+   "end": 59.958,
+   "text": "Each escaping tooth gives the anchor a tiny shove to keep it rocking, and how fast it rocks sets the pace of the whole machine."
+  },
+  {
+   "line": 7,
+   "start": 60.658,
+   "end": 71.185,
+   "text": "Make that rocking steady, and you can tell time. In 1656, Christiaan Huygens let a pendulum keep the beat, and clocks became accurate to about fifteen seconds a day."
+  },
+  {
+   "line": 8,
+   "start": 71.885,
+   "end": 77.449,
+   "text": "A good wristwatch does this eight times a second: almost seven hundred thousand stops a day."
+  },
+  {
+   "line": 9,
+   "start": 78.149,
+   "end": 86.221,
+   "text": "So a clock doesn't keep time by moving. It keeps time by stopping. Every tick you hear\u2026 is a machine catching itself."
+  }
+ ]
+}

@@ -33,6 +33,19 @@ def save_hdr(path, rgb):
         f.write(rgbe.tobytes())
 
 
+def cached(out, names, make):
+    """Generate a group of files as one cache entry. Skips only when every file is present; otherwise make(path)
+    writes the whole group into a staging folder (path(name) gives each file's staging path) and the files move
+    into out only after all of them are written, so an interrupted run leaves no half-written group behind."""
+    if all(os.path.exists(os.path.join(out, nm)) for nm in names):
+        return
+    stage = os.path.join(out, ".staging")
+    os.makedirs(stage, exist_ok=True)
+    make(lambda nm: os.path.join(stage, nm))
+    for nm in names:
+        os.replace(os.path.join(stage, nm), os.path.join(out, nm))
+
+
 def stone_micro(n=1024):
     """Granite micro-relief (tiling, applied per cobble with offset UVs): normal + roughness modulation."""
     h = spectral(n, 2.4, seed=1, fmin=2) * 0.6 + spectral(n, 1.2, seed=2, fmin=40) * 0.25
@@ -135,19 +148,23 @@ def write_all(out):
         if nc:
             imgs[name]["color_space"] = "Non-Color"
 
-    if not os.path.exists(f"{out}/stone_n.png"):
+    def set_maps(path):
         n, r, a = stone_micro()
-        Image.fromarray(enc_normal(n)).save(f"{out}/stone_n.png"); save_gray(f"{out}/stone_r.png", r); save_gray(f"{out}/stone_a.png", a)
+        Image.fromarray(enc_normal(n)).save(path("stone_n.png")); save_gray(path("stone_r.png"), r); save_gray(path("stone_a.png"), a)
         n, a = brick_micro()
-        Image.fromarray(enc_normal(n)).save(f"{out}/brick_n.png"); save_gray(f"{out}/brick_a.png", a)
+        Image.fromarray(enc_normal(n)).save(path("brick_n.png")); save_gray(path("brick_a.png"), a)
         n, a = mortar()
-        Image.fromarray(enc_normal(n)).save(f"{out}/mortar_n.png"); save_rgb(f"{out}/mortar_a.png", a)
+        Image.fromarray(enc_normal(n)).save(path("mortar_n.png")); save_rgb(path("mortar_a.png"), a)
         n, a, r = iron_paint()
-        Image.fromarray(enc_normal(n)).save(f"{out}/iron_n.png"); save_rgb(f"{out}/iron_a.png", a); save_gray(f"{out}/iron_r.png", r)
-        save_hdr(f"{out}/sky.hdr", sky())
-    if not os.path.exists(f"{out}/wood_n.png"):
+        Image.fromarray(enc_normal(n)).save(path("iron_n.png")); save_rgb(path("iron_a.png"), a); save_gray(path("iron_r.png"), r)
+        save_hdr(path("sky.hdr"), sky())
+    cached(out, ["stone_n.png", "stone_r.png", "stone_a.png", "brick_n.png", "brick_a.png", "mortar_n.png", "mortar_a.png",
+                 "iron_n.png", "iron_a.png", "iron_r.png", "sky.hdr"], set_maps)
+
+    def wood_maps(path):
         n, a, r = wood()
-        Image.fromarray(enc_normal(n)).save(f"{out}/wood_n.png"); save_rgb(f"{out}/wood_a.png", a); save_gray(f"{out}/wood_r.png", r)
+        Image.fromarray(enc_normal(n)).save(path("wood_n.png")); save_rgb(path("wood_a.png"), a); save_gray(path("wood_r.png"), r)
+    cached(out, ["wood_n.png", "wood_a.png", "wood_r.png"], wood_maps)
     for nm in ("stone_n", "brick_n", "mortar_n", "wood_n", "iron_n"):
         reg(nm, f"tex/{nm}.png", True)
     for nm in ("stone_r", "stone_a", "brick_a", "wood_r", "iron_r"):
@@ -161,10 +178,13 @@ def write_all(out):
 def write_robot(out):
     import robot as RB
     import moth as MO
-    if not os.path.exists(f"{out}/pip_a.png"):
+
+    def maps(path):
         a, r, m = RB.wear_texture(2048)
-        save_rgb(f"{out}/pip_a.png", a); save_gray(f"{out}/pip_r.png", r); save_gray(f"{out}/pip_m.png", m)
-        save_rgb(f"{out}/moth_wing.png", MO.wing_texture(512))
+        save_rgb(path("pip_a.png"), a); save_gray(path("pip_r.png"), r); save_gray(path("pip_m.png"), m)
+        save_rgb(path("moth_wing.png"), MO.wing_texture(512))
+    os.makedirs(out, exist_ok=True)
+    cached(out, ["pip_a.png", "pip_r.png", "pip_m.png", "moth_wing.png"], maps)
     imgs = {"pip_a": {"file": "tex/pip_a.png"}, "pip_r": {"file": "tex/pip_r.png", "color_space": "Non-Color"},
             "pip_m": {"file": "tex/pip_m.png", "color_space": "Non-Color"},
             "moth_wing": {"file": "tex/moth_wing.png"}}

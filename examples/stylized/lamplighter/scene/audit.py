@@ -13,6 +13,7 @@ import anim as A
 from mesh import T, Ry, Rz
 
 PARTS = None
+LAMP = None          # setpiece.lamp(), built on first use
 LIMITS = {"foot_penetration": 0.0025, "planted_gap": 0.004, "slide_mm_per_frame": 0.5, "body_penetration": 0.003,
           "hand_in_body": 0.0, "grip_miss": 0.002, "hand_penetration": 0.006, "moth_perch_gap": 0.0015}
 
@@ -23,14 +24,40 @@ def _verts(name, n=400):
     return np.c_[m.p[idx], np.ones(len(idx))]
 
 
+def lamp_parts():
+    """setpiece.lamp(), built once."""
+    global LAMP
+    LAMP = SP.lamp() if LAMP is None else LAMP
+    return LAMP
+
+
 def lamp_radius(y):
-    """Outer radius of the lamp post at height y (from the revolve profiles in setpiece.lamp)."""
-    prof = [(0.0, 0.19), (0.07, 0.165), (0.14, 0.14), (0.22, 0.12), (0.32, 0.105), (0.42, 0.098), (0.5, 0.11), (0.6, 0.07),
-            (1.2, 0.062), (2.2, 0.055), (3.0, 0.05), (3.25, 0.06), (3.36, 0.09), (3.5, 0.12), (3.56, 0.13), (3.62, 0.125)]
-    ys = [a for a, b in prof]; rs = [b for a, b in prof]
-    if y < 0 or y > 3.62:
-        return -1
-    return float(np.interp(y, ys, rs))
+    """Outer radius of the round lamp post (base, column, rings, capital) at heights y, -1 where there is none.
+    Read off the meshes setpiece.lamp() renders: each revolved part's widest vertex on each of its rows,
+    interpolated between rows the way its surface runs."""
+    y = np.asarray(y, np.float64)
+    if "rows" not in lamp_parts():
+        rows = []
+        for m in LAMP["post"]:
+            r = np.hypot(m.p[:, 0] - SP.LAMP[0], m.p[:, 2] - SP.LAMP[2])
+            ys, inv = np.unique(np.round(m.p[:, 1].astype(np.float64), 6), return_inverse=True)
+            rmax = np.zeros(len(ys)); np.maximum.at(rmax, inv.reshape(-1), r)
+            rows.append((ys, rmax))
+        LAMP["rows"] = rows
+    out = np.full(y.shape, -1.0)
+    for ys, rmax in LAMP["rows"]:
+        out = np.where((y >= ys[0]) & (y <= ys[-1]), np.maximum(out, np.interp(y, ys, rmax)), out)
+    return out
+
+
+def seg_dist(pw, pts, radius):
+    """Distance from points to a polyline tube of the given radius."""
+    best = np.full(len(pw), np.inf)
+    for a, b in zip(pts[:-1], pts[1:]):
+        ab = b - a
+        t = np.clip(((pw - a) @ ab) / (ab @ ab), 0, 1)
+        best = np.minimum(best, np.linalg.norm(pw - (a + t[:, None] * ab), axis=1))
+    return best - radius
 
 
 def crate_boxes(sh, t):
@@ -61,18 +88,21 @@ def sdf_scene(pw, sh, t, hf, skip_ground=False):
     for i, M in enumerate(crate_boxes(sh, t)):
         d[f"crate{i}"] = sdf_box(pw, M, SP.CRATE / 2).min()
     r = np.hypot(x - SP.LAMP[0], z - SP.LAMP[2])
-    lr = np.array([lamp_radius(v) for v in y])
+    lr = lamp_radius(y)
     dl = np.where(lr > 0, r - lr, 1.0)
     d["lamp_post"] = dl.min()
-    # lantern box (approx, flared): half width 0.12..0.18 over 3.62..4.12
-    inl = (y > SP.LAMP_H) & (y < SP.LAMP_H + 0.55)
+    for k, arm in enumerate(lamp_parts()["arms"]):
+        d[f"lamp_arm{k}"] = seg_dist(pw, arm, SP.ARM_R).min()
+    # lantern: a square frustum, the frame bars' radius outside the corners (setpiece.lamp)
+    inl = (y > SP.LAMP_H - SP.LANTERN_FRAME_R) & (y < SP.LAMP_H + SP.LANTERN_H + SP.LANTERN_FRAME_R)
     if inl.any():
-        hw = 0.12 + (y - SP.LAMP_H) / 0.5 * 0.06
+        f = np.clip((y - SP.LAMP_H) / SP.LANTERN_H, 0, 1)
+        hw = SP.LANTERN_HB + (SP.LANTERN_HT - SP.LANTERN_HB) * f + SP.LANTERN_FRAME_R
         q = np.maximum(np.abs(x - SP.LAMP[0]) - hw, np.abs(z - SP.LAMP[2]) - hw)
         d["lantern"] = np.where(inl, q, 1.0).min()
     # ladder bar
-    ax = np.clip(x, SP.LAMP[0] - 0.42, SP.LAMP[0] + 0.42)
-    d["bar"] = (np.sqrt((x - ax) ** 2 + (y - 3.3) ** 2 + (z - SP.LAMP[2]) ** 2) - 0.016).min()
+    ax = np.clip(x, SP.LAMP[0] - SP.BAR_HALF, SP.LAMP[0] + SP.BAR_HALF)
+    d["bar"] = (np.sqrt((x - ax) ** 2 + (y - SP.BAR_Y) ** 2 + (z - SP.LAMP[2]) ** 2) - SP.BAR_R).min()
     d["pipe"] = (np.hypot(x - SP.PIPE[0], z - SP.PIPE[2]) - (SP.PIPE_R + 0.011)).min()
     k = min(d, key=d.get)
     return d[k], k, d
@@ -104,7 +134,7 @@ def check(sh, samples, mstates, info):
             note("foot_penetration", -dist, t, f"{s} into {what}")
             if planted:
                 if what == "bar" or dd.get("bar", 1) < 0.01:
-                    dist = FM[1, 3] - 3.316; what = "bar (sole above bar top)"
+                    dist = FM[1, 3] - (SP.BAR_Y + SP.BAR_R); what = "bar (sole above bar top)"
                 note("planted_gap", dist, t, f"{s} above {what}")
             # leg length
             note("leg_too_long", K["leglen" + s] - RB.LEG_MAX, t, s)

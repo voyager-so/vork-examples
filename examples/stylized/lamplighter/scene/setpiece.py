@@ -18,6 +18,10 @@ PIPE_R = 0.045
 CRATE = 0.46                               # crate edge
 CRATE_POS = np.array([-0.18, 0.0, -2.45])  # stack position (bottom crate centre on ground)
 COBBLE_TOP = 0.026                         # mean top height of cobbles
+BAR_Y, BAR_HALF, BAR_R = 3.3, 0.42, 0.016   # the lamp's ladder bar: height, half length along x, radius
+ARM_R = 0.007                              # the four arms from the capital up to the lantern's corners
+LANTERN_HB, LANTERN_HT, LANTERN_H = 0.12, 0.18, 0.5   # lantern half width at the bottom and top, height
+LANTERN_FRAME_R = 0.012                    # radius of the lantern's frame bars (the corner posts are 0.011)
 
 rng = np.random.default_rng(7)
 N3 = Noise3(3)
@@ -353,11 +357,12 @@ def lamp():
     iron.append(col)
     for yy, rr in ((0.62, 0.078), (1.6, 0.066), (3.18, 0.06)):
         iron.append(torus(rr, 0.012, 64, 16).xf(T(0, yy, 0)))
+    post = list(iron)      # the round post from the ground to the capital, for the geometry audit
     # ladder bar (cross arm) toward the wall (-x) and the street (+x)
-    arm_y = 3.3
-    iron.append(tube([[-0.42, arm_y, 0], [0.42, arm_y, 0]], 0.016, segs=20))
+    arm_y = BAR_Y
+    iron.append(tube([[-BAR_HALF, arm_y, 0], [BAR_HALF, arm_y, 0]], BAR_R, segs=20))
     for sx in (-1, 1):
-        iron.append(sphere(0.026, 24, 12).xf(T(sx * 0.42, arm_y, 0)))
+        iron.append(sphere(0.026, 24, 12).xf(T(sx * BAR_HALF, arm_y, 0)))
         # scroll brace under the arm
         pts = [[sx * (0.05 + 0.3 * t), arm_y - 0.22 * (1 - t) ** 1.6 - 0.02, 0] for t in np.linspace(0, 1, 24)]
         iron.append(tube(pts, 0.009, segs=12))
@@ -366,11 +371,14 @@ def lamp():
     iron.append(revolve([(0.0, 3.25), (0.06, 3.25), (0.088, 3.33), (0.082, 3.39), (0.05, 3.44), (0.03, 3.48),
                          (0.022, 3.52), (0.0, 3.52)], segs=64, sub=2))
     iron.append(torus(0.024, 0.006, 32, 10).xf(T(0, 3.505, 0)))
+    post += iron[-2:]
+    arms = []
     for (bx, bz) in ((0.12, 0.12), (-0.12, 0.12), (-0.12, -0.12), (0.12, -0.12)):
         pts = [[bx * (0.25 + 0.75 * t), 3.47 + (LAMP_H - 3.47) * t ** 0.7, bz * (0.25 + 0.75 * t)] for t in np.linspace(0, 1, 14)]
-        iron.append(tube(pts, 0.007, segs=10))
+        iron.append(tube(pts, ARM_R, segs=10))
+        arms.append(np.asarray(pts) + LAMP)
     # lantern: four-sided, flaring outward towards the top
-    hb, ht, H = 0.12, 0.18, 0.5
+    hb, ht, H = LANTERN_HB, LANTERN_HT, LANTERN_H
     y0 = LAMP_H; y1 = LAMP_H + H
     corners_b = [(hb, hb), (-hb, hb), (-hb, -hb), (hb, -hb)]
     corners_t = [(ht, ht), (-ht, ht), (-ht, -ht), (ht, -ht)]
@@ -378,9 +386,9 @@ def lamp():
         iron.append(tube([[bx, y0, bz], [tx, y1, tz]], 0.011, segs=12))
     for k in range(4):
         a = corners_b[k]; b = corners_b[(k + 1) % 4]
-        iron.append(tube([[a[0], y0, a[1]], [b[0], y0, b[1]]], 0.012, segs=12))
+        iron.append(tube([[a[0], y0, a[1]], [b[0], y0, b[1]]], LANTERN_FRAME_R, segs=12))
         a = corners_t[k]; b = corners_t[(k + 1) % 4]
-        iron.append(tube([[a[0], y1, a[1]], [b[0], y1, b[1]]], 0.012, segs=12))
+        iron.append(tube([[a[0], y1, a[1]], [b[0], y1, b[1]]], LANTERN_FRAME_R, segs=12))
     # glass panes (thin-walled), inset slightly
     glass = []
     for k in range(4):
@@ -411,7 +419,8 @@ def lamp():
     # access door hinge flap on the lantern bottom (where the robot touches the flame in)
     out = {"iron": merge(iron).xf(T(x, 0, z)), "glass": merge(glass).xf(T(x, 0, z)),
            "mantle": mantle.xf(T(x, 0, z)), "brass": merge(brass).xf(T(x, 0, z)),
-           "mantle_pos": np.array([x, y0 + 0.195, z]), "arm_y": arm_y, "lantern_y": (y0, y1)}
+           "mantle_pos": np.array([x, y0 + 0.195, z]), "arm_y": arm_y, "lantern_y": (y0, y1),
+           "post": [m.xf(T(x, 0, z)) for m in post], "arms": arms}
     return out
 
 

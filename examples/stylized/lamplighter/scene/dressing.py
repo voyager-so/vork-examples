@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from mesh import (Mesh, merge, T, S, Rx, Ry, Rz, revolve, tube, box, rounded_box, sphere, torus, quad,
                   recompute_normals, grid_surface, superellipsoid)
 from noise import Noise3, spectral, to_u8, lin2srgb
+from textures import cached
 import setpiece as SP
 
 rng = np.random.default_rng(41)
@@ -74,64 +75,70 @@ def poster_images(out):
              ("poster2", (60, 80, 110), (230, 210, 170), ["DR. FELL'S", "TONIC", "cures all ills"], "DejaVuSerif.ttf"),
              ("poster3", (200, 150, 60), (40, 30, 25), ["DANCE", "SAT 8 PM"], "DejaVuSans-Bold.ttf"),
              ("poster4", (225, 215, 195), (30, 30, 30), ["LOST CAT", "answers to", "BISCUIT"], "DejaVuSerif-Bold.ttf")]
-    for name, bg, fg, lines, face in specs:
-        if os.path.exists(f"{out}/{name}_c.png"):
-            continue
-        Wd, Ht = 512, 720
-        im = Image.new("RGB", (Wd, Ht), bg)
-        d = ImageDraw.Draw(im)
-        y = 60
-        for i, ln in enumerate(lines):
-            size = 120 if i == 0 or len(ln) < 8 else 64
-            f = fit_font(d, ln, face, size, Wd - 70)
-            tw = d.textlength(ln, font=f)
-            d.text(((Wd - tw) / 2, y), ln, fill=fg, font=f)
-            y += size + 40
-        d.rectangle([24, 24, Wd - 24, Ht - 24], outline=fg, width=6)
-        a = np.asarray(im).astype(np.float32) / 255
-        # age: yellowing, blotches, fading, rain streaks
-        nz = spectral(max(Wd, Ht), 2.2, seed=len(name) * 7, fmin=2)[:Ht, :Wd]
-        streak = spectral(max(Wd, Ht), 1.5, seed=len(name) * 11, fmin=2, aniso=(1.0, 0.08))[:Ht, :Wd]
-        a = a * (0.82 + 0.1 * nz[..., None]) + np.array([0.06, 0.04, -0.02]) * 0.6
-        a = a * (1 - 0.18 * np.clip(streak, 0, 3)[..., None] * np.linspace(0.3, 1, Ht)[:, None, None])
-        a = np.clip(a, 0, 1)
-        # torn opacity: ragged edges, a torn-off corner
-        op = np.ones((Ht, Wd))
-        edge = spectral(max(Wd, Ht), 1.2, seed=len(name) * 13, fmin=4)[:Ht, :Wd]
-        yy, xx = np.mgrid[0:Ht, 0:Wd]
-        dist = np.minimum.reduce([xx, Wd - xx, yy, Ht - yy]).astype(np.float32)
-        op[dist < 10 + 8 * edge] = 0
-        tear = (xx / Wd + (Ht - yy) / Ht) < 0.38 + 0.05 * edge
-        if name in ("poster1", "poster3"):
-            op[tear] = 0
-        Image.fromarray(to_u8(a)).save(f"{out}/{name}_c.png")
-        Image.fromarray(to_u8(op)).save(f"{out}/{name}_o.png")
-    # painted shop sign
-    if not os.path.exists(f"{out}/sign_c.png"):
-        Wd, Ht = 1600, 300
-        im = Image.new("RGB", (Wd, Ht), (32, 52, 44))
-        d = ImageDraw.Draw(im)
-        txt = "E. FLICKETT & SONS"
-        f = fit_font(d, txt, "DejaVuSerif-Bold.ttf", 150, Wd - 120)
-        tw = d.textlength(txt, font=f)
-        d.text(((Wd - tw) / 2, 50), txt, fill=(206, 170, 96), font=f)
-        f2 = font("DejaVuSerif-Italic.ttf", 54)
-        t2 = "Lamps  -  Oil  -  Wicks"
-        d.text(((Wd - d.textlength(t2, font=f2)) / 2, 215), t2, fill=(196, 180, 150), font=f2)
-        d.rectangle([14, 14, Wd - 14, Ht - 14], outline=(206, 170, 96), width=8)
-        a = np.asarray(im).astype(np.float32) / 255
-        nz = spectral(Wd, 2.0, seed=77, fmin=3)[:Ht, :Wd]
-        flake = spectral(Wd, 0.9, seed=78, fmin=20)[:Ht, :Wd] > 1.3
-        wood = np.array([0.33, 0.26, 0.2])
-        a = a * (0.8 + 0.12 * nz[..., None])
-        a[flake] = wood * (0.8 + 0.2 * nz[flake][:, None])
-        Image.fromarray(to_u8(a)).save(f"{out}/sign_c.png")
+    for spec in specs:
+        cached(out, [f"{spec[0]}_c.png", f"{spec[0]}_o.png"], lambda path, spec=spec: poster_image(path, *spec))
+    cached(out, ["sign_c.png"], sign_image)
     imgs = {}
     for name in ("poster1", "poster2", "poster3", "poster4"):
         imgs[name + "_c"] = {"file": f"tex/{name}_c.png"}
         imgs[name + "_o"] = {"file": f"tex/{name}_o.png", "color_space": "Non-Color"}
     imgs["sign_c"] = {"file": "tex/sign_c.png"}
     return imgs
+
+
+def poster_image(path, name, bg, fg, lines, face):
+    """One aged, torn poster: colour and opacity maps."""
+    Wd, Ht = 512, 720
+    im = Image.new("RGB", (Wd, Ht), bg)
+    d = ImageDraw.Draw(im)
+    y = 60
+    for i, ln in enumerate(lines):
+        size = 120 if i == 0 or len(ln) < 8 else 64
+        f = fit_font(d, ln, face, size, Wd - 70)
+        tw = d.textlength(ln, font=f)
+        d.text(((Wd - tw) / 2, y), ln, fill=fg, font=f)
+        y += size + 40
+    d.rectangle([24, 24, Wd - 24, Ht - 24], outline=fg, width=6)
+    a = np.asarray(im).astype(np.float32) / 255
+    # age: yellowing, blotches, fading, rain streaks
+    nz = spectral(max(Wd, Ht), 2.2, seed=len(name) * 7, fmin=2)[:Ht, :Wd]
+    streak = spectral(max(Wd, Ht), 1.5, seed=len(name) * 11, fmin=2, aniso=(1.0, 0.08))[:Ht, :Wd]
+    a = a * (0.82 + 0.1 * nz[..., None]) + np.array([0.06, 0.04, -0.02]) * 0.6
+    a = a * (1 - 0.18 * np.clip(streak, 0, 3)[..., None] * np.linspace(0.3, 1, Ht)[:, None, None])
+    a = np.clip(a, 0, 1)
+    # torn opacity: ragged edges, a torn-off corner
+    op = np.ones((Ht, Wd))
+    edge = spectral(max(Wd, Ht), 1.2, seed=len(name) * 13, fmin=4)[:Ht, :Wd]
+    yy, xx = np.mgrid[0:Ht, 0:Wd]
+    dist = np.minimum.reduce([xx, Wd - xx, yy, Ht - yy]).astype(np.float32)
+    op[dist < 10 + 8 * edge] = 0
+    tear = (xx / Wd + (Ht - yy) / Ht) < 0.38 + 0.05 * edge
+    if name in ("poster1", "poster3"):
+        op[tear] = 0
+    Image.fromarray(to_u8(a)).save(path(f"{name}_c.png"))
+    Image.fromarray(to_u8(op)).save(path(f"{name}_o.png"))
+
+
+def sign_image(path):
+    """The painted shop sign."""
+    Wd, Ht = 1600, 300
+    im = Image.new("RGB", (Wd, Ht), (32, 52, 44))
+    d = ImageDraw.Draw(im)
+    txt = "E. FLICKETT & SONS"
+    f = fit_font(d, txt, "DejaVuSerif-Bold.ttf", 150, Wd - 120)
+    tw = d.textlength(txt, font=f)
+    d.text(((Wd - tw) / 2, 50), txt, fill=(206, 170, 96), font=f)
+    f2 = font("DejaVuSerif-Italic.ttf", 54)
+    t2 = "Lamps  -  Oil  -  Wicks"
+    d.text(((Wd - d.textlength(t2, font=f2)) / 2, 215), t2, fill=(196, 180, 150), font=f2)
+    d.rectangle([14, 14, Wd - 14, Ht - 14], outline=(206, 170, 96), width=8)
+    a = np.asarray(im).astype(np.float32) / 255
+    nz = spectral(Wd, 2.0, seed=77, fmin=3)[:Ht, :Wd]
+    flake = spectral(Wd, 0.9, seed=78, fmin=20)[:Ht, :Wd] > 1.3
+    wood = np.array([0.33, 0.26, 0.2])
+    a = a * (0.8 + 0.12 * nz[..., None])
+    a[flake] = wood * (0.8 + 0.2 * nz[flake][:, None])
+    Image.fromarray(to_u8(a)).save(path("sign_c.png"))
 
 
 # ------------------------------------------------------------------ pieces
@@ -403,8 +410,10 @@ def lit_windows():
 
 def ghost_sign_image(out):
     """Faded painted advertising lettering for a brick wall (alpha via opacity map)."""
-    if os.path.exists(f"{out}/ghost_c.png"):
-        return
+    cached(out, ["ghost_c.png", "ghost_o.png"], ghost_maps)
+
+
+def ghost_maps(path):
     Wd, Ht = 2048, 640
     im = Image.new("L", (Wd, Ht), 0)
     d = ImageDraw.Draw(im)
@@ -419,9 +428,9 @@ def ghost_sign_image(out):
     wear = spectral(Wd, 1.6, seed=91, fmin=6)[:Ht, :Wd]
     flake = spectral(Wd, 0.7, seed=92, fmin=40)[:Ht, :Wd]
     op = a * np.clip(0.75 + 0.35 * wear, 0, 1) * (flake < 1.0)
-    Image.fromarray(to_u8(op * 0.85)).save(f"{out}/ghost_o.png")
+    Image.fromarray(to_u8(op * 0.85)).save(path("ghost_o.png"))
     col = np.ones((Ht, Wd, 3)) * np.array([0.78, 0.74, 0.62]) * (0.85 + 0.1 * wear[..., None])
-    Image.fromarray(to_u8(col)).save(f"{out}/ghost_c.png")
+    Image.fromarray(to_u8(col)).save(path("ghost_c.png"))
 
 
 def ghost_sign():

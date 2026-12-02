@@ -40,7 +40,7 @@ def build_set():
                                  "transmission_color": [0.92, 0.9, 0.82], "base_color": [1, 1, 1]}},
         "mantle": {"inputs": {"base_color": [0.85, 0.8, 0.7], "specular_roughness": 0.9, "emission_luminance": 0.0,
                               "emission_color": [1.0, 0.62, 0.28]}},
-        "brass": {"inputs": {"base_color": [0.75, 0.55, 0.28], "base_metalness": 1.0, "specular_roughness": 0.35}},
+        "aged_brass": {"inputs": {"base_color": [0.75, 0.55, 0.28], "base_metalness": 1.0, "specular_roughness": 0.35}},
         "pipe": {"inputs": {"base_color": [0.04, 0.045, 0.045], "specular_roughness": 0.35, "coat_weight": 0.4,
                             "coat_roughness": 0.2}},
         "wood": surf_mat("wood_a", "wood_n", "wood_r", ns=1.0, amix=1.0, uvs=1.0),
@@ -95,7 +95,7 @@ def build_set():
             if y0 <= 0.01:
                 d, knob = SP.door(z0, z1, side)
                 mesh_node(f"door{'LR'[side > 0]}{int(-z0 * 10)}", d, "door")
-                mesh_node(f"knob{'LR'[side > 0]}{int(-z0 * 10)}", knob, "brass")
+                mesh_node(f"knob{'LR'[side > 0]}{int(-z0 * 10)}", knob, "aged_brass")
                 continue
             fr, gl, sl, rm = SP.window(z0, z1, y0, y1, side)
             frs.append(fr); gls.append(gl); sls.append(sl); rms.append(rm)
@@ -106,11 +106,13 @@ def build_set():
         mesh_node(f"roof{'LR'[side > 0]}", SP.roofline(side), "darkstone")
     L = SP.lamp()
     mesh_node("lamp_iron", L["iron"], "iron")
-    # Workaround: the lamp's lights sit inside the lantern, and a shadow ray to a point or spot light cannot pass
-    # refractive glass, so the lantern glass, the mantle and the burner cast no shadow; otherwise no light gets out.
+    # Workaround: a shadow ray cannot pass glass (vork 0.7.0 blocks direct light at transmissive surfaces), so the
+    # lantern glass casts no shadow; otherwise the lamp's light could not get out and the sky would cast a solid
+    # shadow of the panes. The mantle and the burner enclose the lamp's own lights: they are tagged so that
+    # film.py leaves them out of those lights' shadows only, and they shadow every other light as usual.
     mesh_node("lamp_glass", L["glass"], "lampglass", visible_shadow=False)
-    mesh_node("lamp_mantle", L["mantle"], "mantle", visible_shadow=False)
-    mesh_node("lamp_brass", L["brass"], "brass", visible_shadow=False)
+    mesh_node("lamp_mantle", L["mantle"], "mantle", light_link_tags=["lantern_core"])
+    mesh_node("lamp_brass", L["brass"], "aged_brass", light_link_tags=["lantern_core"])
     info["lamp"] = L
     pipe, brackets = SP.drainpipe()
     mesh_node("drainpipe", pipe, "pipe")

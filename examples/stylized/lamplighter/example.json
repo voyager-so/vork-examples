@@ -51,11 +51,13 @@
             0,
             77
           ],
-          "mean_seconds_per_frame": 35.8,
+          "mean_seconds_per_frame": 30.4,
           "includes": "scene install and shader preparation of each vork render command",
           "frames_per_batch": [
-            40,
-            38
+            20,
+            20,
+            20,
+            18
           ]
         }
       }
@@ -76,11 +78,12 @@
             0,
             71
           ],
-          "mean_seconds_per_frame": 28.7,
+          "mean_seconds_per_frame": 22.4,
           "includes": "scene install and shader preparation of each vork render command",
           "frames_per_batch": [
-            36,
-            36
+            24,
+            24,
+            24
           ]
         }
       }
@@ -101,8 +104,12 @@
             0,
             35
           ],
-          "mean_seconds_per_frame": 30.1,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 23.4,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            18,
+            18
+          ]
         }
       }
     },
@@ -122,8 +129,13 @@
             0,
             59
           ],
-          "mean_seconds_per_frame": 22.9,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 19.6,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            20,
+            20,
+            20
+          ]
         }
       }
     },
@@ -143,8 +155,12 @@
             0,
             29
           ],
-          "mean_seconds_per_frame": 11.6,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 12.9,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            15,
+            15
+          ]
         }
       }
     },
@@ -164,8 +180,13 @@
             0,
             59
           ],
-          "mean_seconds_per_frame": 15.5,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 15.6,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            20,
+            20,
+            20
+          ]
         }
       }
     },
@@ -185,8 +206,14 @@
             0,
             83
           ],
-          "mean_seconds_per_frame": 12.8,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 14.8,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            21,
+            21,
+            21,
+            21
+          ]
         }
       }
     },
@@ -206,8 +233,12 @@
             0,
             35
           ],
-          "mean_seconds_per_frame": 31.8,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 25.4,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            18,
+            18
+          ]
         }
       }
     },
@@ -227,8 +258,12 @@
             0,
             41
           ],
-          "mean_seconds_per_frame": 15.4,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 18.1,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            21,
+            21
+          ]
         }
       }
     },
@@ -248,8 +283,13 @@
             0,
             59
           ],
-          "mean_seconds_per_frame": 9.9,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 11.8,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            20,
+            20,
+            20
+          ]
         }
       }
     },
@@ -269,8 +309,13 @@
             0,
             71
           ],
-          "mean_seconds_per_frame": 12.8,
-          "includes": "scene install and shader preparation of each vork render command"
+          "mean_seconds_per_frame": 10.0,
+          "includes": "scene install and shader preparation of each vork render command",
+          "frames_per_batch": [
+            24,
+            24,
+            24
+          ]
         }
       }
     },
@@ -290,11 +335,13 @@
             0,
             83
           ],
-          "mean_seconds_per_frame": 17.8,
+          "mean_seconds_per_frame": 14.3,
           "includes": "scene install and shader preparation of each vork render command",
           "frames_per_batch": [
-            24,
-            60
+            21,
+            21,
+            21,
+            21
           ]
         }
       }
@@ -312,72 +359,391 @@
     "samples": 128,
     "seed": 7,
     "denoise": "OIDN",
-    "elapsed_seconds": 795.74,
+    "elapsed_seconds": 12869.93,
     "shots": [
       {
-        "shot": "s9",
+        "shot": "s1",
         "frame_range": [
-          42,
-          42
+          0,
+          19
         ],
-        "elapsed_seconds": 160.02,
-        "scene_install_seconds": 140.812,
-        "frame_loop_seconds": 15.723,
-        "pipeline_cache": "accepted"
-      },
-      {
-        "shot": "s5",
-        "frame_range": [
-          44,
-          44
-        ],
-        "elapsed_seconds": 102.29,
-        "scene_install_seconds": 86.045,
-        "frame_loop_seconds": 12.67,
+        "elapsed_seconds": 607.75,
+        "scene_install_seconds": 19.472,
+        "frame_loop_seconds": 583.261,
         "pipeline_cache": "accepted"
       },
       {
         "shot": "s1",
         "frame_range": [
-          30,
-          30
+          20,
+          39
         ],
-        "elapsed_seconds": 169.88,
-        "scene_install_seconds": 135.38,
-        "frame_loop_seconds": 31.214,
+        "elapsed_seconds": 614.31,
+        "scene_install_seconds": 19.478,
+        "frame_loop_seconds": 588.82,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s1",
+        "frame_range": [
+          40,
+          59
+        ],
+        "elapsed_seconds": 587.03,
+        "scene_install_seconds": 18.776,
+        "frame_loop_seconds": 563.002,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s1",
+        "frame_range": [
+          60,
+          77
+        ],
+        "elapsed_seconds": 561.0,
+        "scene_install_seconds": 19.385,
+        "frame_loop_seconds": 536.039,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s1b",
+        "frame_range": [
+          0,
+          23
+        ],
+        "elapsed_seconds": 497.83,
+        "scene_install_seconds": 12.32,
+        "frame_loop_seconds": 481.175,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s1b",
+        "frame_range": [
+          24,
+          47
+        ],
+        "elapsed_seconds": 600.78,
+        "scene_install_seconds": 18.414,
+        "frame_loop_seconds": 576.964,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s1b",
+        "frame_range": [
+          48,
+          71
+        ],
+        "elapsed_seconds": 512.46,
+        "scene_install_seconds": 18.469,
+        "frame_loop_seconds": 489.229,
         "pipeline_cache": "accepted"
       },
       {
         "shot": "s2",
         "frame_range": [
-          20,
-          20
+          0,
+          17
         ],
-        "elapsed_seconds": 111.59,
-        "scene_install_seconds": 86.439,
-        "frame_loop_seconds": 22.313,
+        "elapsed_seconds": 434.48,
+        "scene_install_seconds": 12.87,
+        "frame_loop_seconds": 416.052,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s2",
+        "frame_range": [
+          18,
+          35
+        ],
+        "elapsed_seconds": 408.66,
+        "scene_install_seconds": 9.24,
+        "frame_loop_seconds": 395.648,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s3",
+        "frame_range": [
+          0,
+          19
+        ],
+        "elapsed_seconds": 367.98,
+        "scene_install_seconds": 12.236,
+        "frame_loop_seconds": 350.843,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s3",
+        "frame_range": [
+          20,
+          39
+        ],
+        "elapsed_seconds": 434.84,
+        "scene_install_seconds": 12.683,
+        "frame_loop_seconds": 417.645,
         "pipeline_cache": "accepted"
       },
       {
         "shot": "s3",
         "frame_range": [
           40,
-          40
+          59
         ],
-        "elapsed_seconds": 144.71,
-        "scene_install_seconds": 125.269,
-        "frame_loop_seconds": 16.352,
+        "elapsed_seconds": 376.01,
+        "scene_install_seconds": 9.096,
+        "frame_loop_seconds": 363.353,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s4",
+        "frame_range": [
+          0,
+          14
+        ],
+        "elapsed_seconds": 229.81,
+        "scene_install_seconds": 11.631,
+        "frame_loop_seconds": 213.902,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s4",
+        "frame_range": [
+          15,
+          29
+        ],
+        "elapsed_seconds": 155.83,
+        "scene_install_seconds": 8.613,
+        "frame_loop_seconds": 143.483,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5r",
+        "frame_range": [
+          0,
+          19
+        ],
+        "elapsed_seconds": 244.17,
+        "scene_install_seconds": 15.271,
+        "frame_loop_seconds": 223.95,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5r",
+        "frame_range": [
+          20,
+          39
+        ],
+        "elapsed_seconds": 323.65,
+        "scene_install_seconds": 12.63,
+        "frame_loop_seconds": 305.643,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5r",
+        "frame_range": [
+          40,
+          59
+        ],
+        "elapsed_seconds": 366.82,
+        "scene_install_seconds": 12.819,
+        "frame_loop_seconds": 349.045,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5",
+        "frame_range": [
+          0,
+          20
+        ],
+        "elapsed_seconds": 274.31,
+        "scene_install_seconds": 13.439,
+        "frame_loop_seconds": 255.941,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5",
+        "frame_range": [
+          21,
+          41
+        ],
+        "elapsed_seconds": 284.77,
+        "scene_install_seconds": 13.159,
+        "frame_loop_seconds": 267.05,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5",
+        "frame_range": [
+          42,
+          62
+        ],
+        "elapsed_seconds": 278.53,
+        "scene_install_seconds": 15.069,
+        "frame_loop_seconds": 257.42,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s5",
+        "frame_range": [
+          63,
+          83
+        ],
+        "elapsed_seconds": 405.79,
+        "scene_install_seconds": 13.824,
+        "frame_loop_seconds": 387.191,
         "pipeline_cache": "accepted"
       },
       {
         "shot": "s6a",
         "frame_range": [
-          20,
+          0,
+          17
+        ],
+        "elapsed_seconds": 477.74,
+        "scene_install_seconds": 13.023,
+        "frame_loop_seconds": 460.238,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s6a",
+        "frame_range": [
+          18,
+          35
+        ],
+        "elapsed_seconds": 438.08,
+        "scene_install_seconds": 11.92,
+        "frame_loop_seconds": 421.518,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s6b",
+        "frame_range": [
+          0,
           20
         ],
-        "elapsed_seconds": 107.25,
-        "scene_install_seconds": 80.813,
-        "frame_loop_seconds": 23.58,
+        "elapsed_seconds": 444.23,
+        "scene_install_seconds": 11.386,
+        "frame_loop_seconds": 428.061,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s6b",
+        "frame_range": [
+          21,
+          41
+        ],
+        "elapsed_seconds": 315.58,
+        "scene_install_seconds": 11.462,
+        "frame_loop_seconds": 299.307,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s7",
+        "frame_range": [
+          0,
+          19
+        ],
+        "elapsed_seconds": 210.0,
+        "scene_install_seconds": 11.672,
+        "frame_loop_seconds": 194.404,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s7",
+        "frame_range": [
+          20,
+          39
+        ],
+        "elapsed_seconds": 276.35,
+        "scene_install_seconds": 11.893,
+        "frame_loop_seconds": 260.228,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s7",
+        "frame_range": [
+          40,
+          59
+        ],
+        "elapsed_seconds": 218.69,
+        "scene_install_seconds": 11.423,
+        "frame_loop_seconds": 203.2,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s8",
+        "frame_range": [
+          0,
+          23
+        ],
+        "elapsed_seconds": 238.05,
+        "scene_install_seconds": 10.839,
+        "frame_loop_seconds": 222.996,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s8",
+        "frame_range": [
+          24,
+          47
+        ],
+        "elapsed_seconds": 236.34,
+        "scene_install_seconds": 10.938,
+        "frame_loop_seconds": 221.512,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s8",
+        "frame_range": [
+          48,
+          71
+        ],
+        "elapsed_seconds": 244.79,
+        "scene_install_seconds": 11.897,
+        "frame_loop_seconds": 228.547,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s9",
+        "frame_range": [
+          0,
+          20
+        ],
+        "elapsed_seconds": 320.4,
+        "scene_install_seconds": 18.392,
+        "frame_loop_seconds": 297.011,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s9",
+        "frame_range": [
+          21,
+          41
+        ],
+        "elapsed_seconds": 297.93,
+        "scene_install_seconds": 17.7,
+        "frame_loop_seconds": 275.031,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s9",
+        "frame_range": [
+          42,
+          62
+        ],
+        "elapsed_seconds": 267.3,
+        "scene_install_seconds": 11.937,
+        "frame_loop_seconds": 250.551,
+        "pipeline_cache": "accepted"
+      },
+      {
+        "shot": "s9",
+        "frame_range": [
+          63,
+          83
+        ],
+        "elapsed_seconds": 317.64,
+        "scene_install_seconds": 18.407,
+        "frame_loop_seconds": 293.341,
         "pipeline_cache": "accepted"
       }
     ],

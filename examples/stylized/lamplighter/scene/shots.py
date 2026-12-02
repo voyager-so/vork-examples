@@ -73,6 +73,11 @@ def standing(p, x, z, yaw, gy=None):
     return p
 
 
+def turn_toward(a, b):
+    """Heading b expressed as the nearest equivalent to heading a, so a blend from a turns the short way."""
+    return a + (b - a + math.pi) % (2 * math.pi) - math.pi
+
+
 def breathe(p, t, amp=0.006, rate=0.45):
     p['pos'] = p['pos'] + np.array([0, amp * math.sin(2 * math.pi * rate * t), 0])
     p['sq'] = p['sq'] * (1 + 0.012 * math.sin(2 * math.pi * rate * t))
@@ -122,7 +127,7 @@ class Hops:
             a = np.array([x0, g0 + RB.STAND_H - 0.02, z0]); b = np.array([x1, g1 + RB.STAND_H, z1])
             uu = u
             p['pos'] = arc(a, b, self.apex, uu)
-            p['yaw'] = y0w + (y1w - y0w) * ease('smooth', u)
+            p['yaw'] = y0w + (turn_toward(y0w, y1w) - y0w) * ease('smooth', u)
             # stretch on takeoff, round in the middle, slight stretch before landing
             p['sq'] = 1 + 0.12 * (1 - ease('out', min(u * 2.2, 1))) + 0.04 * ease('in', max(0, u - 0.7) / 0.3)
             p['pitch'] = 0.12 * (1 - u) - 0.06 * math.sin(math.pi * u)
@@ -227,8 +232,8 @@ CRATE_BEFORE = [(SP.CRATE_POS, 0.05), SC.CRATE1_BEFORE, (np.array([1.15, 0, -5.3
 CRATE_AFTER = [(SP.CRATE_POS, 0.05), SC.CRATE1_AFTER, (np.array([1.15, 0, -5.3]), 0.3)]
 LAMP = SP.LAMP
 LANT_Y = SP.LAMP_H
-ARM_Y = 3.3
-ARM_TOP = ARM_Y + 0.016
+ARM_Y = SP.BAR_Y
+ARM_TOP = ARM_Y + SP.BAR_R
 PIPE_X = SP.PIPE[0]; PIPE_Z = SP.PIPE[2]
 END1 = (-0.62, -3.03)        # where Pip stops at the lamp's foot
 SIT = (0.52, -2.02)          # where Pip lands after the fall
@@ -258,7 +263,23 @@ def shot1():
         # after arriving: settle, turn to the lamp, tilt back and look up
         if t > last_t:
             u = win(t, last_t + 0.05, last_t + 0.45)
-            p['yaw'] = p['yaw'] + (look_yaw - p['yaw']) * ease('smooth', u) if False else p['yaw']
+            y0 = p['yaw']; y1 = turn_toward(y0, look_yaw)
+            p['yaw'] = y0 + (y1 - y0) * ease('smooth', u)
+            # the feet step round with him, left then right: each lifts off its spot at the arrival heading and
+            # plants at the lamp heading, so a planted foot neither slides nor twists
+            for s, sg, a in (("L", 1, 0.0), ("R", -1, 0.4)):
+                v = win(u, a, a + 0.5)
+                fy = y0 + (y1 - y0) * ease('smooth', v)
+                p['fyaw' + s] = fy - p['yaw']
+                if v <= 0:
+                    continue
+                at = y0 if v < 0.5 else y1
+                off = Ry(at)[:3, :3] @ np.array([sg * RB.HIP[0], 0, 0])
+                fx, fz = END1[0] + off[0], END1[1] + off[2]
+                p['f' + s + 'W'] = np.array([fx, foot_ground(fx, fz, at), fz])
+                if v < 1:
+                    p['f' + s + 'w'] = math.cos(math.pi * v) ** 2
+                    p['f' + s] = np.array([sg * RB.HIP[0], -RB.STAND_H + 0.015 * math.sin(math.pi * v), 0.0])
             look = ease('smooth', win(t, last_t + 0.15, last_t + 0.6))
             p['pitch'] = p['pitch'] - 0.42 * look
             p['gaze'] = np.array([0.0, 0.018 * look])

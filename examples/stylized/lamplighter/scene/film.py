@@ -21,6 +21,10 @@ SUB = 4               # animation samples per frame (for motion blur of fast par
 def base_scene(res=(1920, 1080)):
     geo, mats, imgs, nodes, info, bufs = SC.build_set()
     cgeo, parts, cimgs, cbufs = SC.build_characters()
+    for table, a, b in (("geometry", geo, cgeo), ("images", imgs, cimgs), ("materials", mats, SC.ROBOT_MATS)):
+        shared = sorted(a.keys() & b.keys())
+        if shared:
+            raise SystemExit(f"film.py: the set and the characters both define {table} {shared}; rename one of each")
     geo.update(cgeo); imgs.update(cimgs); bufs.update(cbufs)
     mats.update(SC.ROBOT_MATS)
     mats["skyenv"] = {"program": "std/environment_image", "inputs": {"image": {"image": "sky"}}}
@@ -97,8 +101,9 @@ def bake_pip(sc, pose, times, prefix="pip", hidden=False):
         node = {"type": "mesh", "name": name, "geometry": SC.geom_key(k), "materials": [mats_by_part[k]],
                 "translation": Tk[0][1], "rotation": Rk[0][1], "scale": Sk[0][1], "light_link_tags": ["pip"]}
         if k in ("dome", "dbeads", "beads", "flame", "core"):
-            # Workaround: the eye glass, its rain beads and the flame cast no shadow. A shadow ray to a point light
-            # cannot pass refractive glass, so with shadows on, the flame's light would stay inside the eye.
+            # Workaround: the eye glass and the rain beads cast no shadow, because a shadow ray cannot pass them
+            # (vork 0.7.0 blocks direct light at transmissive surfaces): the flame's light would stay inside the eye
+            # and every bead would cast a solid dot. The flame and its core are the light itself.
             node["visible_shadow"] = False
         sc["nodes"].append(node)
         for path, keys in (("translation", Tk), ("rotation", Rk), ("scale", Sk)):
@@ -112,6 +117,12 @@ def bake_pip(sc, pose, times, prefix="pip", hidden=False):
     return samples
 
 
+def focus_depth(cam, tgt, point):
+    """Depth of a world point along the forward axis of a camera at cam looking at tgt."""
+    fwd = np.asarray(tgt, float) - np.asarray(cam, float)
+    return float(np.dot(np.asarray(point, float) - np.asarray(cam, float), fwd / np.linalg.norm(fwd)))
+
+
 def bake_camera(sc, cam_pos, cam_tgt, times, lens=None, fstop=None, focus=None):
     tp = [[round(t, 6), [round(float(x), 5) for x in cam_pos(t)]] for t in times]
     tt = [[round(t, 6), [round(float(x), 5) for x in cam_tgt(t)]] for t in times]
@@ -119,8 +130,9 @@ def bake_camera(sc, cam_pos, cam_tgt, times, lens=None, fstop=None, focus=None):
           {"path": ["nodes", "camtarget", "translation"], "interpolation": "LINEAR", "keys": tt}]
     fd = []
     for t in times:
+        # the lens focuses on a plane square to the view: bake the subject's depth along the camera's forward axis
         f = focus(t) if focus else cam_tgt(t)
-        fd.append([round(t, 6), float(np.linalg.norm(np.asarray(f) - np.asarray(cam_pos(t))))])
+        fd.append([round(t, 6), focus_depth(cam_pos(t), cam_tgt(t), f)])
     tr.append({"path": ["materials", "lens", "inputs", "focus_distance"], "interpolation": "LINEAR", "keys": fd})
     if lens is not None:
         tr.append({"path": ["materials", "lens", "inputs", "lens"], "interpolation": "LINEAR",
@@ -247,6 +259,7 @@ def build_shot(fn, res=(1920, 1080), sub=SUB):
     import shots as SH
     base = BASE
     sh = fn()
+    assert sh["name"] == shot_name(fn), f"{fn.__name__} builds shot {sh['name']}; name it shot{sh['name'][1:]}"
     sc = copy.deepcopy(base)
     dur = sh["dur"]
     times = [i / (FPS * sub) for i in range(int(round(dur * FPS * sub)) + 1)]
@@ -317,10 +330,24 @@ def build_shot(fn, res=(1920, 1080), sub=SUB):
     sc["nodes"].append({"type": "light", "name": "rim", "shape": "rectangle", "size": 0.5, "size_y": 0.5,
                         "energy": 7.0 * rim, "color": [0.62, 0.74, 1.0], "translation": [float(x) for x in rpos],
                         "target": [float(x) for x in mid], "illuminates": ["pip"], "visible_camera": False})
+    link_lantern_shadows(sc)
     sc["render"]["duration"] = dur
     sc["render"]["resolution"] = list(res)
     path = write(sc, "shot_" + sh["name"])
     return sh, samples, mstates, path
+
+
+def link_lantern_shadows(sc):
+    """The lantern's lights sit inside the mantle and over the burner (tagged lantern_core in scene.py), and the
+    ember's light flies into the mantle as it lights it: those two cast no shadow for these lights and the usual
+    shadow for every other one. shadowed_by names casters by tag, so every untagged mesh gets the tag "set"."""
+    for n in sc["nodes"]:
+        if n["type"] == "mesh" and not n.get("light_link_tags"):
+            n["light_link_tags"] = ["set"]
+    casters = sorted({t for n in sc["nodes"] if n["type"] == "mesh" for t in n["light_link_tags"]} - {"lantern_core"})
+    for n in sc["nodes"]:
+        if n["type"] == "light" and n["name"] in ("lampl", "beam", "emberl"):
+            n["shadowed_by"] = casters
 
 
 def extras(sc, sh, samples, times, dur, cp):
@@ -463,16 +490,26 @@ def init_shots():
     return BASE
 
 
+def shot_name(f):
+    """A shot's name from its function: shot1b -> s1b (build_shot checks it against the shot's own name)."""
+    return "s" + f.__name__[len("shot"):]
+
+
 if __name__ == "__main__":
     import shots2 as SH, audit
+    # resolve the shot names before writing anything, so a typo cannot leave an empty or partial audit
+    names = {shot_name(f): f for f in SH.ALL}
+    unknown = [a for a in sys.argv[1:] if a not in names]
+    if unknown:
+        sys.exit(f"film.py: unknown shot {', '.join(unknown)}; the shots are {' '.join(names)}")
+    chosen = [names[a] for a in dict.fromkeys(sys.argv[1:])] or SH.ALL
     os.makedirs(BUILD, exist_ok=True)
     for prog in ("fog.slang", "surf.slang"):     # the scenes name their shaders relative to themselves
         shutil.copy(os.path.join(SC.HERE, "shaders", prog), os.path.join(BUILD, prog))
     init_shots()
-    which = sys.argv[1:] or [f.__name__ for f in SH.ALL]
     rep = []
     for f in SH.ALL:
-        if f.__name__ in which or f().get("name") in which:
+        if f in chosen:
             sh, samples, ms, path = build_shot(f)
             rep.append(audit.check(sh, samples, ms, SC_INFO))
             print(path)

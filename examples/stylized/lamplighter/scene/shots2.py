@@ -116,14 +116,15 @@ def shot1b():
         pe = samples[i][3]['eye'][:3, 3]
         # rack in from Pip to the mouse as it arrives, hold on it, rack back out as it darts away
         k = 1 - ease('smooth', win(t, 0.22, 0.6)) + ease('smooth', win(t, 1.86, 2.42))
-        dm = np.linalg.norm(mp - cam); dp = np.linalg.norm(pe - cam)
-        # rack in distance (not position): blend the focus distance, keep the direction irrelevant
-        d = dm + (dp - dm) * k
-        return cam + (pe - cam) / dp * d
+        # rack in depth (not position): blend the two subjects' depths along the moving camera's forward axis
+        c = cam_pos(t); f = cam_tgt(t) - c; f /= np.linalg.norm(f)
+        dm = np.dot(mp - c, f); dp = np.dot(pe - c, f)
+        return c + f * (dm + (dp - dm) * k)
     tgt0 = cam + fwd * 1.0 + right * 0.08 + np.array([0, 0.07, 0])
+    cam_pos = C((0, cam), (dur, cam + fwd * 0.03 + [0, 0.004, 0], 'smooth'))
+    cam_tgt = C((0, tgt0), (dur, tgt0 + [0, 0.012, 0], 'smooth'))
     return {"name": "s1b", "dur": dur, "pose": pose, "moth": None, "crates": CRATE_BEFORE, "mouse": M,
-            "cam": (C((0, cam), (dur, cam + fwd * 0.03 + [0, 0.004, 0], 'smooth')), C((0, tgt0), (dur, tgt0 + [0, 0.012, 0], 'smooth')),
-                    const(60), 2.4, focus),
+            "cam": (cam_pos, cam_tgt, const(60), 2.4, focus),
             "clip_start": 0.02, "blades": 7,
             "lamp": const(0.0), "eye": const(3.6), "fogphase": (0.3, 0.42),
             "rain": rain((-1.66, 1.66, 0.0, 4.5, -6.5, -0.7), 70.0, ripples=((-0.2, 1.0, -2.2, -1.0), 7.0),

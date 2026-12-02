@@ -99,8 +99,9 @@ def recompute_normals(m):
 
 
 # ---------- primitives
-def grid_surface(fn, nu, nv, wrap_u=False, wrap_v=False, uv_scale=(1, 1)):
-    """Parametric surface: fn(U, V) -> P (nv+1, nu+1, 3) arrays over u,v in [0,1]. Normals recomputed."""
+def grid_surface(fn, nu, nv, wrap_u=False, wrap_v=False, uv_scale=(1, 1), flip=False):
+    """Parametric surface: fn(U, V) -> P (nv+1, nu+1, 3) arrays over u,v in [0,1]. Normals recomputed.
+    Triangles face dP/dV x dP/dU; flip=True faces them dP/dU x dP/dV instead."""
     u = np.linspace(0, 1, nu + 1); v = np.linspace(0, 1, nv + 1)
     U, V = np.meshgrid(u, v)
     P = fn(U, V)
@@ -110,7 +111,7 @@ def grid_surface(fn, nu, nv, wrap_u=False, wrap_v=False, uv_scale=(1, 1)):
     idx = []
     i = np.arange(rows * cols).reshape(rows, cols)
     a = i[:-1, :-1]; b = i[:-1, 1:]; c = i[1:, 1:]; d = i[1:, :-1]
-    idx = np.stack([a, d, c, a, c, b], -1).reshape(-1)
+    idx = np.stack([a, c, d, a, b, c] if flip else [a, d, c, a, c, b], -1).reshape(-1)
     m = Mesh(P.reshape(-1, 3), None, uv, idx)
     m = recompute_normals(m)
     if wrap_u:  # average seam normals
@@ -134,7 +135,8 @@ def fix_poles(m, rows, cols):
 
 
 def revolve(profile, segs=96, uv_scale=(1, 1), sub=1):
-    """profile: list of (r, y) from bottom to top. Revolved around +Y. Smooth normals."""
+    """profile: list of (r, y) from bottom to top. Revolved around +Y. Smooth normals.
+    Faces point to the right of the profile's direction: outward for a profile that runs bottom to top."""
     pr = np.asarray(profile, np.float64)
     if sub > 1:  # catmull-rom resample of profile for smoothness
         pr = catmull(pr, sub)
@@ -145,7 +147,7 @@ def revolve(profile, segs=96, uv_scale=(1, 1), sub=1):
         k = np.clip(np.round(V * nv).astype(int), 0, nv)
         r = pr[k, 0]; y = pr[k, 1]
         return np.stack([r * np.cos(th), y, -r * np.sin(th)], -1)
-    m = grid_surface(fn, segs, nv, wrap_u=True, uv_scale=uv_scale)
+    m = grid_surface(fn, segs, nv, wrap_u=True, uv_scale=uv_scale, flip=True)
     return fix_poles(m, nv + 1, segs + 1)
 
 
@@ -167,7 +169,7 @@ def sphere(r=1.0, segs=96, rings=48, scale=(1, 1, 1)):
         th = U * 2 * math.pi; ph = V * math.pi
         x = np.sin(ph) * np.cos(th); y = -np.cos(ph); z = -np.sin(ph) * np.sin(th)
         return np.stack([x * r * scale[0], y * r * scale[1], z * r * scale[2]], -1)
-    m = grid_surface(fn, segs, rings, wrap_u=True)
+    m = grid_surface(fn, segs, rings, wrap_u=True, flip=True)
     # analytic normals for ellipsoid
     p = m.p.astype(np.float64) / (np.array(scale) ** 2)
     m.n = (p / (np.linalg.norm(p, axis=1, keepdims=True) + 1e-12)).astype(np.float32)
@@ -188,7 +190,7 @@ def superellipsoid(size, e=0.25, segs=64, rings=48):
         y = hy * sgnpow(sph, e)
         z = hz * sgnpow(cph, e) * sgnpow(sth, e)
         return np.stack([x, y, -z], -1)
-    m = grid_surface(fn, segs, rings, wrap_u=True)
+    m = grid_surface(fn, segs, rings, wrap_u=True, flip=True)
     return fix_poles(m, rings + 1, segs + 1)
 
 
@@ -312,7 +314,7 @@ def torus(R, r, segs=96, rsegs=24):
         th = U * 2 * math.pi; ph = V * 2 * math.pi
         x = (R + r * np.cos(ph)) * np.cos(th); z = -(R + r * np.cos(ph)) * np.sin(th); y = r * np.sin(ph)
         return np.stack([x, y, z], -1)
-    m = grid_surface(fn, segs, rsegs, wrap_u=True, wrap_v=True)
+    m = grid_surface(fn, segs, rsegs, wrap_u=True, wrap_v=True, flip=True)
     return m
 
 

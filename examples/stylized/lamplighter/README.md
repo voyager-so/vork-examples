@@ -2,7 +2,7 @@
 
 [![Pip, a small tin robot with a lantern for an eye, with a moth resting on its glass](media/poster.jpg)](media/clip.mp4)
 
-[Watch the film · 30 seconds · H.264 with sound · 11.7 MB](media/clip.mp4)
+[Watch the film · 30 seconds · H.264 with sound · 11.6 MB](media/clip.mp4)
 
 | Arrival in the drizzle · frame 30 | The mouse · frame 97 | A drop on the glass · frame 306 |
 | --- | --- | --- |
@@ -30,11 +30,11 @@ vork render generated/shot_s9.json --profile std/path --at 1.75 --set resolution
 vork render generated/shot_s9.json --profile std/path --at 1.75 --set samples=128 --set seed=7 --out renders/cone.png
 ```
 
-`film.py` takes about 1.5 minutes on a laptop CPU and writes 144 MB to `generated/`: one scene per shot (`shot_s1.json` to `shot_s9.json`), the shared set and characters (`set.bin`, `parts.bin`), the rain for each shot, textures, shaders and a geometry audit (`audit.txt`). `python scene/film.py s5 s9` rebuilds only those shots. `--at` is seconds into the shot, so 1.75 is frame 42 of the last shot, the gallery's frame 672.
+`film.py` takes about 1.5 minutes on a laptop CPU and writes 142 MB to `generated/`: one scene per shot (`shot_s1.json` to `shot_s9.json`), the shared set and characters (`set.bin`, `parts.bin`), the rain for each shot, textures, shaders and a geometry audit (`audit.txt`). `python scene/film.py s5 s9` rebuilds only those shots; an unknown shot name stops it before it writes anything. `--at` is seconds into the shot, so 1.75 is frame 42 of the last shot, the gallery's frame 672.
 
 A 1080p still at 128 samples takes about 10 to 40 seconds on an NVIDIA L4, depending on the shot. The first render on a machine also prepares shaders and takes longer.
 
-Checked on vork 0.7.0: six frames at the gallery settings (1920 × 1080, 128 samples, seed 7) on an NVIDIA L4 with driver 620.70.06 match the film except for the poster lettering, which now uses the bundled fonts. Each `vork render` took 102 to 170 s: 81 to 141 s of scene and shader preparation, then 13 to 31 s for the frame. Frames 30 and 672 above and the stills of shots s2, s3 and s6a in the [manifest](example.json) come from these renders. The film and the other stills come from an earlier render whose posters used other fonts.
+The film, the poster and every still here were rendered with this code on vork 0.7.0 at the gallery settings (1920 × 1080, 128 samples, seed 7) on NVIDIA L4s with driver 620.70.06. Each `vork render` of 15 to 24 frames spent 9 to 20 s on scene and shader preparation, then 9 to 30 s per frame.
 
 ## Render the film
 
@@ -48,7 +48,7 @@ python scene/sound.py generated/mix.wav
 python scene/encode.py renders/frames generated/mix.wav renders/lamplighter.mp4
 ```
 
-The full film took about 4 GPU-hours on one NVIDIA L4 (14,475 s of `vork render` time for 714 frames). Shots can go to different machines: each one needs only `generated/`. For a quick look at the motion, add `--set resolution=960x540 --set samples=16`.
+The full film took about 3.6 GPU-hours on NVIDIA L4s (12,870 s of `vork render` time for 714 frames, in 35 commands of 15 to 24 frames). Shots can go to different machines: each one needs only `generated/`. For a quick look at the motion, add `--set resolution=960x540 --set samples=16`.
 
 `sound.py` synthesises the score and effects in NumPy in a couple of seconds: a music-box theme in D minor, plucks for the hops, the drizzle, the mouse's patter, the fat drop on the glass, and the theme in D major when the lamp catches. The encoder needs FFmpeg with libx264. It adds a 0.5 s fade in and a 0.9 s fade out; there is no grade.
 
@@ -73,13 +73,13 @@ Change the acting in `shots.py` and `shots2.py`, the set in `setpiece.py`, or th
 
 | Setting | Gallery film |
 | --- | --- |
-| Renderer | vork; the film was rendered before 0.7.0, and vork 0.7.0 renders the same picture |
+| Renderer | vork 0.7.0 |
 | Dimensions and rate | 1920 × 1080 at 24 fps, 714 frames, 29.75 s |
 | Profile | std/path, up to 128 samples (adaptive), seed 7, OIDN denoising |
 | Camera | depth of field, motion blur over half a frame |
 | Hardware | NVIDIA L4, driver 620.70.06 |
-| Time per frame | 10 to 36 s depending on the shot, mean 20 s, including scene install and shader preparation |
-| Total | 14,475 s of `vork render`, about 4 GPU-hours |
+| Time per frame | 10 to 30 s depending on the shot, mean 18 s, including scene install and shader preparation |
+| Total | 12,870 s of `vork render`, about 3.6 GPU-hours |
 | Encoding | H.264, 0.5 s fade in and 0.9 s fade out, AAC sound; the gallery clip is a 3 Mb/s re-encode of the CRF 14 master |
 
 Per-shot times are in the [manifest](example.json). See the [credits](CREDITS.md).

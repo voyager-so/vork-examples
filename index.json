@@ -80,6 +80,28 @@
     "poster": "examples/photoreal/macro-moss/media/poster.jpg"
   },
   {
+    "slug": "movement-no-1",
+    "title": "Movement No. 1",
+    "category": "photoreal",
+    "tags": [
+      "mechanism",
+      "music-box",
+      "exploded-view",
+      "product",
+      "2d-over-3d",
+      "labels",
+      "procedural-modelling",
+      "procedural-textures",
+      "depth-of-field",
+      "motion-blur",
+      "light-linking",
+      "animated-lights",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/movement-no-1/media/poster.jpg",
+    "clip": "examples/photoreal/movement-no-1/media/clip.mp4"
+  },
+  {
     "slug": "ocean",
     "title": "Ocean",
     "category": "photoreal",

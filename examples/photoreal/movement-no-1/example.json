@@ -1,0 +1,243 @@
+{
+  "title": "Movement No. 1",
+  "slug": "movement-no-1",
+  "category": "photoreal",
+  "tags": [
+    "mechanism",
+    "music-box",
+    "exploded-view",
+    "product",
+    "2d-over-3d",
+    "labels",
+    "procedural-modelling",
+    "procedural-textures",
+    "depth-of-field",
+    "motion-blur",
+    "light-linking",
+    "animated-lights",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 636,
+  "render": {
+    "scene": "generated/film.json",
+    "overlay": "generated/labels.json",
+    "profile": "std/path",
+    "samples": 384,
+    "denoise": "OIDN",
+    "shutter_frames": 0.5,
+    "encode_filter": "fade=t=in:st=0:d=0.4,fade=t=out:st=25.4:d=1.1; the labels are in the 2D pass; no grade",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "620.70.06",
+      "backend": "Vulkan",
+      "frame_range": [
+        0,
+        635
+      ],
+      "mean_seconds_per_frame": 25.8,
+      "frames_per_batch": 40,
+      "batch_mean_range_seconds": [
+        21.09,
+        30.44
+      ],
+      "includes": "frame-loop time per 3D frame from the timings sidecars, without scene install; adaptive sampling off at 384 samples; rendered on the development build the film was made with",
+      "batches": [
+        {
+          "frame_range": [
+            0,
+            39
+          ],
+          "mean_seconds_per_frame": 30.44,
+          "scene_install_seconds": 2.16
+        },
+        {
+          "frame_range": [
+            40,
+            79
+          ],
+          "mean_seconds_per_frame": 28.63,
+          "scene_install_seconds": 1.68
+        },
+        {
+          "frame_range": [
+            80,
+            119
+          ],
+          "mean_seconds_per_frame": 26.29,
+          "scene_install_seconds": 2.42
+        },
+        {
+          "frame_range": [
+            120,
+            159
+          ],
+          "mean_seconds_per_frame": 25.8,
+          "scene_install_seconds": 2.18
+        },
+        {
+          "frame_range": [
+            160,
+            199
+          ],
+          "mean_seconds_per_frame": 23.39,
+          "scene_install_seconds": 2.68
+        },
+        {
+          "frame_range": [
+            200,
+            239
+          ],
+          "mean_seconds_per_frame": 21.65,
+          "scene_install_seconds": 1.56
+        },
+        {
+          "frame_range": [
+            240,
+            279
+          ],
+          "mean_seconds_per_frame": 21.09,
+          "scene_install_seconds": 1.55
+        },
+        {
+          "frame_range": [
+            280,
+            319
+          ],
+          "mean_seconds_per_frame": 22.08,
+          "scene_install_seconds": 2.25
+        },
+        {
+          "frame_range": [
+            320,
+            359
+          ],
+          "mean_seconds_per_frame": 22.47,
+          "scene_install_seconds": 2.08
+        },
+        {
+          "frame_range": [
+            360,
+            399
+          ],
+          "mean_seconds_per_frame": 23.71,
+          "scene_install_seconds": 2.16
+        },
+        {
+          "frame_range": [
+            400,
+            439
+          ],
+          "mean_seconds_per_frame": 26.61,
+          "scene_install_seconds": 1.67
+        },
+        {
+          "frame_range": [
+            440,
+            479
+          ],
+          "mean_seconds_per_frame": 26.82,
+          "scene_install_seconds": 1.67
+        },
+        {
+          "frame_range": [
+            480,
+            519
+          ],
+          "mean_seconds_per_frame": 26.98,
+          "scene_install_seconds": 1.46
+        },
+        {
+          "frame_range": [
+            520,
+            559
+          ],
+          "mean_seconds_per_frame": 28.51,
+          "scene_install_seconds": 2.13
+        },
+        {
+          "frame_range": [
+            560,
+            599
+          ],
+          "mean_seconds_per_frame": 28.94,
+          "scene_install_seconds": 1.7
+        },
+        {
+          "frame_range": [
+            600,
+            635
+          ],
+          "mean_seconds_per_frame": 29.36,
+          "scene_install_seconds": 2.03
+        }
+      ]
+    }
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "vork": "0.7.0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 384,
+    "denoise": "OIDN",
+    "adaptive": false,
+    "frames": [
+      22,
+      125,
+      276,
+      620
+    ],
+    "elapsed_seconds": 241.99,
+    "per_frame": [
+      {
+        "frame": 22,
+        "elapsed_seconds": 158.29,
+        "scene_install_seconds": 125.557,
+        "frame_loop_seconds": 30.965,
+        "pipeline_cache": "empty",
+        "mean_difference_from_film": 0.69
+      },
+      {
+        "frame": 125,
+        "elapsed_seconds": 27.88,
+        "scene_install_seconds": 1.153,
+        "frame_loop_seconds": 25.908,
+        "pipeline_cache": "accepted",
+        "mean_difference_from_film": 0.37
+      },
+      {
+        "frame": 276,
+        "elapsed_seconds": 23.99,
+        "scene_install_seconds": 1.023,
+        "frame_loop_seconds": 22.097,
+        "pipeline_cache": "accepted",
+        "mean_difference_from_film": 0.57
+      },
+      {
+        "frame": 620,
+        "elapsed_seconds": 31.84,
+        "scene_install_seconds": 1.057,
+        "frame_loop_seconds": 29.969,
+        "pipeline_cache": "accepted",
+        "mean_difference_from_film": 0.67
+      }
+    ],
+    "note": "the first frame paid the shader preparation on a fresh machine (empty pipeline cache); the 2D pass of frame 276 on 0.7.0 matches the film's to a mean difference of 0.000",
+    "warnings": [],
+    "invalid_pixel_count": 0
+  },
+  "assets": []
+}

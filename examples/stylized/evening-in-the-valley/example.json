@@ -1,0 +1,114 @@
+{
+  "title": "Evening in the Valley",
+  "slug": "evening-in-the-valley",
+  "category": "stylized",
+  "tags": [
+    "papercut",
+    "lightbox",
+    "shadow-box",
+    "day-to-night",
+    "light-through-paper",
+    "thin-walled-transmission",
+    "emissive-cards",
+    "procedural-modelling",
+    "procedural-textures",
+    "keyframe-animation",
+    "depth-of-field",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 480,
+  "render": {
+    "scene": "generated/film.json",
+    "profile": "std/path",
+    "samples": 512,
+    "denoise": true,
+    "adaptive": false,
+    "view": "std/agx, Punchy look, exposure 0.2",
+    "encode_filter": "none; the frames joined with the generated sound",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "620.70.06",
+      "backend": "Vulkan",
+      "frame_range": [
+        0,
+        479
+      ],
+      "mean_seconds_per_frame": 40.9,
+      "frames_per_batch": 40,
+      "batch_mean_seconds_range": [
+        38.9,
+        42.3
+      ],
+      "includes": "frame-loop wall time per frame from the timings sidecars of the batch jobs, without scene install; adaptive sampling off at 512 samples",
+      "note": "measured on the 440 frames rendered on L4s; frames 400 to 439 were rendered on an NVIDIA L40S at 20.9 s a frame"
+    }
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "scene_stats": {
+    "paper_sheets": 8,
+    "lights": 12,
+    "moving_pieces": 76,
+    "fireflies": 22,
+    "swallows": 7,
+    "animation_tracks": 210,
+    "unique_triangles": 45456,
+    "generated_bytes": 15849364
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "vork": "0.7.0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 512,
+    "denoise": true,
+    "adaptive": false,
+    "frames": [
+      72,
+      312,
+      444
+    ],
+    "per_frame": [
+      {
+        "frame": 72,
+        "elapsed_seconds": 115.9,
+        "scene_install_seconds": 76.556,
+        "frame_loop_seconds": 37.521,
+        "pipeline_cache": "empty",
+        "mean_abs_difference_255": 0.855
+      },
+      {
+        "frame": 312,
+        "elapsed_seconds": 41.27,
+        "scene_install_seconds": 0.956,
+        "frame_loop_seconds": 38.842,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_255": 0.681
+      },
+      {
+        "frame": 444,
+        "elapsed_seconds": 41.24,
+        "scene_install_seconds": 0.799,
+        "frame_loop_seconds": 39.07,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_255": 0.54
+      }
+    ],
+    "elapsed_seconds": 198.5,
+    "warnings": [],
+    "invalid_pixel_count": 0,
+    "compared_with": "the film's frames (8-bit PNG), mean absolute difference over RGB in levels of 255"
+  },
+  "assets": []
+}

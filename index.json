@@ -517,6 +517,27 @@
     ]
   },
   {
+    "slug": "evening-in-the-valley",
+    "title": "Evening in the Valley",
+    "category": "stylized",
+    "tags": [
+      "papercut",
+      "lightbox",
+      "shadow-box",
+      "day-to-night",
+      "light-through-paper",
+      "thin-walled-transmission",
+      "emissive-cards",
+      "procedural-modelling",
+      "procedural-textures",
+      "keyframe-animation",
+      "depth-of-field",
+      "procedural-sound"
+    ],
+    "poster": "examples/stylized/evening-in-the-valley/media/poster.jpg",
+    "clip": "examples/stylized/evening-in-the-valley/media/clip.mp4"
+  },
+  {
     "slug": "fable-characters",
     "title": "Fable characters",
     "category": "stylized",

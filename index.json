@@ -680,6 +680,44 @@
     "poster": "examples/stylized/sakura-storm/media/poster.jpg"
   },
   {
+    "slug": "small-hours",
+    "title": "Small Hours",
+    "category": "stylized",
+    "tags": [
+      "miniature",
+      "tilt-shift",
+      "time-lapse",
+      "day-to-night",
+      "architecture",
+      "procedural-modelling",
+      "procedural-textures",
+      "custom-shaders",
+      "custom-camera",
+      "depth-of-field",
+      "instancing",
+      "colour-grading",
+      "procedural-sound"
+    ],
+    "poster": "examples/stylized/small-hours/media/poster.jpg",
+    "clip": "examples/stylized/small-hours/media/clip.mp4",
+    "shots": [
+      {
+        "id": "market",
+        "title": "The market from above",
+        "media": {
+          "poster": "examples/stylized/small-hours/media/frame-040.jpg"
+        }
+      },
+      {
+        "id": "tower",
+        "title": "The tower view",
+        "media": {
+          "poster": "examples/stylized/small-hours/media/frame-290.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "toro",
     "title": "Toro: A Place on the River",
     "category": "stylized",

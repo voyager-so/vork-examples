@@ -1,0 +1,155 @@
+{
+  "title": "Small Hours",
+  "slug": "small-hours",
+  "category": "stylized",
+  "tags": [
+    "miniature",
+    "tilt-shift",
+    "time-lapse",
+    "day-to-night",
+    "architecture",
+    "procedural-modelling",
+    "procedural-textures",
+    "custom-shaders",
+    "custom-camera",
+    "depth-of-field",
+    "instancing",
+    "colour-grading",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 528,
+  "render": {
+    "profile": "std/path",
+    "samples": 128,
+    "denoise": true,
+    "adaptive": false,
+    "shutter_frames": 0,
+    "view": "authored grade: saturation 1.2 in scene-linear light, then AgX Punchy (scene/shaders/grade.slang)",
+    "encode_filter": "none; the two shots joined at frame 192 with the generated sound"
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "scene_stats": {
+    "houses": 361,
+    "window_panes": 5613,
+    "painted_mesh_triangles": 841676,
+    "parked_cars": 315,
+    "tree_instances": 909,
+    "generated_bytes_town_bin": 95095076
+  },
+  "shots": [
+    {
+      "id": "market",
+      "title": "The market from above",
+      "frames": 192,
+      "media": {
+        "poster": "media/frame-040.jpg"
+      },
+      "render": {
+        "scene": "generated/market.json",
+        "frame_range": [
+          0,
+          191
+        ],
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            0,
+            191
+          ],
+          "mean_seconds_per_frame": 17.9,
+          "includes": "frame-loop wall time per frame from the timings sidecars of the batch jobs, without scene install; adaptive sampling off at 128 samples"
+        }
+      }
+    },
+    {
+      "id": "tower",
+      "title": "The tower view",
+      "frames": 336,
+      "media": {
+        "poster": "media/frame-290.jpg"
+      },
+      "render": {
+        "scene": "generated/tower.json",
+        "frame_range": [
+          192,
+          527
+        ],
+        "timing": {
+          "gpu": "NVIDIA L4",
+          "driver": "620.70.06",
+          "backend": "Vulkan",
+          "frame_range": [
+            192,
+            527
+          ],
+          "mean_seconds_per_frame": 16.4,
+          "includes": "frame-loop wall time per frame from the timings sidecars of the batch jobs, without scene install; adaptive sampling off at 128 samples",
+          "note": "measured on 306 of 336 frames; frames 386 to 415 were rendered one at a time in a kept-alive session at a median 15.0 s"
+        }
+      }
+    }
+  ],
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "vork": "0.7.0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 128,
+    "denoise": true,
+    "adaptive": false,
+    "shots": [
+      {
+        "shot": "market",
+        "frames": [
+          96
+        ],
+        "elapsed_seconds": 169.96,
+        "scene_install_seconds": 153.587,
+        "frame_loop_seconds": 15.008,
+        "pipeline_cache": "empty",
+        "mean_abs_difference_255": 0.0
+      },
+      {
+        "shot": "tower",
+        "frames": [
+          288
+        ],
+        "elapsed_seconds": 19.5,
+        "scene_install_seconds": 3.035,
+        "frame_loop_seconds": 15.308,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_255": 0.018
+      },
+      {
+        "shot": "tower",
+        "frames": [
+          372
+        ],
+        "elapsed_seconds": 18.64,
+        "scene_install_seconds": 2.797,
+        "frame_loop_seconds": 14.825,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_255": 0.015
+      }
+    ],
+    "elapsed_seconds": 208.1,
+    "warnings": [],
+    "invalid_pixel_count": 0,
+    "compared_with": "the film's frames (8-bit PNG), mean absolute difference over RGB in levels of 255"
+  },
+  "assets": []
+}

@@ -17,10 +17,12 @@
   "frames": 384,
   "render": {
     "scene": "generated/scene.json",
-    "profile": "std/final",
+    "profile": "scene/cel.profile.json",
     "samples": 8,
     "denoise": false,
     "timing": {
+      "profile": "std/previs",
+      "notes": "Original gallery render using the textured profile before vork 0.8.0.",
       "gpu": "NVIDIA L4",
       "driver": "595.91.07",
       "backend": "Vulkan",
@@ -45,7 +47,7 @@
       1920,
       1080
     ],
-    "profile": "std/final",
+    "profile": "scene/cel.profile.json",
     "samples": 4,
     "denoise": false,
     "pipeline_cache": "empty",

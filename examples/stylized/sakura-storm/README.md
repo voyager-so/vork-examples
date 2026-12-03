@@ -12,7 +12,7 @@ A camera skims down a ridge, banks toward the sun and descends into streams of p
 
 ## Render the shot
 
-Install vork and activate a Python environment using the [getting started guide](../../../docs/getting-started.md). Run these commands from the repository root. The eleven CC0 downloads total 281 MB.
+Install vork 0.8.0 and activate a Python environment using the [getting started guide](../../../docs/getting-started.md). Run these commands from the repository root. The eleven CC0 downloads total 281 MB.
 
 ```sh
 python -m pip install numpy scipy pillow 'OpenEXR>=3.3'
@@ -27,14 +27,14 @@ mkdir -p renders
 Preparation converts the tree, flower and grass scans. Generation meshes the terrain and writes `generated/scene.json`, its binary buffers, and a copy of the Slang programs. Try a four-sample still at the entrance to the grove.
 
 ```sh
-vork render generated/scene.json --profile std/final --at 12.5 \
+vork render generated/scene.json --profile scene/cel.profile.json --at 12.5 \
   --set resolution=960x540 --set samples=4 --set denoise=false --out renders/grove.png
 ```
 
 Render all 384 frames to PNGs for the full shot. The compositor applies the whole finish. The example clip is a downsized encode of the original sequence, with no extra colour grade.
 
 ```sh
-vork render generated/scene.json --profile std/final --set samples=8 \
+vork render generated/scene.json --profile scene/cel.profile.json --set samples=8 \
   --set denoise=false --frame-start 0 --frame-end 383 --out renders/frames
 ffmpeg -framerate 24 -start_number 0 -i renders/frames/%06d.png \
   -c:v libx264 -preset slow -crf 15 -pix_fmt yuv420p -movflags +faststart renders/sakura-storm.mp4
@@ -55,7 +55,9 @@ Edit `KEYS` in `scene/gen.py` to change the flight, or edit the `add_flow` calls
 
 ## Render settings and times
 
-The gallery sequence drew about 239 million instanced triangles per frame. Use undenoised `std/final` to preserve the sharp cel fills.
+The cel profile keeps the surface programs’ colours, cutouts and shadow rays with denoising off. The shaders paint their lighting directly, so the profile disables mesh-emitter lighting.
+
+The original gallery sequence drew about 239 million instanced triangles per frame. The table records the original render with the earlier textured `std/previs` profile.
 
 | Gallery render | Setting or measurement |
 | --- | --- |
@@ -68,13 +70,11 @@ The gallery sequence drew about 239 million instanced triangles per frame. Use u
 
 ### Fresh-clone check
 
-A fresh clone fetched and verified all eleven inputs and rebuilt the scene with Python 3.14.8. An NVIDIA L4 with driver 620.70.06 rendered two frames at 1080p with four samples per pixel.
+On a fresh clone, repeat the fetch, preparation and generation steps above, then render two frames at 1080p with four samples per pixel.
 
 ```sh
-vork render generated/scene.json --profile std/final --set samples=4 \
+vork render generated/scene.json --profile scene/cel.profile.json --set samples=4 \
   --set denoise=false --frame-start 300 --frame-end 301 --out renders/check
 ```
-
-The command took 109.01 seconds with an empty pipeline cache. Scene install took 98.24 seconds and the two-frame loop took 2.08 seconds. Both frames had zero invalid pixels, and the renderer raised zero warnings.
 
 See the [asset credits](CREDITS.md) and [machine-readable render settings and downloads](example.json).

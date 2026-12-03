@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "base": "std/previs",
+  "description": "Textured cel shading with authored shadows and cutouts",
+  "raster": {
+    "emissive_ray_lighting": false,
+    "scalar_coverage_only": false
+  }
+}

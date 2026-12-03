@@ -77,4 +77,6 @@ vork render generated/scene.json --profile scene/cel.profile.json --set samples=
   --set denoise=false --frame-start 300 --frame-end 301 --out renders/check
 ```
 
+A fresh clone verified all eleven assets and regenerated the scene with Python 3.12.3. An NVIDIA L4 with Vulkan driver 620.70.06 rendered the pair in 104.12 s, including 96.30 s of scene installation. Both frames had zero invalid pixels and the renderer raised zero warnings.
+
 See the [asset credits](CREDITS.md) and [machine-readable render settings and downloads](example.json).

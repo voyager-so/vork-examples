@@ -17,7 +17,7 @@
   "frames": 384,
   "render": {
     "scene": "generated/scene.json",
-    "profile": "std/previs",
+    "profile": "std/final",
     "samples": 8,
     "denoise": false,
     "timing": {
@@ -45,7 +45,7 @@
       1920,
       1080
     ],
-    "profile": "std/previs",
+    "profile": "std/final",
     "samples": 4,
     "denoise": false,
     "pipeline_cache": "empty",

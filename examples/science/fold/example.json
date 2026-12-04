@@ -1,0 +1,156 @@
+{
+  "title": "Fold",
+  "slug": "fold",
+  "category": "science",
+  "tags": [
+    "origami",
+    "crease-pattern",
+    "rigid-panel-kinematics",
+    "procedural-animation",
+    "keyed-buffers",
+    "light-through-paper",
+    "thin-walled-subsurface",
+    "custom-shaders",
+    "procedural-textures",
+    "hdri",
+    "dust-motes",
+    "depth-of-field",
+    "motion-blur",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 480,
+  "render": {
+    "scene": "generated/scene.json",
+    "profile": "std/path",
+    "samples": 128,
+    "denoise": "OIDN",
+    "adaptive": false,
+    "shutter_frames": 0.5,
+    "encode_filter": "none; the frames joined with the generated sound",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "620.70.06",
+      "backend": "Vulkan",
+      "frame_range": [
+        240,
+        319
+      ],
+      "mean_seconds_per_frame": 17.9,
+      "includes": "frame-loop wall time per frame from the timings sidecar of the batch job, without scene install; adaptive sampling off at 128 samples",
+      "note": "the folding frames 240 to 319 on an L4; the flight, frames 400 to 479, took 9.0 s a frame on an L4. The other 320 frames were rendered on NVIDIA L40S (7.8 to 8.7 s a frame) and A10 (18.5 s a frame) cards with the same driver"
+    }
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "scene_stats": {
+    "paper_panels": 72,
+    "flat_states": 11,
+    "animation_tracks": 148,
+    "keys_per_track": 481,
+    "dust_motes": 2200,
+    "custom_programs": 5,
+    "generated_bytes_without_textures": 1107575
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "vork": "0.8.0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 128,
+    "denoise": "OIDN",
+    "adaptive": false,
+    "frames": [
+      137,
+      228,
+      442
+    ],
+    "per_frame": [
+      {
+        "frame": 137,
+        "elapsed_seconds": 174.22,
+        "scene_install_seconds": 154.928,
+        "frame_loop_seconds": 17.712,
+        "pipeline_cache": "empty",
+        "mean_abs_difference_255": 0.039
+      },
+      {
+        "frame": 228,
+        "elapsed_seconds": 21.29,
+        "scene_install_seconds": 2.424,
+        "frame_loop_seconds": 18.189,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_255": 0.036
+      },
+      {
+        "frame": 442,
+        "elapsed_seconds": 10.75,
+        "scene_install_seconds": 2.379,
+        "frame_loop_seconds": 7.722,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_255": 0.025
+      }
+    ],
+    "elapsed_seconds": 207.1,
+    "warnings": [],
+    "invalid_pixel_count": 0,
+    "compared_with": "the film's frames (8-bit PNG), mean absolute difference over RGB in levels of 255"
+  },
+  "assets": [
+    {
+      "id": "ninomaru_teien_4k",
+      "file": "textures/ninomaru_teien_4k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/ninomaru_teien_4k.hdr",
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal",
+      "source": "https://polyhaven.com/a/ninomaru_teien",
+      "attribution": "\"Ninomaru Teien\" HDRI by Greg Zaal, Poly Haven, CC0 (credit optional)",
+      "modifications": "Turned about the vertical axis in the sky program so its sun sits behind the scene's sun light, with its own sun clamped out",
+      "sha256": "87ee3c894c753655d8b3a84cbfc596123c1a0e4cfa9256099ff0a886e3b102b0",
+      "bytes": 28651738
+    },
+    {
+      "id": "oak_veneer_01_diff_4k",
+      "file": "textures/oak_veneer_01_diff_4k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_veneer_01/oak_veneer_01_diff_4k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "attribution": "\"Oak Veneer 01\" by Jenelle van Heerden, Poly Haven, CC0 (credit optional)",
+      "sha256": "7e8c64811e580ef6664c20524606359c739e6fe030eff5c2c06c3482ecc8b1cf",
+      "bytes": 12587069
+    },
+    {
+      "id": "oak_veneer_01_nor_gl_4k",
+      "file": "textures/oak_veneer_01_nor_gl_4k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_veneer_01/oak_veneer_01_nor_gl_4k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "attribution": "\"Oak Veneer 01\" by Jenelle van Heerden, Poly Haven, CC0 (credit optional)",
+      "sha256": "e9bb26f63682773895ce3f0dfd9a43554a719c4caae65b6bcf41712ecfaf3d26",
+      "bytes": 11584844
+    },
+    {
+      "id": "oak_veneer_01_rough_4k",
+      "file": "textures/oak_veneer_01_rough_4k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_veneer_01/oak_veneer_01_rough_4k.jpg",
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "attribution": "\"Oak Veneer 01\" by Jenelle van Heerden, Poly Haven, CC0 (credit optional)",
+      "sha256": "3e7eb00705c173babfc01443de1ed1e8d40d055b97de278a6e817b65e8decb38",
+      "bytes": 18638525
+    }
+  ]
+}

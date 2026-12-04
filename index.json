@@ -167,6 +167,29 @@
     "poster": "examples/science/black-hole-transit/media/poster.jpg"
   },
   {
+    "slug": "fold",
+    "title": "Fold",
+    "category": "science",
+    "tags": [
+      "origami",
+      "crease-pattern",
+      "rigid-panel-kinematics",
+      "procedural-animation",
+      "keyed-buffers",
+      "light-through-paper",
+      "thin-walled-subsurface",
+      "custom-shaders",
+      "procedural-textures",
+      "hdri",
+      "dust-motes",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/science/fold/media/poster.jpg",
+    "clip": "examples/science/fold/media/clip.mp4"
+  },
+  {
     "slug": "learning-to-walk",
     "title": "Learning to walk",
     "category": "science",

@@ -28,6 +28,34 @@
     "poster": "examples/photoreal/heist/media/poster.jpg"
   },
   {
+    "slug": "keepers-light",
+    "title": "The Keeper's Light",
+    "category": "photoreal",
+    "tags": [
+      "ocean",
+      "displacement",
+      "gerstner-waves",
+      "specular-filtering",
+      "anisotropic-roughness",
+      "foam",
+      "volumes",
+      "fog",
+      "volumetric-light",
+      "rain",
+      "particles",
+      "lightning",
+      "procedural-modelling",
+      "scanned-textures",
+      "gltf-props",
+      "custom-shaders",
+      "ray-tracing-in-shaders",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/keepers-light/media/poster.jpg",
+    "clip": "examples/photoreal/keepers-light/media/clip.mp4"
+  },
+  {
     "slug": "macro-insects",
     "title": "Macro insects",
     "category": "photoreal",

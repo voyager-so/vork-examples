@@ -1,0 +1,11 @@
+# The Keeper's Light credits
+
+- "Blue Painted Planks" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/blue_painted_planks) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: hull planking, tinted and shaded with procedural rust streaks, scupper weeping and waterline growth.
+- "Rusty Painted Metal" by Amal Kumar, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/rusty_painted_metal) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: red antifouling below the waterline.
+- "Rusty Metal 02" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/rusty_metal_02) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: white paint on the wheelhouse, boot top, sheer strake, bulwarks and mast, its rust partly repainted.
+- "Old Wood Floor" by Guillaume Monsergent, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/old_wood_floor) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: deck and cap rails, triplanar.
+- "Green Metal Rust" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/green_metal_rust) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: gallows, winch, boom, door and roof, triplanar.
+- "Old Tyre" by MP, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/old_tyre) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: six copies hung on ropes as fenders.
+- "Lifebuoy" by Hank Kaamura, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/lifebuoy) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: placed on the wheelhouse.
+- "Plastic Crate 01" by PierreB3D, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/plastic_crate_01) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: three copies as fish boxes.
+- Net 004 A by Lennart Demes (ambientCG). [Source](https://ambientcg.com/view?id=Net004A) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: colour only, on a generated net heap.

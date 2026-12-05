@@ -1,0 +1,493 @@
+{
+  "title": "The Keeper's Light",
+  "slug": "keepers-light",
+  "category": "photoreal",
+  "tags": [
+    "ocean",
+    "displacement",
+    "gerstner-waves",
+    "specular-filtering",
+    "anisotropic-roughness",
+    "foam",
+    "volumes",
+    "fog",
+    "volumetric-light",
+    "rain",
+    "particles",
+    "lightning",
+    "procedural-modelling",
+    "scanned-textures",
+    "gltf-props",
+    "custom-shaders",
+    "ray-tracing-in-shaders",
+    "motion-blur",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 384,
+  "render": {
+    "scene": "generated/scene.json",
+    "profile": "std/path",
+    "samples": 96,
+    "denoise": "OIDN",
+    "shutter_frames": 0.5,
+    "encode_filter": "none; frames joined with the generated sound",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "620.70.06",
+      "backend": "Vulkan",
+      "mean_seconds_per_frame": 77.5,
+      "batch_mean_range_seconds": [
+        74.6,
+        79.4
+      ],
+      "frames_per_batch": 48,
+      "frame_range": [
+        0,
+        383
+      ],
+      "includes": "loop wall time per frame from the timings sidecars, without scene install; adaptive sampling off at 96 samples",
+      "note": "measured on the 258 frames rendered on L4s (chunks of 48 and 22 frames); the other frames were rendered on an NVIDIA L40S (42-44 s a frame) and A10s; the film was rendered on a development build"
+    }
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "verification": {
+    "gpu": "NVIDIA L4",
+    "driver": "620.70.06",
+    "backend": "Vulkan",
+    "vork": "0.8.0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "profile": "std/path",
+    "samples": 96,
+    "adaptive": false,
+    "denoise": "OIDN",
+    "frames": [
+      22,
+      144,
+      238,
+      300
+    ],
+    "checks": [
+      {
+        "frame": 22,
+        "elapsed_seconds": 251.75,
+        "scene_install_seconds": 178.475,
+        "frame_loop_seconds": 53.734,
+        "pipeline_cache": "empty",
+        "mean_abs_difference_vs_film": 1.76
+      },
+      {
+        "frame": 144,
+        "elapsed_seconds": 65.94,
+        "scene_install_seconds": 3.856,
+        "frame_loop_seconds": 60.741,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_vs_film": 1.54
+      },
+      {
+        "frame": 238,
+        "elapsed_seconds": 62.32,
+        "scene_install_seconds": 3.587,
+        "frame_loop_seconds": 57.716,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_vs_film": 2.06
+      },
+      {
+        "frame": 300,
+        "elapsed_seconds": 68.97,
+        "scene_install_seconds": 4.642,
+        "frame_loop_seconds": 58.995,
+        "pipeline_cache": "accepted",
+        "mean_abs_difference_vs_film": 2.34
+      }
+    ],
+    "elapsed_seconds": 448.99,
+    "warnings": [],
+    "invalid_pixel_count": 0,
+    "difference_note": "mean absolute difference from the film's frame in 8-bit sRGB levels (0-255), all channels; signed mean -0.02 to -0.53"
+  },
+  "assets": [
+    {
+      "id": "textures.blue_painted_planks.blue_painted_planks_diff_2k.jpg",
+      "file": "textures/blue_painted_planks/blue_painted_planks_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_painted_planks/blue_painted_planks_diff_2k.jpg",
+      "sha256": "9119f96962f9ebf7fc0b3b8bbdb95aef8422fcb92434331fb17bb56cf1847785",
+      "bytes": 2185046,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/blue_painted_planks",
+      "attribution": "\"Blue Painted Planks\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "hull planking, tinted and shaded with procedural rust streaks, scupper weeping and waterline growth"
+    },
+    {
+      "id": "textures.blue_painted_planks.blue_painted_planks_nor_gl_2k.jpg",
+      "file": "textures/blue_painted_planks/blue_painted_planks_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_painted_planks/blue_painted_planks_nor_gl_2k.jpg",
+      "sha256": "89d6e8524189e29e9323bb5a8f25a2acf431e809f52e5559bdc4ddf4a88aea73",
+      "bytes": 2939983,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/blue_painted_planks",
+      "attribution": "\"Blue Painted Planks\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "hull planking, tinted and shaded with procedural rust streaks, scupper weeping and waterline growth"
+    },
+    {
+      "id": "textures.blue_painted_planks.blue_painted_planks_rough_2k.jpg",
+      "file": "textures/blue_painted_planks/blue_painted_planks_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_painted_planks/blue_painted_planks_rough_2k.jpg",
+      "sha256": "fd0a9eb9c7d94723ba8890b23d0b527ef2a5fdc171b5fd980c93ea25e10a2f12",
+      "bytes": 950844,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/blue_painted_planks",
+      "attribution": "\"Blue Painted Planks\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "hull planking, tinted and shaded with procedural rust streaks, scupper weeping and waterline growth"
+    },
+    {
+      "id": "textures.rusty_painted_metal.rusty_painted_metal_diff_2k.jpg",
+      "file": "textures/rusty_painted_metal/rusty_painted_metal_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_painted_metal/rusty_painted_metal_diff_2k.jpg",
+      "sha256": "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f",
+      "bytes": 1930544,
+      "license": "CC0-1.0",
+      "creator": "Amal Kumar",
+      "source": "https://polyhaven.com/a/rusty_painted_metal",
+      "attribution": "\"Rusty Painted Metal\" by Amal Kumar, Poly Haven, CC0 (credit optional)",
+      "modifications": "red antifouling below the waterline"
+    },
+    {
+      "id": "textures.rusty_painted_metal.rusty_painted_metal_nor_gl_2k.jpg",
+      "file": "textures/rusty_painted_metal/rusty_painted_metal_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_painted_metal/rusty_painted_metal_nor_gl_2k.jpg",
+      "sha256": "2289c10422d5082aea3cf37661008b281c4aec20f6d0b574df6d7887573eb70c",
+      "bytes": 2293576,
+      "license": "CC0-1.0",
+      "creator": "Amal Kumar",
+      "source": "https://polyhaven.com/a/rusty_painted_metal",
+      "attribution": "\"Rusty Painted Metal\" by Amal Kumar, Poly Haven, CC0 (credit optional)",
+      "modifications": "red antifouling below the waterline"
+    },
+    {
+      "id": "textures.rusty_painted_metal.rusty_painted_metal_rough_2k.jpg",
+      "file": "textures/rusty_painted_metal/rusty_painted_metal_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_painted_metal/rusty_painted_metal_rough_2k.jpg",
+      "sha256": "17e6a4cab6d42576ce0bffecc53ba364d18a40b5d941471273b947e6f347a3b5",
+      "bytes": 1342923,
+      "license": "CC0-1.0",
+      "creator": "Amal Kumar",
+      "source": "https://polyhaven.com/a/rusty_painted_metal",
+      "attribution": "\"Rusty Painted Metal\" by Amal Kumar, Poly Haven, CC0 (credit optional)",
+      "modifications": "red antifouling below the waterline"
+    },
+    {
+      "id": "textures.rusty_metal_02.rusty_metal_02_diff_2k.jpg",
+      "file": "textures/rusty_metal_02/rusty_metal_02_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_diff_2k.jpg",
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a",
+      "bytes": 1952454,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/rusty_metal_02",
+      "attribution": "\"Rusty Metal 02\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "white paint on the wheelhouse, boot top, sheer strake, bulwarks and mast, its rust partly repainted"
+    },
+    {
+      "id": "textures.rusty_metal_02.rusty_metal_02_nor_gl_2k.jpg",
+      "file": "textures/rusty_metal_02/rusty_metal_02_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_nor_gl_2k.jpg",
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce",
+      "bytes": 1307478,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/rusty_metal_02",
+      "attribution": "\"Rusty Metal 02\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "white paint on the wheelhouse, boot top, sheer strake, bulwarks and mast, its rust partly repainted"
+    },
+    {
+      "id": "textures.rusty_metal_02.rusty_metal_02_rough_2k.jpg",
+      "file": "textures/rusty_metal_02/rusty_metal_02_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_rough_2k.jpg",
+      "sha256": "1d0748dfe7754d8b18c1dea5a2dff2da30848787d35abeb916c34b804decca3a",
+      "bytes": 411581,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/rusty_metal_02",
+      "attribution": "\"Rusty Metal 02\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "white paint on the wheelhouse, boot top, sheer strake, bulwarks and mast, its rust partly repainted"
+    },
+    {
+      "id": "textures.old_wood_floor.old_wood_floor_diff_2k.jpg",
+      "file": "textures/old_wood_floor/old_wood_floor_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_wood_floor/old_wood_floor_diff_2k.jpg",
+      "sha256": "5f07d01e98599d2cd90355145ef71733afda8f3756c94e0d0de26aa92f826400",
+      "bytes": 3116403,
+      "license": "CC0-1.0",
+      "creator": "Guillaume Monsergent",
+      "source": "https://polyhaven.com/a/old_wood_floor",
+      "attribution": "\"Old Wood Floor\" by Guillaume Monsergent, Poly Haven, CC0 (credit optional)",
+      "modifications": "deck and cap rails, triplanar"
+    },
+    {
+      "id": "textures.old_wood_floor.old_wood_floor_nor_gl_2k.jpg",
+      "file": "textures/old_wood_floor/old_wood_floor_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_wood_floor/old_wood_floor_nor_gl_2k.jpg",
+      "sha256": "17765f0cfc94a8e38cba2e8de29de25f0b0bd7dd6e940b385ea15989751fbfe3",
+      "bytes": 2927156,
+      "license": "CC0-1.0",
+      "creator": "Guillaume Monsergent",
+      "source": "https://polyhaven.com/a/old_wood_floor",
+      "attribution": "\"Old Wood Floor\" by Guillaume Monsergent, Poly Haven, CC0 (credit optional)",
+      "modifications": "deck and cap rails, triplanar"
+    },
+    {
+      "id": "textures.old_wood_floor.old_wood_floor_rough_2k.jpg",
+      "file": "textures/old_wood_floor/old_wood_floor_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_wood_floor/old_wood_floor_rough_2k.jpg",
+      "sha256": "74f3301d7788f943af5209164a5bfdf1722f7beaac68a34ee6041e7bd0ffd0db",
+      "bytes": 2370202,
+      "license": "CC0-1.0",
+      "creator": "Guillaume Monsergent",
+      "source": "https://polyhaven.com/a/old_wood_floor",
+      "attribution": "\"Old Wood Floor\" by Guillaume Monsergent, Poly Haven, CC0 (credit optional)",
+      "modifications": "deck and cap rails, triplanar"
+    },
+    {
+      "id": "textures.green_metal_rust.green_metal_rust_diff_2k.jpg",
+      "file": "textures/green_metal_rust/green_metal_rust_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_diff_2k.jpg",
+      "sha256": "727515554ffb6410be82d3625a2837fe46612cb186ec391f77c50bd52c4d7ab2",
+      "bytes": 787402,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/green_metal_rust",
+      "attribution": "\"Green Metal Rust\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "gallows, winch, boom, door and roof, triplanar"
+    },
+    {
+      "id": "textures.green_metal_rust.green_metal_rust_nor_gl_2k.jpg",
+      "file": "textures/green_metal_rust/green_metal_rust_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_nor_gl_2k.jpg",
+      "sha256": "45ec5d256c91ccf4a87dd4c4a90f6c58b460f3862287f014bfde432055ece239",
+      "bytes": 357436,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/green_metal_rust",
+      "attribution": "\"Green Metal Rust\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "gallows, winch, boom, door and roof, triplanar"
+    },
+    {
+      "id": "textures.green_metal_rust.green_metal_rust_rough_2k.jpg",
+      "file": "textures/green_metal_rust/green_metal_rust_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_rough_2k.jpg",
+      "sha256": "0a691b35df773ab86dbbc86b787f8efaa81497780820abec0832b1e7aac309a6",
+      "bytes": 690649,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/green_metal_rust",
+      "attribution": "\"Green Metal Rust\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "gallows, winch, boom, door and roof, triplanar"
+    },
+    {
+      "id": "models.old_tyre.old_tyre_1k.gltf",
+      "file": "models/old_tyre/old_tyre_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_tyre/old_tyre_1k.gltf",
+      "sha256": "ba7b417eb3dc747c356ac3cd1f125754755684eb664737a9f1fc9e490c0b766e",
+      "bytes": 2734,
+      "license": "CC0-1.0",
+      "creator": "MP",
+      "source": "https://polyhaven.com/a/old_tyre",
+      "attribution": "\"Old Tyre\" by MP, Poly Haven, CC0 (credit optional)",
+      "modifications": "six copies hung on ropes as fenders"
+    },
+    {
+      "id": "models.old_tyre.textures.old_tyre_diff_1k.jpg",
+      "file": "models/old_tyre/textures/old_tyre_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_tyre/old_tyre_diff_1k.jpg",
+      "sha256": "0e34ce658c0844c0c94022233226d495930d514c917a5fa15ffee4760567439e",
+      "bytes": 650708,
+      "license": "CC0-1.0",
+      "creator": "MP",
+      "source": "https://polyhaven.com/a/old_tyre",
+      "attribution": "\"Old Tyre\" by MP, Poly Haven, CC0 (credit optional)",
+      "modifications": "six copies hung on ropes as fenders"
+    },
+    {
+      "id": "models.old_tyre.textures.old_tyre_arm_1k.jpg",
+      "file": "models/old_tyre/textures/old_tyre_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_tyre/old_tyre_arm_1k.jpg",
+      "sha256": "3bcf192f5b99a7a574f9e21e75927043e6726c601a5da15e3210a31db05e12d4",
+      "bytes": 776823,
+      "license": "CC0-1.0",
+      "creator": "MP",
+      "source": "https://polyhaven.com/a/old_tyre",
+      "attribution": "\"Old Tyre\" by MP, Poly Haven, CC0 (credit optional)",
+      "modifications": "six copies hung on ropes as fenders"
+    },
+    {
+      "id": "models.old_tyre.old_tyre.bin",
+      "file": "models/old_tyre/old_tyre.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/old_tyre/old_tyre.bin",
+      "sha256": "659e7982c2de92ca1d13194c97bf112b6dec22d91daecc88e3912d37ce1b7252",
+      "bytes": 84160,
+      "license": "CC0-1.0",
+      "creator": "MP",
+      "source": "https://polyhaven.com/a/old_tyre",
+      "attribution": "\"Old Tyre\" by MP, Poly Haven, CC0 (credit optional)",
+      "modifications": "six copies hung on ropes as fenders"
+    },
+    {
+      "id": "models.old_tyre.textures.old_tyre_nor_gl_1k.jpg",
+      "file": "models/old_tyre/textures/old_tyre_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_tyre/old_tyre_nor_gl_1k.jpg",
+      "sha256": "34b716e140408985ddbab7d4bf1d8d430edf834cd2fd4639d82b14cb393fa73e",
+      "bytes": 722778,
+      "license": "CC0-1.0",
+      "creator": "MP",
+      "source": "https://polyhaven.com/a/old_tyre",
+      "attribution": "\"Old Tyre\" by MP, Poly Haven, CC0 (credit optional)",
+      "modifications": "six copies hung on ropes as fenders"
+    },
+    {
+      "id": "models.lifebuoy.lifebuoy_1k.gltf",
+      "file": "models/lifebuoy/lifebuoy_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/lifebuoy/lifebuoy_1k.gltf",
+      "sha256": "d9c76a8f2471249f314b3efcffe0d3956ba2d3f0b8ba528cc0f2b861561580f3",
+      "bytes": 2724,
+      "license": "CC0-1.0",
+      "creator": "Hank Kaamura",
+      "source": "https://polyhaven.com/a/lifebuoy",
+      "attribution": "\"Lifebuoy\" by Hank Kaamura, Poly Haven, CC0 (credit optional)",
+      "modifications": "placed on the wheelhouse"
+    },
+    {
+      "id": "models.lifebuoy.textures.lifebuoy_nor_gl_1k.jpg",
+      "file": "models/lifebuoy/textures/lifebuoy_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lifebuoy/lifebuoy_nor_gl_1k.jpg",
+      "sha256": "df02aca2cca3aa87daa0f1d4cd5fa2584d60ecea85672517fa334aea725dbf23",
+      "bytes": 907524,
+      "license": "CC0-1.0",
+      "creator": "Hank Kaamura",
+      "source": "https://polyhaven.com/a/lifebuoy",
+      "attribution": "\"Lifebuoy\" by Hank Kaamura, Poly Haven, CC0 (credit optional)",
+      "modifications": "placed on the wheelhouse"
+    },
+    {
+      "id": "models.lifebuoy.textures.lifebuoy_diff_1k.jpg",
+      "file": "models/lifebuoy/textures/lifebuoy_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lifebuoy/lifebuoy_diff_1k.jpg",
+      "sha256": "f0095beca9e97996692ffdab3d3ace3fae64a3c3adf5c8eff71172add4e4cb2e",
+      "bytes": 841106,
+      "license": "CC0-1.0",
+      "creator": "Hank Kaamura",
+      "source": "https://polyhaven.com/a/lifebuoy",
+      "attribution": "\"Lifebuoy\" by Hank Kaamura, Poly Haven, CC0 (credit optional)",
+      "modifications": "placed on the wheelhouse"
+    },
+    {
+      "id": "models.lifebuoy.textures.lifebuoy_arm_1k.jpg",
+      "file": "models/lifebuoy/textures/lifebuoy_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lifebuoy/lifebuoy_arm_1k.jpg",
+      "sha256": "fe33182e45c2b1049195641a8081ab22e90e520b2c0dafa9cce568a53af7a207",
+      "bytes": 614864,
+      "license": "CC0-1.0",
+      "creator": "Hank Kaamura",
+      "source": "https://polyhaven.com/a/lifebuoy",
+      "attribution": "\"Lifebuoy\" by Hank Kaamura, Poly Haven, CC0 (credit optional)",
+      "modifications": "placed on the wheelhouse"
+    },
+    {
+      "id": "models.lifebuoy.lifebuoy.bin",
+      "file": "models/lifebuoy/lifebuoy.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/lifebuoy/lifebuoy.bin",
+      "sha256": "aa45c8d43ee11e12a4ab9f46bfb06d1baa6c687d61776ad9b06ea6b5664c0bc2",
+      "bytes": 255280,
+      "license": "CC0-1.0",
+      "creator": "Hank Kaamura",
+      "source": "https://polyhaven.com/a/lifebuoy",
+      "attribution": "\"Lifebuoy\" by Hank Kaamura, Poly Haven, CC0 (credit optional)",
+      "modifications": "placed on the wheelhouse"
+    },
+    {
+      "id": "models.plastic_crate_01.plastic_crate_01_1k.gltf",
+      "file": "models/plastic_crate_01/plastic_crate_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/plastic_crate_01/plastic_crate_01_1k.gltf",
+      "sha256": "42556fc8e39e5834ebf474dff79d4c0524fd3074be6c86c0c6704a10be8b3756",
+      "bytes": 2793,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/plastic_crate_01",
+      "attribution": "\"Plastic Crate 01\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "three copies as fish boxes"
+    },
+    {
+      "id": "models.plastic_crate_01.textures.plastic_crate_01_nor_gl_1k.jpg",
+      "file": "models/plastic_crate_01/textures/plastic_crate_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_01/plastic_crate_01_nor_gl_1k.jpg",
+      "sha256": "6f0c44778216d50672d6a23660b22dec8b96bb6e71518d699c24630c34cf9217",
+      "bytes": 884228,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/plastic_crate_01",
+      "attribution": "\"Plastic Crate 01\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "three copies as fish boxes"
+    },
+    {
+      "id": "models.plastic_crate_01.textures.plastic_crate_01_diff_1k.jpg",
+      "file": "models/plastic_crate_01/textures/plastic_crate_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_01/plastic_crate_01_diff_1k.jpg",
+      "sha256": "d9109a42e397e39bbd7f42976d93122dbd5ccdef8ff64bce353571e1c1b994f6",
+      "bytes": 518288,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/plastic_crate_01",
+      "attribution": "\"Plastic Crate 01\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "three copies as fish boxes"
+    },
+    {
+      "id": "models.plastic_crate_01.textures.plastic_crate_01_arm_1k.jpg",
+      "file": "models/plastic_crate_01/textures/plastic_crate_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_01/plastic_crate_01_arm_1k.jpg",
+      "sha256": "9a4af28d6fe8d5459a3c1a8706c0f8877221873ac9b83de580e6cfa63c3ecaa0",
+      "bytes": 993636,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/plastic_crate_01",
+      "attribution": "\"Plastic Crate 01\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "three copies as fish boxes"
+    },
+    {
+      "id": "models.plastic_crate_01.plastic_crate_01.bin",
+      "file": "models/plastic_crate_01/plastic_crate_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/plastic_crate_01/plastic_crate_01.bin",
+      "sha256": "59b307238a27f304739aeef0b1c9622d1e4efb31a96d805d2cfc0c461f9bb06d",
+      "bytes": 789920,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/plastic_crate_01",
+      "attribution": "\"Plastic Crate 01\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "three copies as fish boxes"
+    },
+    {
+      "id": "textures.Net004A.Net004A_2K-JPG_Color.jpg",
+      "file": "textures/Net004A/Net004A_2K-JPG_Color.jpg",
+      "url": "https://ambientcg.com/get?file=Net004A_2K-JPG.zip",
+      "zip_member": "Net004A_2K-JPG_Color.jpg",
+      "sha256": "8eb68db237dd81402f03ef13bf3945a79818bc848587949ffefb5bee553a4c97",
+      "bytes": 2108789,
+      "license": "CC0-1.0",
+      "creator": "Lennart Demes (ambientCG)",
+      "source": "https://ambientcg.com/view?id=Net004A",
+      "attribution": "Net 004 A by Lennart Demes (ambientCG)",
+      "modifications": "colour only, on a generated net heap"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"version": 1, "base": "std/path", "settings": {"samples": 256, "denoise": true}, "path": {"adaptive": {"enabled": false}}}

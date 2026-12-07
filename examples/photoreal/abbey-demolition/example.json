@@ -1,0 +1,214 @@
+{
+  "title": "Abbey Demolition",
+  "slug": "abbey-demolition",
+  "category": "photoreal",
+  "tags": [
+    "rigid-bodies",
+    "simulation-take",
+    "demolition",
+    "masonry",
+    "force-hook",
+    "smoke",
+    "dust",
+    "custom-shaders",
+    "instance-attributes",
+    "scanned-textures",
+    "hdri",
+    "depth-of-field",
+    "motion-blur",
+    "locked-off-camera",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 262,
+  "render": {
+    "scene": "scene/full3/play_wide.json, play_low.json and play_three.json (written by scene/make_play.py, one per camera setup)",
+    "profile": "scene/path_final.json (std/path)",
+    "samples": 48,
+    "adaptive": false,
+    "denoise": true,
+    "shutter_frames": 0.5,
+    "view": "AgX, exposure -0.35 stops (wide and three-quarter) and +1.5 stops (interior); vignette and grain in the scene's compositor",
+    "encode_filter": "none; frames joined with the generated sound by scene/assemble.py",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "620.70.06",
+      "backend": "Vulkan",
+      "vork": "0.9.0",
+      "frames_rendered": 250,
+      "chunks": 32,
+      "parallel_machines": 14,
+      "wall_minutes": 21,
+      "seconds_per_frame_first_cut": {
+        "long lens": "12 to 15",
+        "three-quarter in dust": 25,
+        "interior": "34 to 37"
+      },
+      "includes": "command seconds per frame including each chunk's start-up (scene preparation, the take's 285 MB index and the 16k sky, about 50 to 60 s per chunk of 8 frames), measured on the first cut's 339 frames with the same settings and the same rigid take; a warm long-lens frame took about 11.5 s",
+      "note": "the delivered cut re-rendered 250 frames in 32 chunks with thinner dust; with its five 256-sample stills and one dust test it used 5,059 L4 command-seconds, and the lane did not record a per-shot table for it. Film frames 0 to 11 repeat the first twelve rendered frames of the static scene"
+    }
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "setup",
+      "title": "Across the field",
+      "frames": 82,
+      "frame_range": [
+        0,
+        81
+      ],
+      "camera": "wide",
+      "media": {
+        "poster": "media/frame-030.jpg"
+      }
+    },
+    {
+      "id": "inside",
+      "title": "The west bay",
+      "frames": 34,
+      "frame_range": [
+        82,
+        115
+      ],
+      "camera": "low",
+      "media": {
+        "poster": "media/frame-096.jpg"
+      }
+    },
+    {
+      "id": "topple",
+      "title": "The tower",
+      "frames": 92,
+      "frame_range": [
+        116,
+        207
+      ],
+      "camera": "wide",
+      "media": {
+        "poster": "media/frame-186.jpg"
+      }
+    },
+    {
+      "id": "after",
+      "title": "The gable",
+      "frames": 54,
+      "frame_range": [
+        208,
+        261
+      ],
+      "camera": "three",
+      "media": {
+        "poster": "media/frame-246.jpg"
+      }
+    }
+  ],
+  "scene_stats": {
+    "rigid_bodies": 10066,
+    "shared_geometries": 90,
+    "static_colliders": 1,
+    "simulated_seconds": 11.5,
+    "simulation_dt_seconds": "1/240",
+    "ticks": 2760,
+    "take_bytes": 2175208580,
+    "take_footer_json_megabytes": 285.3,
+    "take_publish_seconds": 1521.0,
+    "take_generation": "6cc868ce14f22807be52b8763af20211",
+    "degraded_seconds": 0,
+    "uncertified_advances_percent": 82.5,
+    "impact_events": 369147,
+    "dust": "sim/smoke, cells of 0.75 m, 276 ticks at 1/24 s, published as its own take"
+  },
+  "assets": [
+    {
+      "id": "tex.rough_concrete_diff_2k.jpg",
+      "file": "tex/rough_concrete_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_concrete/rough_concrete_diff_2k.jpg",
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "bytes": 4355641,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva",
+      "source": "https://polyhaven.com/a/rough_concrete",
+      "attribution": "\"Rough Concrete\" by Dimitrios Savva, Poly Haven, CC0 (credit optional)",
+      "modifications": "the stones: projected along each stone's axes with a per-stone offset, blended with a second scan, with stains, damp, lichen and pale bedded faces added in the shader"
+    },
+    {
+      "id": "tex.rough_concrete_rough_2k.jpg",
+      "file": "tex/rough_concrete_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_concrete/rough_concrete_rough_2k.jpg",
+      "sha256": "c3a2ef93e3559a32faef886babf398bc2e227d5a3336ddf9fd8e4790dd2ea621",
+      "bytes": 2338332,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva",
+      "source": "https://polyhaven.com/a/rough_concrete",
+      "attribution": "\"Rough Concrete\" by Dimitrios Savva, Poly Haven, CC0 (credit optional)",
+      "modifications": "the stones: projected along each stone's axes with a per-stone offset, blended with a second scan, with stains, damp, lichen and pale bedded faces added in the shader"
+    },
+    {
+      "id": "tex.rough_concrete_nor_gl_2k.jpg",
+      "file": "tex/rough_concrete_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_concrete/rough_concrete_nor_gl_2k.jpg",
+      "sha256": "314050848fe4f50e695f05daa4f624e67eda37fc90c9cb6459e50af8463a720d",
+      "bytes": 5351725,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva",
+      "source": "https://polyhaven.com/a/rough_concrete",
+      "attribution": "\"Rough Concrete\" by Dimitrios Savva, Poly Haven, CC0 (credit optional)",
+      "modifications": "the stones: projected along each stone's axes with a per-stone offset, blended with a second scan, with stains, damp, lichen and pale bedded faces added in the shader"
+    },
+    {
+      "id": "tex.sandstone_cracks_diff_2k.jpg",
+      "file": "tex/sandstone_cracks_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_diff_2k.jpg",
+      "sha256": "6d3f99604c85a818277150db784ac66e67a4d91ddc255dabf61b3e956564090d",
+      "bytes": 2870078,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/sandstone_cracks",
+      "attribution": "\"Sandstone Cracks\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the second stone colour, blended per block for ochre beds"
+    },
+    {
+      "id": "tex.sparse_grass_diff_2k.jpg",
+      "file": "tex/sparse_grass_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sparse_grass/sparse_grass_diff_2k.jpg",
+      "sha256": "3b655de96161164bf2324e136b3409ad8417c9f94750bc008e9c93ee507c2fac",
+      "bytes": 3733797,
+      "license": "CC0-1.0",
+      "creator": "Amal Kumar",
+      "source": "https://polyhaven.com/a/sparse_grass",
+      "attribution": "\"Sparse Grass\" by Amal Kumar, Poly Haven, CC0 (credit optional)",
+      "modifications": "the field: one scan at three rotated scales, broken up by procedural patches of dry and lush growth"
+    },
+    {
+      "id": "sky.lilienstein_4k.hdr",
+      "file": "tex/lilienstein_4k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/lilienstein_4k.hdr",
+      "sha256": "5ff50a6e4e0a1cab05cbc349c18f4c73a2d25f09c676ae00cabf213945f29f49",
+      "bytes": 27890163,
+      "license": "CC0-1.0",
+      "creator": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/lilienstein",
+      "attribution": "\"Lilienstein\" by Andreas Mischok, Poly Haven, CC0 (credit optional)",
+      "modifications": "sky, horizon and ambient light of the simulation scene and the previews; a matched warm sun light is added"
+    },
+    {
+      "id": "sky.lilienstein_16k.hdr",
+      "file": "lilienstein_16k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/16k%2B/lilienstein_16k.hdr",
+      "sha256": "0cf1828f8e82b9e6ee085ee2736b044362a7c90fecdce0777db05fa6024044ae",
+      "bytes": 421013156,
+      "license": "CC0-1.0",
+      "creator": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/lilienstein",
+      "attribution": "\"Lilienstein\" by Andreas Mischok, Poly Haven, CC0 (credit optional)",
+      "modifications": "sky, horizon and ambient light of the film's frames; a matched warm sun light is added"
+    }
+  ]
+}

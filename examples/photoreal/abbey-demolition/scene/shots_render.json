@@ -1,0 +1,6 @@
+{"shots": [
+  {"name": "v2_wide",  "cam": "wide",  "sim_start": 0.0,   "duration": 2.916667, "level": 0.5},
+  {"name": "v2_low",   "cam": "low",   "sim_start": 2.291667, "duration": 1.416667},
+  {"name": "v2_wide",  "cam": "wide",  "sim_start": 3.5,   "duration": 3.833333, "level": 1.0},
+  {"name": "v2_three", "cam": "three", "sim_start": 7.0,   "duration": 2.25, "level": 0.6}
+]}

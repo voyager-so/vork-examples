@@ -1,0 +1,7 @@
+# Abbey Demolition credits
+
+- "Rough Concrete" by Dimitrios Savva, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/rough_concrete) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the stones: projected along each stone's axes with a per-stone offset, blended with a second scan, with stains, damp, lichen and pale bedded faces added in the shader.
+- "Sandstone Cracks" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/sandstone_cracks) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the second stone colour, blended per block for ochre beds.
+- "Sparse Grass" by Amal Kumar, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/sparse_grass) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the field: one scan at three rotated scales, broken up by procedural patches of dry and lush growth.
+- "Lilienstein" by Andreas Mischok, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/lilienstein) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: sky, horizon and ambient light of the simulation scene and the previews; a matched warm sun light is added.
+- "Lilienstein" by Andreas Mischok, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/lilienstein) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: sky, horizon and ambient light of the film's frames; a matched warm sun light is added.

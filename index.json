@@ -1,5 +1,59 @@
 [
   {
+    "slug": "abbey-demolition",
+    "title": "Abbey Demolition",
+    "category": "photoreal",
+    "tags": [
+      "rigid-bodies",
+      "simulation-take",
+      "demolition",
+      "masonry",
+      "force-hook",
+      "smoke",
+      "dust",
+      "custom-shaders",
+      "instance-attributes",
+      "scanned-textures",
+      "hdri",
+      "depth-of-field",
+      "motion-blur",
+      "locked-off-camera",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/abbey-demolition/media/poster.jpg",
+    "clip": "examples/photoreal/abbey-demolition/media/clip.mp4",
+    "shots": [
+      {
+        "id": "setup",
+        "title": "Across the field",
+        "media": {
+          "poster": "examples/photoreal/abbey-demolition/media/frame-030.jpg"
+        }
+      },
+      {
+        "id": "inside",
+        "title": "The west bay",
+        "media": {
+          "poster": "examples/photoreal/abbey-demolition/media/frame-096.jpg"
+        }
+      },
+      {
+        "id": "topple",
+        "title": "The tower",
+        "media": {
+          "poster": "examples/photoreal/abbey-demolition/media/frame-186.jpg"
+        }
+      },
+      {
+        "id": "after",
+        "title": "The gable",
+        "media": {
+          "poster": "examples/photoreal/abbey-demolition/media/frame-246.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "critter-cam",
     "title": "Critter cam",
     "category": "photoreal",

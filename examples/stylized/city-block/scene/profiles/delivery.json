@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "base": "std/path",
+  "sampling": {
+    "samples": 96,
+    "noise_target": null,
+    "seed": 42
+  },
+  "secondary": {
+    "bounces": 8,
+    "diffuse": {
+      "bounces": 3
+    },
+    "glossy": {
+      "bounces": 4
+    },
+    "indirect_clamp": 10.0
+  }
+}

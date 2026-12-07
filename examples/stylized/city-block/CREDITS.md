@@ -1,0 +1,7 @@
+# City Block credits
+
+- "Asphalt 05" by Amal Kumar, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/asphalt_05) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the street: tiled, darkened where wet, with procedural puddles, a centre line and crosswalks painted in the shader.
+- "Concrete Floor 01" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/concrete_floor_01) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: pavements, building 2, floor slabs, cornices and the crane base, tinted per material and varied per brick.
+- "Plaster Grey 04" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/plaster_grey_04) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the bricks and window blocks of buildings 1, 3 and 4, tinted red, cream and slate blue and varied per brick.
+- "Metal Plate 02" by Rob Tuytel, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/metal_plate_02) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the crane, the ramp deck, bins and barricades, tinted.
+- "Rust Coarse 01" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional). [Source](https://polyhaven.com/a/rust_coarse_01) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · Modified: the wrecking ball, ironwork, lamp posts and the water tanks, tinted.

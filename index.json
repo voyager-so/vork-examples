@@ -483,6 +483,53 @@
     ]
   },
   {
+    "slug": "city-block",
+    "title": "City Block",
+    "category": "stylized",
+    "tags": [
+      "miniature",
+      "rigid-bodies",
+      "simulation-take",
+      "slow-motion",
+      "demolition",
+      "night",
+      "neon",
+      "wet-pavement",
+      "custom-shaders",
+      "instance-attributes",
+      "scanned-textures",
+      "fog",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/stylized/city-block/media/poster.jpg",
+    "clip": "examples/stylized/city-block/media/clip.mp4",
+    "shots": [
+      {
+        "id": "setup",
+        "title": "The ball",
+        "media": {
+          "poster": "examples/stylized/city-block/media/frame-073.jpg"
+        }
+      },
+      {
+        "id": "turn",
+        "title": "The crane",
+        "media": {
+          "poster": "examples/stylized/city-block/media/frame-165.jpg"
+        }
+      },
+      {
+        "id": "payoff",
+        "title": "The last building",
+        "media": {
+          "poster": "examples/stylized/city-block/media/frame-221.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "clank",
     "title": "Clank: One More Turn",
     "category": "stylized",

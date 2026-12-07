@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "base": "std/path",
+  "sampling": {
+    "samples": 128,
+    "noise_target": null
+  },
+  "secondary": {
+    "indirect_clamp": 10.0
+  }
+}

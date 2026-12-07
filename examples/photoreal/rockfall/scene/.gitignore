@@ -1,0 +1,10 @@
+# written by the scripts and by vork
+work/
+takes/
+audio/
+renders/
+play.json
+scene_live.json
+rigid_reply.json*
+CREDITS.md
+__pycache__/

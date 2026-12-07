@@ -284,6 +284,60 @@
     ]
   },
   {
+    "slug": "rockfall",
+    "title": "Rockfall",
+    "category": "photoreal",
+    "tags": [
+      "rigid-bodies",
+      "simulation-take",
+      "rockfall",
+      "mountain",
+      "scanned-rocks",
+      "convex-hulls",
+      "terrain",
+      "scatter",
+      "custom-shaders",
+      "triplanar",
+      "volumetric-dust",
+      "hdri",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/rockfall/media/poster.jpg",
+    "clip": "examples/photoreal/rockfall/media/clip.mp4",
+    "shots": [
+      {
+        "id": "wide",
+        "title": "Across the valley",
+        "media": {
+          "poster": "examples/photoreal/rockfall/media/frame-038.jpg"
+        }
+      },
+      {
+        "id": "fence",
+        "title": "The trail fence",
+        "media": {
+          "poster": "examples/photoreal/rockfall/media/frame-104.jpg"
+        }
+      },
+      {
+        "id": "low",
+        "title": "Low beside the chute",
+        "media": {
+          "poster": "examples/photoreal/rockfall/media/frame-143.jpg"
+        }
+      },
+      {
+        "id": "road",
+        "title": "The road",
+        "media": {
+          "poster": "examples/photoreal/rockfall/media/frame-173.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "workshop-sunbeam",
     "title": "Workshop sunbeam",
     "category": "photoreal",

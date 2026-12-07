@@ -1,0 +1,259 @@
+[
+  [
+    "boulder_01",
+    "model",
+    "Boulder 01",
+    [
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/boulder_01"
+  ],
+  [
+    "rock_07",
+    "model",
+    "Rock 07",
+    [
+      "Jenelle van Heerden"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_07"
+  ],
+  [
+    "rock_09",
+    "model",
+    "Rock 09",
+    [
+      "Jenelle van Heerden"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_09"
+  ],
+  [
+    "stone_01",
+    "model",
+    "Stone 01",
+    [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/stone_01"
+  ],
+  [
+    "rock_moss_set_01",
+    "model",
+    "Rock Moss Set 01",
+    [
+      "Kless Gyzen"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_moss_set_01"
+  ],
+  [
+    "rock_moss_set_02",
+    "model",
+    "Rock Moss Set 02",
+    [
+      "Kless Gyzen"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_moss_set_02"
+  ],
+  [
+    "moon_rock_01",
+    "model",
+    "Moon Rock 01",
+    [
+      "Greg Zaal",
+      "Rico Cilliers",
+      "Jenelle van Heerden",
+      "Dario Barresi"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/moon_rock_01"
+  ],
+  [
+    "moon_rock_02",
+    "model",
+    "Moon Rock 02",
+    [
+      "Rico Cilliers",
+      "Greg Zaal",
+      "Jenelle van Heerden"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/moon_rock_02"
+  ],
+  [
+    "moon_rock_03",
+    "model",
+    "Moon Rock 03",
+    [
+      "Greg Zaal",
+      "Rico Cilliers",
+      "Jenelle van Heerden"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/moon_rock_03"
+  ],
+  [
+    "moon_rock_04",
+    "model",
+    "Moon Rock 04",
+    [
+      "Greg Zaal",
+      "Rico Cilliers",
+      "Jenelle van Heerden"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/moon_rock_04"
+  ],
+  [
+    "rock_face_01",
+    "model",
+    "Rock Face 01",
+    [
+      "Dario Barresi"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_face_01"
+  ],
+  [
+    "pizzo_pernice",
+    "hdri",
+    "Pizzo Pernice",
+    [
+      "Andreas Mischok"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/pizzo_pernice"
+  ],
+  [
+    "alps_field",
+    "hdri",
+    "Alps Field",
+    [
+      "Andreas Mischok"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/alps_field"
+  ],
+  [
+    "aerial_rocks_02",
+    "texture",
+    "Aerial Rocks 02",
+    [
+      "Rob Tuytel"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/aerial_rocks_02"
+  ],
+  [
+    "snow_02",
+    "texture",
+    "Snow 02",
+    [
+      "Rob Tuytel"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/snow_02"
+  ],
+  [
+    "cliff_side",
+    "texture",
+    "Cliff Side",
+    [
+      "James Ray Cock",
+      "Jenelle van Heerden",
+      "Dario Barresi"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/cliff_side"
+  ],
+  [
+    "weathered_brown_planks",
+    "texture (shared)",
+    "Weathered Brown Planks",
+    [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/weathered_brown_planks"
+  ],
+  [
+    "asphalt_05",
+    "texture (shared)",
+    "Asphalt 05",
+    [
+      "Amal Kumar"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/asphalt_05"
+  ],
+  [
+    "concrete_wall_003",
+    "texture (shared)",
+    "Concrete Wall 003",
+    [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/concrete_wall_003"
+  ],
+  [
+    "rust_coarse_01",
+    "texture (shared)",
+    "Rust Coarse 01",
+    [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rust_coarse_01"
+  ],
+  [
+    "rock_face_02",
+    "model",
+    "Rock Face 02",
+    [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_face_02"
+  ],
+  [
+    "brown_mud_rocks_01",
+    "texture",
+    "Brown Mud Rocks 01",
+    [
+      "Rob Tuytel"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/brown_mud_rocks_01"
+  ],
+  [
+    "aerial_grass_rock",
+    "texture",
+    "Aerial Grass Rock",
+    [
+      "Rob Tuytel"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/aerial_grass_rock"
+  ],
+  [
+    "rock_face_03",
+    "texture",
+    "Rock Face 03",
+    [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "CC0 1.0 (Poly Haven)",
+    "https://polyhaven.com/a/rock_face_03"
+  ]
+]

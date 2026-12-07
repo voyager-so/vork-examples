@@ -1,19 +1,20 @@
 """Build generated/, the complete render input, from the sources and the fetched assets.
 
-    python scene/build.py                                       # with the recorded take from assets/
-    python scene/build.py --take T.vtake --published T.json     # with a take you simulated yourself
+    python scene/build.py
 
 Steps:
   1. block.py lays out the set and 1,533 rigid bodies; `vork sim rigid` expands them into a simulation
      scene, written as generated/live.json. This is the scene `vork take publish` simulates.
-  2. The simulation is taken out of that scene and every pieces node is bound to the take file, played
+  2. `vork take publish` simulates live.json and writes the take, generated/city-block.vtake (270 MB, about
+     8 minutes on an NVIDIA L4). A rebuild keeps the take while live.json is unchanged.
+  3. The simulation is taken out of that scene and every pieces node is bound to the take file, played
      at 0.28x; look.py sets the look, lights and cameras. The result is generated/scene.json.
-  3. The shaders, the render profile, the textures and the take are copied beside the scenes, so
-     generated/ renders on its own.
+  4. The shaders, the render profile and the textures are copied beside the scenes, so generated/ renders
+     on its own.
 
-Needs vork on PATH. Takes a few seconds.
+Needs vork on PATH.
 """
-import argparse
+import hashlib
 import json
 import os
 import shutil
@@ -30,8 +31,8 @@ import block  # noqa: E402
 import look  # noqa: E402
 
 TAKE = "city-block.vtake"
-# The generation `vork take publish` printed for the recorded take.
-GENERATION = "571c329e12ae1fed42d001487e41f22c"
+# What `vork take publish` printed for the take, plus the SHA-256 of the live.json it simulated.
+PUBLISHED = "city-block.take.json"
 
 
 def vork(*args):
@@ -116,32 +117,46 @@ def playback_scene(live, generation):
     return sc
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--take", default=os.path.join(ASSETS, TAKE), help="a .vtake from `vork take publish`")
-    ap.add_argument("--published", help="the JSON `vork take publish` printed for --take (it holds the generation)")
-    args = ap.parse_args()
-    generation = GENERATION
-    if args.published:
-        with open(args.published, encoding="utf-8") as f:
-            generation = json.load(f)["generation"]
-    elif os.path.abspath(args.take) != os.path.join(ASSETS, TAKE):
-        sys.exit("--take needs --published, the JSON `vork take publish` printed for it")
-    take = os.path.abspath(args.take)
+def publish(live_sha):
+    """Simulate live.json into the take unless the kept take was made from the same live.json."""
+    path = os.path.join(OUT, PUBLISHED)
+    if os.path.isfile(path) and os.path.isfile(os.path.join(OUT, TAKE)):
+        with open(path, encoding="utf-8") as f:
+            published = json.load(f)
+        if published.get("live_sha256") == live_sha:
+            print(f"kept {TAKE}, generation {published['generation']}")
+            return published["generation"]
+    print(f"simulating the take with vork take publish (about 8 minutes on an NVIDIA L4)")
+    published = json.loads(vork("take", "publish", "live.json", "--output", TAKE))
+    published["live_sha256"] = live_sha
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(published, f, indent=2)
+    return published["generation"]
 
+
+def main():
+    # Rebuild generated/ from scratch but keep the take: it costs minutes of GPU and only changes with live.json.
+    keep = OUT + ".keep"
+    shutil.rmtree(keep, ignore_errors=True)
+    os.makedirs(keep)
+    for name in (TAKE, PUBLISHED):
+        if os.path.isfile(os.path.join(OUT, name)):
+            os.replace(os.path.join(OUT, name), os.path.join(keep, name))
     shutil.rmtree(OUT, ignore_errors=True)
-    os.makedirs(OUT)
+    os.replace(keep, OUT)
     shutil.copytree(os.path.join(HERE, "shaders"), os.path.join(OUT, "shaders"))
     shutil.copytree(os.path.join(HERE, "profiles"), os.path.join(OUT, "profiles"))
     os.makedirs(os.path.join(OUT, "tex"))
     for image in block.TEXTURES:
         place(os.path.join(ASSETS, "tex", image), os.path.join(OUT, "tex", image))
-    place(take, os.path.join(OUT, TAKE))
 
     live, meta = simulation_scene()
     with open(os.path.join(OUT, "live.json"), "w", encoding="utf-8") as f:
         json.dump(live, f)
     print(vork("check", "live.json", "--profile", "profiles/delivery.json").strip())
+    with open(os.path.join(OUT, "live.json"), "rb") as f:
+        live_sha = hashlib.sha256(f.read()).hexdigest()
+    generation = publish(live_sha)
 
     scene = playback_scene(live, generation)
     meta["camera_metrics"] = look.apply(scene)

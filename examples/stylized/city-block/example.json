@@ -107,8 +107,7 @@
     "gravity_m_s2": -9.81,
     "playback_speed": 0.28,
     "take_bytes": 270445498,
-    "take_footer_json_bytes": 105114490,
-    "take_generation": "571c329e12ae1fed42d001487e41f22c"
+    "take_footer_json_bytes": 105114490
   },
   "verification": {
     "gpu": "NVIDIA L4",
@@ -178,15 +177,17 @@
     "difference_note": "mean absolute difference from the film's frame in 8-bit sRGB levels (0-255), all channels; signed mean -0.06 to +0.09. Frames 0 to 182 of the film were rendered with one more static streetlamp in the scene, out of frame; frame 221 is bit-identical",
     "scene_note": "build.py wrote byte-identical scene.json and live.json on macOS and Linux; scene.json equals the film's scene after renaming the take, the solver buffer file and the diffuse texture files. sound.py's mix.wav is byte-identical to the film's soundtrack on macOS; on Linux 3,066 of 1,104,000 samples differ by one 16-bit step",
     "resimulation": {
-      "command": "vork take publish generated/live.json",
-      "seconds": 483,
+      "command": "python scene/build.py (runs vork take publish generated/live.json)",
+      "build_seconds": 508,
       "take_bytes": 270445498,
-      "motion_data_bytes": 165330992,
-      "motion_data_identical_to_recorded_take": true,
-      "generation": "21ce2f483dda838d43b03fe4ded91490",
-      "degraded_seconds": 0.100107091
+      "generation": "4608e2c8ba774ad438f9c9b70ec53af2",
+      "frames_bit_identical_to_film": [
+        221,
+        250
+      ],
+      "frame_130_mean_abs_difference": 0.755
     },
-    "fetch_note": "the take was copied from the staged release file into assets/ and verified by tools/fetch_assets.py; the 15 textures were downloaded from Poly Haven"
+    "fetch_note": "the 15 textures were downloaded from Poly Haven; build.py simulated the take with vork take publish on the L4 (build 508 s)"
   },
   "assets": [
     {
@@ -368,15 +369,6 @@
       "source": "https://polyhaven.com/a/rust_coarse_01",
       "attribution": "\"Rust Coarse 01\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
       "modifications": "the wrecking ball, ironwork, lamp posts and the water tanks, tinted"
-    }
-  ],
-  "inputs": [
-    {
-      "id": "take",
-      "file": "city-block.vtake",
-      "url": "https://github.com/voyager-so/vork-examples/releases/download/assets-v1/city-block-take.vtake",
-      "sha256": "5e8a222332c8523e9a8ef77c4749852f17883a20e58740309644e27c2a004e7b",
-      "bytes": 270445498
     }
   ]
 }

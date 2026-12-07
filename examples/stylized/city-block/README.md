@@ -24,10 +24,10 @@ centimetres long. It is simulated at real gravity for 3.3 seconds and played bac
 model is filmed at about 86 frames a second and shown at 24, so pieces fall with their real acceleration and the film
 runs 11.5 seconds.
 
-The motion is a recorded take. vork reproduces a rigid simulation exactly on one device and build, and different
-devices may give different results (`vork help sim/rigid`), so the film's motion is stored as the file
-`vork take publish` wrote on an NVIDIA L4 and every frame is rendered from that file. The example fetches it. You can
-also [simulate your own](#simulate-your-own-take).
+The motion is simulated when you build the example: `build.py` runs `vork take publish`, which steps the bodies
+through 3.3 seconds and writes the take, a 270 MB file in `generated/` that every frame and the sound are read from.
+vork reproduces a rigid simulation exactly on one device and build (`vork help sim/rigid`): on an NVIDIA L4 with vork
+0.9.0 the motion matches the film's; on another GPU the block falls differently in detail.
 
 ## The prompt
 
@@ -58,23 +58,20 @@ mkdir -p renders
 vork render generated/scene.json --profile generated/profiles/delivery.json --frame-start 130 --frame-end 130 --out renders/
 ```
 
-`renders/000130.png` is the poster. The fetch is 315 MB: fifteen 2k texture maps from Poly Haven (44 MB; see the
-[credits](CREDITS.md)) and the recorded take (270,445,498 bytes, of which 105 MB is the take's JSON index). `build.py`
-takes a few seconds and writes `generated/`: `scene.json` (the film), `live.json` (the same block as a simulation),
-the solver's buffers, and copies of the shaders, the render profile, the textures and the take, so `generated/`
-renders on its own. For a quick look, add `--set resolution=960x540 --set samples=16`.
+`renders/000130.png` is the poster. The fetch is fifteen 2k texture maps from Poly Haven (44 MB; see the
+[credits](CREDITS.md)). `build.py` writes `generated/`: `live.json` (the block as a simulation), the take simulated
+from it (`city-block.vtake`, 270 MB, of which 105 MB is the take's JSON index; about 8 minutes on an NVIDIA L4),
+`scene.json` (the film, playing the take), the solver's buffers, and copies of the shaders, the render profile and the
+textures, so `generated/` renders on its own. A rebuild keeps the take while `live.json` is unchanged. For a quick look, add `--set resolution=960x540 --set samples=16`.
 
-Checked on vork 0.9.0 from a fresh clone: the textures were downloaded, the take was copied into `assets/` and
-verified by the fetcher, and `build.py` and the render ran on Linux on an NVIDIA L4 with driver 620.70.06.
-`build.py` writes the same `scene.json` and `live.json` byte for byte on macOS and Linux, and `scene.json` is the
-scene the film was rendered from apart from three file names. At the film's settings (1920 × 1080, 96 samples,
-adaptive sampling off, denoised), frame 221 matches the film's frame bit for bit. Frames 40, 112 and 150 differ from
-the film's by a mean of 0.74, 0.72 and 0.67 levels of 255 (0.1 to 0.3% of pixels by more than 8 levels): the film's
-frames 0 to 182 were rendered while one more streetlamp stood on the north pavement at x = +1.02, out of frame in
-those two shots. It was not a rigid body and stood untouched in the last building's fall, so it was removed and frames
-183 to 275 rendered again; the sources build the block without it. No warnings and no invalid pixels. The first frame
-took 42 s, 18 s of it preparing the scene with shaders already cached; after that each frame took 26 to 30 s, 20.5 to
-24.2 s of it rendering.
+Checked on vork 0.9.0 from a fresh clone on Linux on an NVIDIA L4 with driver 620.70.06: the textures were
+downloaded, and `build.py` simulated the take and built `generated/` in 508 s. The take is the same size as the film's
+(270,445,498 bytes). At the film's settings (1920 × 1080, 96 samples, adaptive sampling off, denoised), frames 221 and
+250 match the film's frames bit for bit. Frame 130 differs from the film's by a mean of 0.76 levels of 255 (0.15% of
+pixels by more than 8 levels): the film's frames 0 to 182 were rendered while one more streetlamp stood on the north
+pavement at x = +1.02, out of frame in those shots. It was not a rigid body and stood untouched in the last building's
+fall, so it was removed and frames 183 to 275 rendered again; the sources build the block without it. `sound.py` found
+988 impacts and 42 blackouts. No warnings and no invalid pixels.
 
 ## Render the film
 
@@ -93,27 +90,19 @@ chunk that starts late costs the same as one that starts at frame 0. `sound.py` 
 and writes `generated/mix.wav` in a few seconds. The encoder needs FFmpeg with libx264 and adds no grade or fade; run
 on the film's frames with the same FFmpeg build it reproduces the film's master file byte for byte.
 
-## Simulate your own take
+## Change the motion
 
-```sh
-vork take publish generated/live.json --output renders/take.vtake > renders/take.json
-python scene/build.py --take renders/take.vtake --published renders/take.json
-```
-
-`take publish` simulates the 1,585 ticks and writes a 270 MB take. `build.py` then binds the scene to your take instead
-of the recorded one. In the check above, a fresh
-`take publish` on an L4 took 483 s and reproduced the recorded take's 165 MB of motion data byte for byte; only the
-generation string differed. On another GPU model expect different motion. The window and neon shaders follow the
-bodies, and so does the sound, but the three coloured bounce lights under the neon signs are keyed in
-[look.py](scene/look.py) to the moments the signs break in the recorded take; move those keys if your signs break at
-other times.
+Change the buildings, masses or the ball in [block.py](scene/block.py) and run `build.py` again: `live.json` changes,
+so it simulates a new take. The window and neon shaders follow the bodies, and so does the sound, but the three
+coloured bounce lights under the neon signs are keyed in [look.py](scene/look.py) to the moments the signs break in
+the film; move those keys if your signs break at other times.
 
 ## How it is built
 
 | Source | Role |
 | --- | --- |
 | [block.py](scene/block.py) | The set in metres at tabletop size: the street, pavements, ramp, lamps and background skyline, and every rigid body with its mass and friction. `build_detailed_building` lays a building brick by brick; the crane's jib is balanced on its mast by three counterweight slabs. Every body starts 0.25 mm clear of its neighbours, and a check refuses a layout in which two boxes overlap. |
-| [build.py](scene/build.py) | Runs `vork sim rigid` on the layout to get the simulation scene, gives each window and neon material the rest positions of its bodies, removes the solver and binds the 93 pieces nodes to the take at 0.28 of real speed (`"time": {"speed": 0.28}`), and copies everything the render reads into `generated/`. |
+| [build.py](scene/build.py) | Runs `vork sim rigid` on the layout to get the simulation scene, gives each window and neon material the rest positions of its bodies, simulates the take with `vork take publish`, removes the solver and binds the 93 pieces nodes to the take at 0.28 of real speed (`"time": {"speed": 0.28}`), and copies everything the render reads into `generated/`. |
 | [look.py](scene/look.py) | Final colours and luminances, moonlight, sky fill and street lamps, the fog box, the skyline pushed back out of focus, bloom, the AgX view, and the three cameras with their cuts on one `render.camera` track. |
 | [facade_block.slang](scene/shaders/facade_block.slang), [neon_sign.slang](scene/shaders/neon_sign.slang) | Windows and neon that go out when their block moves. Each compares the instance's `TRANSLATION` from the take with its rest position from a buffer, and its tilt, flickers once the block has moved a few millimetres and is dark for good by about 19 mm, or when it tips. They do not read time, so they work under a retimed node clock. |
 | [wet_street.slang](scene/shaders/wet_street.slang) | Scanned asphalt with procedural puddles, gutter pooling, a worn centre line and crosswalks, and a water coat whose roughness drops to mirror in the puddles. |
@@ -146,7 +135,5 @@ Change the buildings, masses or the ball in `block.py` and simulate a new take; 
 | Time per frame | 18.9 to 23.5 s as the mean of each batch of 31 to 35 frames, 21.4 s over 267 frames, plus about 5 s to load the scene and take per batch |
 | Encoding | H.264 CRF 16 with AAC 192 kb/s for the master (12.7 MB); the gallery clip is a two-pass re-encode at 6.6 Mb/s with AAC 160 kb/s |
 
-The recorded take was written by vork 0.9.0's `vork take publish` on an NVIDIA L4 from this block's simulation
-scene, when the scene still held the streetlamp mentioned above; the lamp was static scenery, and the scene without it
-simulates to the same motion data. The take is this project's own data, shared under the repository's licence. The textures are CC0. See the
+The textures are CC0. See the
 [manifest](example.json) and the [credits](CREDITS.md).

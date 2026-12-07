@@ -15,6 +15,66 @@
     "poster": "examples/photoreal/critter-cam/media/poster.jpg"
   },
   {
+    "slug": "domino-mural",
+    "title": "Domino Mural",
+    "category": "photoreal",
+    "tags": [
+      "rigid-bodies",
+      "simulation-take",
+      "dominoes",
+      "chain-reaction",
+      "mosaic",
+      "instancing",
+      "material-buffers",
+      "custom-shaders",
+      "scanned-textures",
+      "hdri",
+      "daylight",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/domino-mural/media/poster.jpg",
+    "clip": "examples/photoreal/domino-mural/media/clip.mp4",
+    "shots": [
+      {
+        "id": "spiral",
+        "title": "The spiral",
+        "media": {
+          "poster": "examples/photoreal/domino-mural/media/frame-030.jpg"
+        }
+      },
+      {
+        "id": "race",
+        "title": "Four lanes and a staircase",
+        "media": {
+          "poster": "examples/photoreal/domino-mural/media/frame-096.jpg"
+        }
+      },
+      {
+        "id": "wall",
+        "title": "The wall",
+        "media": {
+          "poster": "examples/photoreal/domino-mural/media/frame-126.jpg"
+        }
+      },
+      {
+        "id": "gallery",
+        "title": "The wave",
+        "media": {
+          "poster": "examples/photoreal/domino-mural/media/frame-252.jpg"
+        }
+      },
+      {
+        "id": "topdown",
+        "title": "The mural",
+        "media": {
+          "poster": "examples/photoreal/domino-mural/media/frame-420.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "heist",
     "title": "Heist",
     "category": "photoreal",

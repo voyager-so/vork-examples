@@ -1,0 +1,645 @@
+{
+  "title": "Domino Mural",
+  "slug": "domino-mural",
+  "category": "photoreal",
+  "tags": [
+    "rigid-bodies",
+    "simulation-take",
+    "dominoes",
+    "chain-reaction",
+    "mosaic",
+    "instancing",
+    "material-buffers",
+    "custom-shaders",
+    "scanned-textures",
+    "hdri",
+    "daylight",
+    "depth-of-field",
+    "motion-blur",
+    "procedural-sound"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 444,
+  "render": {
+    "scene": "scene/render_stage/play.json (written by scene/steps/06_build_play.sh)",
+    "profile": "scene/profiles/film_path.json (std/path)",
+    "samples": 64,
+    "adaptive": false,
+    "denoise": true,
+    "shutter_frames": 0.5,
+    "view": "AgX, medium high contrast look, exposure -0.35; vignette and grain in the scene's compositor",
+    "encode_filter": "none; frames joined with the generated sound (H.264 CRF 17, AAC 256 kb/s)",
+    "timing": {
+      "gpu": "NVIDIA L4",
+      "driver": "620.70.06",
+      "vork": "0.9.0",
+      "mean_seconds_per_frame": 6.94,
+      "batch_mean_range_seconds": [
+        6.7,
+        7.22
+      ],
+      "frames_per_batch": "52 to 56",
+      "frame_range": [
+        0,
+        443
+      ],
+      "includes": "wall time of each of the eight render jobs divided by its frame count, scene and take loading included; adaptive sampling off at 64 samples",
+      "note": "3,080.7 s for the 444 frames across eight jobs run in parallel, from the lane's TIMINGS.md; frames 413 to 443 hold the take's last sample at 17.2 s"
+    }
+  },
+  "media": {
+    "clip": "media/clip.mp4"
+  },
+  "shots": [
+    {
+      "id": "spiral",
+      "title": "The spiral",
+      "frames": 72,
+      "frame_range": [
+        0,
+        71
+      ],
+      "camera": "cam_spiral",
+      "media": {
+        "poster": "media/frame-030.jpg"
+      }
+    },
+    {
+      "id": "race",
+      "title": "Four lanes and a staircase",
+      "frames": 36,
+      "frame_range": [
+        72,
+        107
+      ],
+      "camera": "cam_race",
+      "media": {
+        "poster": "media/frame-096.jpg"
+      }
+    },
+    {
+      "id": "wall",
+      "title": "The wall",
+      "frames": 54,
+      "frame_range": [
+        108,
+        161
+      ],
+      "camera": "cam_wall",
+      "media": {
+        "poster": "media/frame-126.jpg"
+      }
+    },
+    {
+      "id": "gallery",
+      "title": "The wave",
+      "frames": 186,
+      "frame_range": [
+        162,
+        347
+      ],
+      "camera": "cam_gallery",
+      "media": {
+        "poster": "media/frame-252.jpg"
+      }
+    },
+    {
+      "id": "topdown",
+      "title": "The mural",
+      "frames": 96,
+      "frame_range": [
+        348,
+        443
+      ],
+      "camera": "cam_topdown",
+      "media": {
+        "poster": "media/frame-420.jpg"
+      }
+    }
+  ],
+  "scene_stats": {
+    "rigid_bodies": 12847,
+    "mural_columns": 128,
+    "mural_rows": 94,
+    "mural_bodies": 12032,
+    "simulated_seconds": 17.2,
+    "simulation_dt_seconds": "1/240",
+    "simulation_ticks": 4128,
+    "take_bytes": 3693258571,
+    "take_generation": "718438d999c6ec762f9a31e5600c04ff",
+    "take_publish_seconds": 649.37,
+    "take_publish_gpu": "NVIDIA L4, driver 620.70.06",
+    "degraded_seconds": 0.0,
+    "bodies_fallen": 12847
+  },
+  "assets": [
+    {
+      "id": "concrete_floor_01.concrete_floor_01_diffuse_2k.jpg",
+      "file": "polyhaven/concrete_floor_01/concrete_floor_01_diffuse_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_diff_2k.jpg",
+      "sha256": "ca24c52dabae67ef49093f91d8f9b9e5328a3b9fcb1327742ff6181ee542e017",
+      "bytes": 2967720,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "attribution": "\"Concrete Floor 01\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the hall's concrete floor, tiled"
+    },
+    {
+      "id": "concrete_floor_01.concrete_floor_01_nor_gl_2k.jpg",
+      "file": "polyhaven/concrete_floor_01/concrete_floor_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_nor_gl_2k.jpg",
+      "sha256": "796b010208e346bbeec4c468f286c3892852a454f77cb516d6f4a6e7c240de01",
+      "bytes": 3261423,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "attribution": "\"Concrete Floor 01\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the hall's concrete floor, tiled"
+    },
+    {
+      "id": "concrete_floor_01.concrete_floor_01_rough_2k.jpg",
+      "file": "polyhaven/concrete_floor_01/concrete_floor_01_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_rough_2k.jpg",
+      "sha256": "e66fa941d6daa33ba334c853bf126c85f1d77e7b72778073237e4ef8c7c97774",
+      "bytes": 1488360,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "attribution": "\"Concrete Floor 01\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the hall's concrete floor, tiled"
+    },
+    {
+      "id": "red_brick_03.diff.jpg",
+      "file": "polyhaven/red_brick_03/diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick_03/red_brick_03_diff_2k.jpg",
+      "sha256": "c37ef11bb94a533d1c758c5c7d7199264e90f19b23946766c7c59aa189c11ff6",
+      "bytes": 2969950,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "attribution": "\"Red Brick 03\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the hall's brick walls, tiled"
+    },
+    {
+      "id": "red_brick_03.nor_gl.jpg",
+      "file": "polyhaven/red_brick_03/nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick_03/red_brick_03_nor_gl_2k.jpg",
+      "sha256": "3bcb8714c450369915a9608a9e5318433a5e5df932184519bdbfd993dec16a9f",
+      "bytes": 3684630,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "attribution": "\"Red Brick 03\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the hall's brick walls, tiled"
+    },
+    {
+      "id": "red_brick_03.rough.jpg",
+      "file": "polyhaven/red_brick_03/rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick_03/red_brick_03_rough_2k.jpg",
+      "sha256": "54cbcc8acdbdfbc0a38407509ef72058ef5847b5713e689fa37ce9cc504c41c1",
+      "bytes": 1329161,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "attribution": "\"Red Brick 03\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "the hall's brick walls, tiled"
+    },
+    {
+      "id": "concrete_wall_003.diff.jpg",
+      "file": "polyhaven/concrete_wall_003/diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_003/concrete_wall_003_diff_2k.jpg",
+      "sha256": "751ac658d1335d0903f198176253a2cbd06457bbb1f549dc2fa04e4b96f915c3",
+      "bytes": 1083378,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva, Rico Cilliers",
+      "source": "https://polyhaven.com/a/concrete_wall_003",
+      "attribution": "\"Concrete Wall 003\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
+      "modifications": "the lower walls, pilasters and window piers, tiled"
+    },
+    {
+      "id": "concrete_wall_003.nor_gl.jpg",
+      "file": "polyhaven/concrete_wall_003/nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_003/concrete_wall_003_nor_gl_2k.jpg",
+      "sha256": "89c0d14f348510bcf6c33b13dda78e403ff5169c44dda48f8d38589b319c1f11",
+      "bytes": 978992,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva, Rico Cilliers",
+      "source": "https://polyhaven.com/a/concrete_wall_003",
+      "attribution": "\"Concrete Wall 003\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
+      "modifications": "the lower walls, pilasters and window piers, tiled"
+    },
+    {
+      "id": "concrete_wall_003.rough.jpg",
+      "file": "polyhaven/concrete_wall_003/rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_003/concrete_wall_003_rough_2k.jpg",
+      "sha256": "54221ff7528b2060745fe62643daa75d32db4064fe99a4c94b5f2e65140bae43",
+      "bytes": 1043780,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva, Rico Cilliers",
+      "source": "https://polyhaven.com/a/concrete_wall_003",
+      "attribution": "\"Concrete Wall 003\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
+      "modifications": "the lower walls, pilasters and window piers, tiled"
+    },
+    {
+      "id": "metal_plate_02.metal_plate_02_diffuse_2k.jpg",
+      "file": "polyhaven/metal_plate_02/metal_plate_02_diffuse_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_diff_2k.jpg",
+      "sha256": "2bf77bbcf18c862bf1e1501d1953ce9d511e80df6305b46e2f38b788bd37b581",
+      "bytes": 2604239,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/metal_plate_02",
+      "attribution": "\"Metal Plate 02\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "roof trusses, window mullions, gallery beams and railings, tiled"
+    },
+    {
+      "id": "metal_plate_02.metal_plate_02_nor_gl_2k.jpg",
+      "file": "polyhaven/metal_plate_02/metal_plate_02_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_nor_gl_2k.jpg",
+      "sha256": "1da6ddb0f455d53636754b3b629942e6aec2f77fafaf6a53cee102ec107854c1",
+      "bytes": 565185,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/metal_plate_02",
+      "attribution": "\"Metal Plate 02\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "roof trusses, window mullions, gallery beams and railings, tiled"
+    },
+    {
+      "id": "metal_plate_02.metal_plate_02_rough_2k.jpg",
+      "file": "polyhaven/metal_plate_02/metal_plate_02_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_rough_2k.jpg",
+      "sha256": "7abccc92dfebe4c6fd21b57b4de659a3b8be7747434af39306fcff2059927734",
+      "bytes": 3818263,
+      "license": "CC0-1.0",
+      "creator": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/metal_plate_02",
+      "attribution": "\"Metal Plate 02\" by Rob Tuytel, Poly Haven, CC0 (credit optional)",
+      "modifications": "roof trusses, window mullions, gallery beams and railings, tiled"
+    },
+    {
+      "id": "oak_veneer_01.diff.jpg",
+      "file": "polyhaven/oak_veneer_01/diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_diff_2k.jpg",
+      "sha256": "0718c2e1a209afe6138ccb41d70e1a18cd825d1e73db33ad7cf80806fa9ce5a4",
+      "bytes": 2831117,
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "attribution": "\"Oak Veneer 01\" by Jenelle van Heerden, Poly Haven, CC0 (credit optional)",
+      "modifications": "the 15-step staircase and the bridge, tiled"
+    },
+    {
+      "id": "oak_veneer_01.nor_gl.jpg",
+      "file": "polyhaven/oak_veneer_01/nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_nor_gl_2k.jpg",
+      "sha256": "e74a9d3ddcd86473a21815a28464f4dac4ceb8f86e7f170226dede8ed70d8eb9",
+      "bytes": 2429019,
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "attribution": "\"Oak Veneer 01\" by Jenelle van Heerden, Poly Haven, CC0 (credit optional)",
+      "modifications": "the 15-step staircase and the bridge, tiled"
+    },
+    {
+      "id": "oak_veneer_01.rough.jpg",
+      "file": "polyhaven/oak_veneer_01/rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_rough_2k.jpg",
+      "sha256": "5c81718ee172299c44e0754fadbe652758b6feed05a8fd88be6efff5aa70ca1e",
+      "bytes": 3968436,
+      "license": "CC0-1.0",
+      "creator": "Jenelle van Heerden",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "attribution": "\"Oak Veneer 01\" by Jenelle van Heerden, Poly Haven, CC0 (credit optional)",
+      "modifications": "the 15-step staircase and the bridge, tiled"
+    },
+    {
+      "id": "weathered_brown_planks.diff.jpg",
+      "file": "polyhaven/weathered_brown_planks/diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+      "sha256": "070ebc4c56a6729ca73a791f7cd3bab7670eb03bfa9ac0218864a554228bcc30",
+      "bytes": 911358,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva, Rico Cilliers",
+      "source": "https://polyhaven.com/a/weathered_brown_planks",
+      "attribution": "\"Weathered Brown Planks\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
+      "modifications": "the viewing gallery deck, tiled"
+    },
+    {
+      "id": "weathered_brown_planks.nor_gl.jpg",
+      "file": "polyhaven/weathered_brown_planks/nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg",
+      "sha256": "1c4882afd62de8da66b6e0730894e1a08db1e0cdd2370bd8bce77a6935d8812b",
+      "bytes": 1029733,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva, Rico Cilliers",
+      "source": "https://polyhaven.com/a/weathered_brown_planks",
+      "attribution": "\"Weathered Brown Planks\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
+      "modifications": "the viewing gallery deck, tiled"
+    },
+    {
+      "id": "weathered_brown_planks.rough.jpg",
+      "file": "polyhaven/weathered_brown_planks/rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_rough_2k.jpg",
+      "sha256": "6897855d0e2758b612fd8cf478aed01b4992d856987a8b4951e5758a48003df2",
+      "bytes": 944154,
+      "license": "CC0-1.0",
+      "creator": "Dimitrios Savva, Rico Cilliers",
+      "source": "https://polyhaven.com/a/weathered_brown_planks",
+      "attribution": "\"Weathered Brown Planks\" by Dimitrios Savva, Rico Cilliers, Poly Haven, CC0 (credit optional)",
+      "modifications": "the viewing gallery deck, tiled"
+    },
+    {
+      "id": "kloofendal_48d_partly_cloudy_1k.hdr",
+      "file": "kloofendal_48d_partly_cloudy_1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_1k.hdr",
+      "sha256": "5477b7dbb2aea4a6947cb36b96339c119f90bf36a03b039af3254b5e6a22896d",
+      "bytes": 1637206,
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal",
+      "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+      "attribution": "\"Kloofendal 48d Partly Cloudy\" by Greg Zaal, Poly Haven, CC0 (credit optional)",
+      "modifications": "the sky seen through the skylights and windows, and the sky light"
+    },
+    {
+      "id": "hanging_industrial_lamp.hanging_industrial_lamp.bin",
+      "file": "polyhaven/hanging_industrial_lamp/hanging_industrial_lamp.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/hanging_industrial_lamp/hanging_industrial_lamp.bin",
+      "sha256": "12e8293535e816f1e8bebc94e95da092599909d3c1b9b6cc7384d90307db06ca",
+      "bytes": 344252,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "hanging_industrial_lamp.hanging_industrial_lamp_2k.gltf",
+      "file": "polyhaven/hanging_industrial_lamp/hanging_industrial_lamp_2k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/hanging_industrial_lamp/hanging_industrial_lamp_2k.gltf",
+      "sha256": "318ec454902dd49a11c219acf47b59f7a2bd3f20a23c5b26fa7b59e9183f9f98",
+      "bytes": 5436,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "hanging_industrial_lamp.textures.hanging_industrial_lamp_arm_2k.jpg",
+      "file": "polyhaven/hanging_industrial_lamp/textures/hanging_industrial_lamp_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hanging_industrial_lamp/hanging_industrial_lamp_arm_2k.jpg",
+      "sha256": "71ced5d117238513bf17015d6e987501e6491828f107da21e57ff05e0cf905ec",
+      "bytes": 3131470,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "hanging_industrial_lamp.textures.hanging_industrial_lamp_diff_2k.jpg",
+      "file": "polyhaven/hanging_industrial_lamp/textures/hanging_industrial_lamp_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hanging_industrial_lamp/hanging_industrial_lamp_diff_2k.jpg",
+      "sha256": "cdee2c7c2af9d46f4ff4eac94ffacbe63b64ead655655355c1b9bca28045dfff",
+      "bytes": 2822561,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "hanging_industrial_lamp.textures.hanging_industrial_lamp_emissive_2k.jpg",
+      "file": "polyhaven/hanging_industrial_lamp/textures/hanging_industrial_lamp_emissive_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hanging_industrial_lamp/hanging_industrial_lamp_emissive_2k.jpg",
+      "sha256": "5ae69e4060495a429b43cd49180b3fcc7d4402e6fe672d0e04691185885b8685",
+      "bytes": 129864,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "hanging_industrial_lamp.textures.hanging_industrial_lamp_glass_nor_gl_2k.jpg",
+      "file": "polyhaven/hanging_industrial_lamp/textures/hanging_industrial_lamp_glass_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hanging_industrial_lamp/hanging_industrial_lamp_glass_nor_gl_2k.jpg",
+      "sha256": "0f5ad2e149c5ca34606521904dbdd9b7368bbb8e0ebd61d8af76f4e300b3ac61",
+      "bytes": 2355589,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "hanging_industrial_lamp.textures.hanging_industrial_lamp_nor_gl_2k.jpg",
+      "file": "polyhaven/hanging_industrial_lamp/textures/hanging_industrial_lamp_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hanging_industrial_lamp/hanging_industrial_lamp_nor_gl_2k.jpg",
+      "sha256": "eb5196dd618ae777d0cb163ad8ab0e1bcd9b18c44253064ad0f1d3ebf86fd784",
+      "bytes": 3184982,
+      "license": "CC0-1.0",
+      "creator": "Kuutti Siitonen",
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "attribution": "\"Hanging Industrial Lamp\" by Kuutti Siitonen, Poly Haven, CC0 (credit optional)",
+      "modifications": "six pendant lamps under the roof, unlit"
+    },
+    {
+      "id": "wooden_crate_01.textures.wooden_crate_01_arm_1k.jpg",
+      "file": "polyhaven/wooden_crate_01/textures/wooden_crate_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg",
+      "sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679",
+      "bytes": 776699,
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock",
+      "source": "https://polyhaven.com/a/wooden_crate_01",
+      "attribution": "\"Wooden Crate 01\" by James Ray Cock, Poly Haven, CC0 (credit optional)",
+      "modifications": "six crates stacked around the edge of the hall"
+    },
+    {
+      "id": "wooden_crate_01.textures.wooden_crate_01_diff_1k.jpg",
+      "file": "polyhaven/wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+      "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+      "bytes": 711292,
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock",
+      "source": "https://polyhaven.com/a/wooden_crate_01",
+      "attribution": "\"Wooden Crate 01\" by James Ray Cock, Poly Haven, CC0 (credit optional)",
+      "modifications": "six crates stacked around the edge of the hall"
+    },
+    {
+      "id": "wooden_crate_01.textures.wooden_crate_01_nor_gl_1k.jpg",
+      "file": "polyhaven/wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+      "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+      "bytes": 594076,
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock",
+      "source": "https://polyhaven.com/a/wooden_crate_01",
+      "attribution": "\"Wooden Crate 01\" by James Ray Cock, Poly Haven, CC0 (credit optional)",
+      "modifications": "six crates stacked around the edge of the hall"
+    },
+    {
+      "id": "wooden_crate_01.wooden_crate_01.bin",
+      "file": "polyhaven/wooden_crate_01/wooden_crate_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+      "sha256": "85f381f8035f7a6f2f3b848640894c6d3333b261946dd8a338c0fe19e0bea21e",
+      "bytes": 189408,
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock",
+      "source": "https://polyhaven.com/a/wooden_crate_01",
+      "attribution": "\"Wooden Crate 01\" by James Ray Cock, Poly Haven, CC0 (credit optional)",
+      "modifications": "six crates stacked around the edge of the hall"
+    },
+    {
+      "id": "wooden_crate_01.wooden_crate_01_1k.gltf",
+      "file": "polyhaven/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "sha256": "fd9c6073acfc671e12b64666053f2805ae33aff5d3dbbcfe5c97c08c06644927",
+      "bytes": 5612,
+      "license": "CC0-1.0",
+      "creator": "James Ray Cock",
+      "source": "https://polyhaven.com/a/wooden_crate_01",
+      "attribution": "\"Wooden Crate 01\" by James Ray Cock, Poly Haven, CC0 (credit optional)",
+      "modifications": "six crates stacked around the edge of the hall"
+    },
+    {
+      "id": "folding_wooden_stool.folding_wooden_stool.bin",
+      "file": "polyhaven/folding_wooden_stool/folding_wooden_stool.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/folding_wooden_stool/folding_wooden_stool.bin",
+      "sha256": "84fcfeea3355ff011b9e821691fca04110705cfddba8b8617db868b4c33864fa",
+      "bytes": 193016,
+      "license": "CC0-1.0",
+      "creator": "Ulan Cabanilla",
+      "source": "https://polyhaven.com/a/folding_wooden_stool",
+      "attribution": "\"Folding Wooden Stool\" by Ulan Cabanilla, Poly Haven, CC0 (credit optional)",
+      "modifications": "two stools by the walls"
+    },
+    {
+      "id": "folding_wooden_stool.folding_wooden_stool_1k.gltf",
+      "file": "polyhaven/folding_wooden_stool/folding_wooden_stool_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/folding_wooden_stool/folding_wooden_stool_1k.gltf",
+      "sha256": "c8ae926ce28737ca8b8f2ef928094fe114d7c71ca32e1040bace53337290a819",
+      "bytes": 2842,
+      "license": "CC0-1.0",
+      "creator": "Ulan Cabanilla",
+      "source": "https://polyhaven.com/a/folding_wooden_stool",
+      "attribution": "\"Folding Wooden Stool\" by Ulan Cabanilla, Poly Haven, CC0 (credit optional)",
+      "modifications": "two stools by the walls"
+    },
+    {
+      "id": "folding_wooden_stool.textures.folding_wooden_stool_arm_1k.jpg",
+      "file": "polyhaven/folding_wooden_stool/textures/folding_wooden_stool_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_arm_1k.jpg",
+      "sha256": "1133c852e5ba6b1b05fe643926847d8a9b710e8ba869d825076c3d94cafa700b",
+      "bytes": 683576,
+      "license": "CC0-1.0",
+      "creator": "Ulan Cabanilla",
+      "source": "https://polyhaven.com/a/folding_wooden_stool",
+      "attribution": "\"Folding Wooden Stool\" by Ulan Cabanilla, Poly Haven, CC0 (credit optional)",
+      "modifications": "two stools by the walls"
+    },
+    {
+      "id": "folding_wooden_stool.textures.folding_wooden_stool_diff_1k.jpg",
+      "file": "polyhaven/folding_wooden_stool/textures/folding_wooden_stool_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_diff_1k.jpg",
+      "sha256": "e5927deb2ce44e6204cfd39a05960f4811cf752bacb2b687d96e04af12a4d3ad",
+      "bytes": 661939,
+      "license": "CC0-1.0",
+      "creator": "Ulan Cabanilla",
+      "source": "https://polyhaven.com/a/folding_wooden_stool",
+      "attribution": "\"Folding Wooden Stool\" by Ulan Cabanilla, Poly Haven, CC0 (credit optional)",
+      "modifications": "two stools by the walls"
+    },
+    {
+      "id": "folding_wooden_stool.textures.folding_wooden_stool_nor_gl_1k.jpg",
+      "file": "polyhaven/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_nor_gl_1k.jpg",
+      "sha256": "f1c2220760d244a846cf2f0281597f18052b2d96ebb84b5eef473a72c7fd4586",
+      "bytes": 726559,
+      "license": "CC0-1.0",
+      "creator": "Ulan Cabanilla",
+      "source": "https://polyhaven.com/a/folding_wooden_stool",
+      "attribution": "\"Folding Wooden Stool\" by Ulan Cabanilla, Poly Haven, CC0 (credit optional)",
+      "modifications": "two stools by the walls"
+    },
+    {
+      "id": "wall_clock.textures.wall_clock_arm_1k.jpg",
+      "file": "polyhaven/wall_clock/textures/wall_clock_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_arm_1k.jpg",
+      "sha256": "c78aabec7bb4af4fd6818be1099523e59bf12d88c872530b2260cdea08d81968",
+      "bytes": 444044,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/wall_clock",
+      "attribution": "\"Wall Clock\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "the clock on the north wall, scaled 2.4 times"
+    },
+    {
+      "id": "wall_clock.textures.wall_clock_diff_1k.jpg",
+      "file": "polyhaven/wall_clock/textures/wall_clock_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_diff_1k.jpg",
+      "sha256": "012bfc3ceecd5e35679fe5764e33b6d1b8a631ad4fc9f5b267af25ad10468672",
+      "bytes": 366683,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/wall_clock",
+      "attribution": "\"Wall Clock\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "the clock on the north wall, scaled 2.4 times"
+    },
+    {
+      "id": "wall_clock.textures.wall_clock_glass_arm_1k.jpg",
+      "file": "polyhaven/wall_clock/textures/wall_clock_glass_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_glass_arm_1k.jpg",
+      "sha256": "42804955958b3d0fdc1da8d4c4e8e909b04f659ae1b02911e148abe0741b8b84",
+      "bytes": 376244,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/wall_clock",
+      "attribution": "\"Wall Clock\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "the clock on the north wall, scaled 2.4 times"
+    },
+    {
+      "id": "wall_clock.textures.wall_clock_nor_gl_1k.jpg",
+      "file": "polyhaven/wall_clock/textures/wall_clock_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_nor_gl_1k.jpg",
+      "sha256": "6138946e055828e92d5e0d8d50c75e3d2da0ea789dd6512b30f85f0e18435d00",
+      "bytes": 236489,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/wall_clock",
+      "attribution": "\"Wall Clock\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "the clock on the north wall, scaled 2.4 times"
+    },
+    {
+      "id": "wall_clock.wall_clock.bin",
+      "file": "polyhaven/wall_clock/wall_clock.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wall_clock/wall_clock.bin",
+      "sha256": "61d9fe03e871508230160de546ef505f3f4405b1e82c167536945a483a8bb639",
+      "bytes": 132412,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/wall_clock",
+      "attribution": "\"Wall Clock\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "the clock on the north wall, scaled 2.4 times"
+    },
+    {
+      "id": "wall_clock.wall_clock_1k.gltf",
+      "file": "polyhaven/wall_clock/wall_clock_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wall_clock/wall_clock_1k.gltf",
+      "sha256": "4e67385443e808bc709c054c1de5be1e83d4bf07eb0893884c301fec0bae8bc6",
+      "bytes": 9008,
+      "license": "CC0-1.0",
+      "creator": "PierreB3D",
+      "source": "https://polyhaven.com/a/wall_clock",
+      "attribution": "\"Wall Clock\" by PierreB3D, Poly Haven, CC0 (credit optional)",
+      "modifications": "the clock on the north wall, scaled 2.4 times"
+    }
+  ]
+}

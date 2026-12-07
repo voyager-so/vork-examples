@@ -1,0 +1,9 @@
+# Everything the steps write under scene/ (see README)
+/scene/scene_assets/
+/scene/render_stage/
+/scene/cache/
+/scene/motion.mp4
+/scene/work/*
+!/scene/work/sim_full/
+/scene/work/sim_full/*
+!/scene/work/sim_full/analyze_take.py

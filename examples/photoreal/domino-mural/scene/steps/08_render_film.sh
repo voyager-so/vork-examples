@@ -1,0 +1,8 @@
+(cd render_stage; set -e; mkdir -p renders/v2_c0; vork render play.json --no-audio --frame-start 0 --frame-end 55 --out renders/v2_c0 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c1; vork render play.json --no-audio --frame-start 56 --frame-end 111 --out renders/v2_c1 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c2; vork render play.json --no-audio --frame-start 112 --frame-end 167 --out renders/v2_c2 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c3; vork render play.json --no-audio --frame-start 168 --frame-end 223 --out renders/v2_c3 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c4; vork render play.json --no-audio --frame-start 224 --frame-end 279 --out renders/v2_c4 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c5; vork render play.json --no-audio --frame-start 280 --frame-end 335 --out renders/v2_c5 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c6; vork render play.json --no-audio --frame-start 336 --frame-end 391 --out renders/v2_c6 --profile profiles/film_path.json)
+(cd render_stage; set -e; mkdir -p renders/v2_c7; vork render play.json --no-audio --frame-start 392 --frame-end 443 --out renders/v2_c7 --profile profiles/film_path.json)

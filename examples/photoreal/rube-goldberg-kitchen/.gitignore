@@ -1,0 +1,16 @@
+# Everything the scripts write under scene/ (see README)
+/scene/assets/
+/scene/geo/
+/scene/tex/
+/scene/env/
+/scene/audio/
+/scene/renders/
+/scene/stills/
+/scene/*.vtake
+/scene/final3.*
+/scene/look.json
+/scene/play.json
+/scene/play_job.json
+/scene/camera-metrics.json
+/scene/motion.mp4
+/scene/contact-sheet.jpg

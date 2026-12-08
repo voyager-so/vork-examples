@@ -338,6 +338,40 @@
     ]
   },
   {
+    "slug": "rube-goldberg-kitchen",
+    "title": "Rube Goldberg Kitchen",
+    "category": "photoreal",
+    "tags": [
+      "rigid-bodies",
+      "simulation-take",
+      "chain-reaction",
+      "rube-goldberg",
+      "kitchen",
+      "interior",
+      "one-shot",
+      "steadicam",
+      "force-program",
+      "scanned-models",
+      "scanned-textures",
+      "hdri",
+      "daylight",
+      "depth-of-field",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/rube-goldberg-kitchen/media/poster.jpg",
+    "clip": "examples/photoreal/rube-goldberg-kitchen/media/clip.mp4",
+    "shots": [
+      {
+        "id": "walk",
+        "title": "Breakfast, the long way round",
+        "media": {
+          "poster": "examples/photoreal/rube-goldberg-kitchen/media/poster.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "workshop-sunbeam",
     "title": "Workshop sunbeam",
     "category": "photoreal",

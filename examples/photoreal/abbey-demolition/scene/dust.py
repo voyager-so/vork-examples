@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 d = Path(sys.argv[1]); out = d / 'dust'; out.mkdir(exist_ok=True)
 duration = float(sys.argv[2]) if len(sys.argv) > 2 else 11.0
-ORIGIN = [-44.0, -0.05, -18.0]; SIZE = [78.0, 30.0, 36.0]; RES = [104, 40, 48]
+DOMAIN = dict(center=[-5.0, 14.95, 0.0], size=[78.0, 30.0, 36.0], voxel_size=0.75)
 m = np.load(d / 'motion.npz'); imp = m['impacts']
 req = json.loads((d / 'request.json').read_text())
 mass = np.array([b['mass'] for b in req['options']['body']])
@@ -45,9 +45,9 @@ scene = dict(version=2, nodes=[dict(type='camera', name='dust_cam', translation=
              render=dict(duration=duration, fps=24), programs={'dust_law': dict(source=Path('dust.slang').read_text())},
              buffers={'ppos': dict(type='vec4', data=ppos), 'ppar': dict(type='vec4', data=ppar)})
 inp = {'ppos': {'buffer': 'ppos'}, 'ppar': {'buffer': 'ppar'}, 'count': float(n)}
-opts = dict(name='dust', dt='1/24', boundary='open', domain=dict(origin=ORIGIN, size=SIZE, resolution=RES),
-            source=dict(program='dust_law'), modifier=dict(program='dust_law'),
-            force=dict(program='dust_law'), extinction=1.0, emission=[0, 0, 0])
+opts = dict(name='dust', dt='1/24', boundary='open', domain=DOMAIN,
+            sources=[dict(program='dust_law')], modifier=dict(program='dust_law'),
+            force=dict(program='dust_law'), look=dict(extinction=1.0, emission=[0, 0, 0]))
 (out / 'pulses.json').write_text(json.dumps(dict(ppos=ppos, ppar=ppar)))
 r = subprocess.run(['vork', 'sim', 'smoke', '-', '--output', str(out / 'reply.json')],
                    input=json.dumps(dict(scene=scene, options=opts)), text=True)

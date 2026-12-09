@@ -338,6 +338,62 @@
     ]
   },
   {
+    "slug": "rockfall-2",
+    "title": "Rockfall 2",
+    "category": "photoreal",
+    "tags": [
+      "rigid-bodies",
+      "simulation-take",
+      "rockfall",
+      "scanned-rocks",
+      "convex-hulls",
+      "terrain",
+      "scatter",
+      "volumetric-dust",
+      "motion-blur",
+      "procedural-sound"
+    ],
+    "poster": "examples/photoreal/rockfall-2/media/poster.jpg",
+    "clip": "examples/photoreal/rockfall-2/media/clip.mp4",
+    "shots": [
+      {
+        "id": "tele_wide",
+        "title": "The couloir",
+        "media": {
+          "poster": "examples/photoreal/rockfall-2/media/frame-026.jpg"
+        }
+      },
+      {
+        "id": "tele_fence",
+        "title": "The fence breaks",
+        "media": {
+          "poster": "examples/photoreal/rockfall-2/media/frame-086.jpg"
+        }
+      },
+      {
+        "id": "tele_chute",
+        "title": "Boulders over the chute",
+        "media": {
+          "poster": "examples/photoreal/rockfall-2/media/frame-108.jpg"
+        }
+      },
+      {
+        "id": "tele_road",
+        "title": "Impact on the highway",
+        "media": {
+          "poster": "examples/photoreal/rockfall-2/media/frame-162.jpg"
+        }
+      },
+      {
+        "id": "tele_wide_end",
+        "title": "Across the gorge",
+        "media": {
+          "poster": "examples/photoreal/rockfall-2/media/frame-252.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "rube-goldberg-kitchen",
     "title": "Rube Goldberg Kitchen",
     "category": "photoreal",

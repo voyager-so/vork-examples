@@ -73,7 +73,7 @@ def hit(voice, strength, rng):
 def events_of(d, thresh, refractory=0.05):
     v = d['vel'].astype(float)
     dv = np.diff(v, axis=0)
-    dv[:, 1] += G / 480
+    dv[:, 1] += G * np.diff(d['times'])
     s = np.linalg.norm(dv, axis=1)
     idx = np.flatnonzero(s > thresh)
     out, last = [], -1.0

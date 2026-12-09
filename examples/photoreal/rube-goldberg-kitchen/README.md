@@ -71,7 +71,7 @@ Things vork 0.9.0 does not do, and what the sources do instead:
 
 ## Run it
 
-Install vork 0.9.0 or newer and activate a Python environment as described in
+Install vork 0.9.1 or newer and activate a Python environment as described in
 [getting started](../../../docs/getting-started.md). Run from the repository root. `film.py` calls vork at
 `~/.local/bin/vork`, where the installer puts it; the shell scripts call `vork`, `python3` and `ffmpeg` (with
 libx264) from your `PATH`. `labels.py` needs the macOS fonts named above, so run that step on a Mac and carry `tex/`
@@ -81,6 +81,7 @@ with you if you simulate and render elsewhere, as the film did. `renderjob.sh` w
 python -m pip install numpy pillow
 example=examples/photoreal/rube-goldberg-kitchen
 python tools/fetch_assets.py "$example"
+cp tools/rigid_take.py "$example"/scene/
 cd "$example/scene"
 
 python3 labels.py
@@ -111,6 +112,8 @@ EOF
 ./renderjob.sh final3 look_profile.json renders/stills2 46 110 181 247 296 378 single
 python3 finish.py
 ```
+
+The rigid publish uses `--ticks` for tick-resolved motion analysis. To reproduce the original film with vork 0.9.0, omit that flag. That version records every solver tick by default.
 
 The fetch is 199 files, 170.7 MB, all from Poly Haven: nine texture sets, one 4k HDRI and thirty scanned models (see
 the [credits](CREDITS.md)). Everything the scripts write stays under `scene/` and is ignored by git: `assets/`,

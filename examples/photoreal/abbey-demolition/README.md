@@ -37,7 +37,7 @@ All of these are in [scene/](scene/) and are run from there.
 | Step | Script | What it does |
 | ---: | --- | --- |
 | 1 | [build.py](scene/build.py) | Lays the abbey stone by stone (walls, piers, buttresses, vault voussoirs, tower, gable, mullions), writes the per-stone `release`, `kick`, `home` and per-tick `lean` buffers for the force hook, and runs `vork sim rigid` to get the simulation scene `full3/live.json`. Reads [hold.slang](scene/hold.slang), [stone_stub.slang](scene/stone_stub.slang) and [field.slang](scene/field.slang). [overlaps.py](scene/overlaps.py) lists every overlapping pair of bodies in the request; vork prints only the first five. |
-| 2 | [modal_take.sh](scene/modal_take.sh) | `vork take publish full3/live.json`: simulates the 2,760 ticks and writes the rigid take. Then [take_extract.py](scene/take_extract.py) reads the take and writes `full3/motion.npz` (positions at 48 Hz and every impact), [make_play.py](scene/make_play.py) writes the playback scenes, and a 640 × 360 preview is rendered for each camera named. |
+| 2 | [modal_take.sh](scene/modal_take.sh) | `vork take publish --ticks full3/live.json`: simulates the 2,760 ticks and writes the rigid take. Then [take_extract.py](scene/take_extract.py) reads the take and writes `full3/motion.npz` (positions at 48 Hz and every impact), [make_play.py](scene/make_play.py) writes the playback scenes, and a 640 × 360 preview is rendered for each camera named. |
 | 3 | [weather.py](scene/weather.py) | Works out each stone's place in the wall and which of its faces are exposed, and writes `full3/weather.npz` for the stone shader. |
 | 4 | [dust.py](scene/dust.py) | Bins the take's impacts into timed pulses and runs `vork sim smoke` to get the dust simulation scene `full3/dust/producer.json`. The pulses drive [dust.slang](scene/dust.slang). |
 | 5 | [t_v2.sh](scene/t_v2.sh) | Publishes the dust take with [modal_dust.sh](scene/modal_dust.sh), rebuilds the playback scenes with dust (`make_play.py . --dust`, which applies [look.py](scene/look.py)), and renders nine 960 × 540 test frames at 32 samples. |
@@ -58,7 +58,7 @@ The shaders: [hold.slang](scene/hold.slang) is the rigid force hook (mortar and 
 
 ## Run it
 
-Install vork 0.9.0 and activate a Python environment as described in
+Install vork 0.9.1 or newer and activate a Python environment as described in
 [getting started](../../../docs/getting-started.md). The shell scripts use GNU `date` and `stat`, so run them on
 Linux. `python3`, `vork` and FFmpeg with libx264 must be on your `PATH`. Start at the repository root.
 
@@ -66,6 +66,7 @@ Linux. `python3`, `vork` and FFmpeg with libx264 must be on your `PATH`. Start a
 python -m pip install numpy
 example=examples/photoreal/abbey-demolition
 python tools/fetch_assets.py "$example"
+cp tools/rigid_take.py "$example"/scene/
 cd "$example"
 mkdir -p generated
 ln -s ../assets/tex scene/tex
@@ -85,12 +86,14 @@ python assemble.py full3 shots.json sound.wav motion.mp4
 python camera_check.py full3/play.json shots.json
 ```
 
+The rigid publish uses `--ticks` for tick-resolved motion analysis. To reproduce the original film with vork 0.9.0, omit that flag. That version records every solver tick by default.
+
 The fetch is 468 MB from Poly Haven: five 2k texture maps and the 4k sky (47 MB) and the 16k sky the film's frames
 were lit with (421 MB); see the [credits](CREDITS.md). `look.py` uses the 16k sky when
 `generated/lilienstein_16k.hdr` exists and the 4k one otherwise.
 
 **The rigid simulation** is `modal_take.sh`, which runs
-`vork take publish live.json --output /tmp/abbey3.vtake` and copies the take to `generated/abbey3.vtake`. On an NVIDIA
+`vork take publish --ticks live.json --output /tmp/abbey3.vtake` and copies the take to `generated/abbey3.vtake`. On an NVIDIA
 L4 it took 1,521 s (25.4 min) and wrote 2,175,208,580 bytes, 285 MB of it the take's JSON index, with 0 s degraded.
 The whole step with the motion summary and four previews took 1,888 s. Every render process reads that index again.
 

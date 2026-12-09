@@ -30,7 +30,7 @@ project path in eight scripts became the `scene/` folder, and the shared Poly Ha
 
 ## Build the scene
 
-Install vork 0.9.0 or newer and activate a Python environment as described in
+Install vork 0.9.1 or newer and activate a Python environment as described in
 [getting started](../../../docs/getting-started.md). The scripts call vork at `~/.local/bin/vork`, where that guide
 installs it. Run these commands from the repository root.
 
@@ -38,6 +38,7 @@ installs it. Run these commands from the repository root.
 python -m pip install numpy
 example=examples/photoreal/rockfall
 python tools/fetch_assets.py "$example"
+cp tools/rigid_take.py "$example"/scene/scripts/
 cd "$example/scene"
 
 python scripts/prep_rocks.py
@@ -46,7 +47,7 @@ cp shaders/alpine_terrain_v1.slang shaders/alpine_terrain.slang
 python scripts/build_scene.py
 
 mkdir -p takes
-vork take publish scene_live.json --output takes/rockfall_v2.vtake > takes/publish_v2.json
+vork take publish --ticks scene_live.json --output takes/rockfall_v2.vtake > takes/publish_v2.json
 python scripts/make_play.py scene_live.json takes/publish_v2.json takes/rockfall_v2.vtake play.json work/rigid_result.json
 python scripts/extract_impacts.py takes/rockfall_v2.vtake work/body_manifest.json work/impacts_v2.json
 python scripts/update_play_cameras.py
@@ -58,6 +59,8 @@ python scripts/build_play_v2.py
 python scripts/build_play_v3.py
 python scripts/build_audio.py work/impacts_v2.json play.json audio/rockfall_mix.wav
 ```
+
+The rigid publish uses `--ticks` for tick-resolved motion analysis. To reproduce the original film with vork 0.9.0, omit that flag. That version records every solver tick by default.
 
 The fetch is 91 files from Poly Haven, 190 MB: ten rock models and two cliff models as glTF with their 2k maps, eight
 2k texture sets and one 4k HDRI (see the [credits](CREDITS.md)). Everything the scripts write (`work/`, `takes/`,

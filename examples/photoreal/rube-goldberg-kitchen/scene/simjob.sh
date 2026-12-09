@@ -3,7 +3,7 @@
 set -e
 S=$1; shift
 t0=$(date +%s)
-vork take publish $S.json --output $S.vtake > $S.gen.json 2> $S.publish.log || { tail -40 $S.publish.log; exit 1; }
+vork take publish --ticks $S.json --output $S.vtake > $S.gen.json 2> $S.publish.log || { tail -40 $S.publish.log; exit 1; }
 t1=$(date +%s)
 grep -v 'ETA' $S.publish.log | tail -12
 echo "PUBLISH_SECONDS $((t1-t0))"

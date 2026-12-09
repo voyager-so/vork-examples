@@ -7,7 +7,7 @@ D=$1; N=$2; shift 2
 cd "$D"; ln -sfn ../tex tex
 mkdir -p ../../generated renders
 t0=$(date +%s.%N)
-vork take publish live.json --output /tmp/$N.vtake > publish.json 2> publish.full.log
+vork take publish --ticks live.json --output /tmp/$N.vtake > publish.json 2> publish.full.log
 rc=$?
 t1=$(date +%s.%N)
 grep -v '^take publish: tick' publish.full.log > publish.log; tail -3 publish.full.log | grep tick >> publish.log; rm -f publish.full.log

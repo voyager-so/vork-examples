@@ -18,15 +18,18 @@ Frame labels use the simulation clock. The film starts at frame 10. The gallery 
 
 ## Build the scene
 
-Use vork 0.9.0 on Linux with an NVIDIA GPU, Python 3, NumPy, Pillow and FFmpeg. Start at the repository root in a Python environment. The repository fetcher verifies all 185 files against the pinned sizes and SHA-256 hashes. The film's fetch script then stages its selection from that cache into `generated/assets/`. It also writes its own credits, so the last command in this block restores the gallery credits in a fresh clone.
+Use vork 0.9.1 or newer on Linux with an NVIDIA GPU, Python 3, NumPy, Pillow and FFmpeg. Start at the repository root in a Python environment. The repository fetcher verifies all 185 files against the pinned sizes and SHA-256 hashes. The film's fetch script then stages its selection from that cache into `generated/assets/`. It also writes its own credits, so the last command in this block restores the gallery credits in a fresh clone.
 
 ```sh
 python3 -m pip install numpy Pillow
 python3 tools/fetch_assets.py examples/photoreal/rockfall-2
+cp tools/rigid_take.py examples/photoreal/rockfall-2/scene/
 cd examples/photoreal/rockfall-2
 python3 scene/fetch_assets.py
 git restore -- CREDITS.md
 ```
+
+The rigid publish uses `--ticks` for tick-resolved motion analysis. To reproduce the original film with vork 0.9.0, omit that flag. That version records every solver tick by default.
 
 Run the remaining commands from this example's directory, in order.
 
@@ -50,7 +53,7 @@ bash scene/publish_dust.sh
 python3 scene/build_play.py --dust-ext 0.026
 ```
 
-The rigid wrapper runs `vork take publish generated/rigid_live.json --output /tmp/rockfall_v4.vtake`, records the reply and copies the take into `generated/takes/`. The rocks, fence, barriers and cairn advance in steps of 1/240 s. The third cut reuses the second cut's rigid and dust takes. Reproducing the motion exactly requires the same GPU model and vork build used to publish the rigid take, an NVIDIA L40S with vork 0.9.0. On another GPU, including an L4, the fall can differ, changing which impacts the cameras see and which impulses drive the dust and sound.
+The rigid wrapper runs `vork take publish --ticks generated/rigid_live.json --output /tmp/rockfall_v4.vtake`, records the reply and copies the take into `generated/takes/`. The rocks, fence, barriers and cairn advance in steps of 1/240 s. The third cut reuses the second cut's rigid and dust takes. Reproducing the motion exactly requires the same GPU model and vork build used to publish the rigid take, an NVIDIA L40S with vork 0.9.0. On another GPU, including an L4, the fall can differ, changing which impacts the cameras see and which impulses drive the dust and sound.
 
 ## Render the film
 

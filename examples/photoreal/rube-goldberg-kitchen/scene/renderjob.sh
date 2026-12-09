@@ -7,7 +7,7 @@ S=$1; P=$2; OUT=$3; shift 3
 t0=$(date +%s)
 mkdir -p $OUT
 want=$(python3 -c "import json;print(json.load(open('$S.gen.json'))['generation'])")
-vork take publish $S.json --output $S.vtake > /tmp/gen.json 2> /tmp/publish.log || { tail -30 /tmp/publish.log; exit 1; }
+vork take publish --ticks $S.json --output $S.vtake > /tmp/gen.json 2> /tmp/publish.log || { tail -30 /tmp/publish.log; exit 1; }
 got=$(python3 -c "import json;print(json.load(open('/tmp/gen.json'))['generation'])")
 echo "PUBLISH_SECONDS $(( $(date +%s)-t0 )) generation $got (pinned $want)"
 python3 digest.py $S /tmp/digest.json

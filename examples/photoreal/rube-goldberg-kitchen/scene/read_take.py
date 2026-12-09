@@ -1,14 +1,13 @@
 """Read per-body columns from a native vork take (footer JSON index + raw f32 columns)."""
-import json, struct, sys
+import json, sys
 from pathlib import Path
 import numpy as np
+import rigid_take
 
 
 def read_take(stem):
     raw = Path(stem + '.vtake').read_bytes()
-    assert raw[-8:] == b'VTAKE001'
-    index = struct.unpack_from('<Q', raw, len(raw) - 16)[0]
-    footer = json.loads(raw[index:-16])
+    footer = rigid_take.footer(raw)
     pieces = json.loads(Path(stem + '.pieces.json').read_text())
     labels = json.loads(Path(stem + '.labels.json').read_text())
     data = {}
@@ -20,8 +19,7 @@ def read_take(stem):
             blocks = []
             for row in rows:
                 c = next(c for c in row['columns'] if c['array']['semantic'] == key)
-                n = c['array']['components']
-                blocks.append(np.frombuffer(raw, '<f4', c['array']['count'] * n, c['offset']).reshape(-1, n))
+                blocks.append(rigid_take.array(raw, c))
             cols[key] = np.stack(blocks)
         for slot, i in enumerate(p['id']):
             data[labels[i]] = dict(times=times, pos=cols['TRANSLATION'][:, slot, :], vel=cols['velocity'][:, slot, :],

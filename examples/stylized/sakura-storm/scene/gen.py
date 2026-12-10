@@ -607,9 +607,9 @@ if NG:
         put(f"g{k}_r", np.tile(np.float32([0, 0, 0, 1]), (n, 1)), "vec4")
         put(f"g{k}_c", gtint[m].astype(np.float32), "vec3")
         put(f"g{k}_b", np.c_[gxz[m, 0], gxz[m, 1], gyaw[m], rng.random(n)].astype(np.float32), "vec4")
-        grass_programs[f"grass_wind{k}"] = {"file": "shaders/grass_wind.slang", "schedule": "frame", "dispatch": n,
-                                            "bindings": {"base": f"g{k}_b", "rotation": f"g{k}_r"}}
-        grass_materials[f"grass_wind{k}"] = {"program": f"grass_wind{k}", "inputs": {"wind": WIND.tolist()}}
+        grass_programs[f"grass_wind{k}"] = {"file": "shaders/grass_wind.slang", "schedule": "frame", "dispatch": n}
+        grass_materials[f"grass_wind{k}"] = {"program": f"grass_wind{k}", "inputs": {
+            "wind": WIND.tolist(), "base": {"buffer": f"g{k}_b"}, "rotation": {"buffer": f"g{k}_r"}}}
         nodes.append({"type": "mesh", "name": f"grass{k}", "geometry": f"grass{k}", "materials": ["grass"], "pass_index": 6, "visible_shadow": False,
                       "instances": {"attributes": {"TRANSLATION": f"g{k}_t", "ROTATION": f"g{k}_r", "SCALE": f"g{k}_s", "tint": f"g{k}_c"}}})
 
@@ -649,7 +649,17 @@ materials = {
     "bark": {"program": "bark", "inputs": {**common, "bark": {"image": "bark"}, "lit_col": lin("#C07C52"), "shade_col": lin("#523645")}},
     "petal": {"program": "petal", "double_sided": True, "inputs": {"sun_dir": sd, "lit_col": lin("#FFF1E2"), "glow_col": lin("#FFCDD0"), "shade_col": lin("#C285B0"),
               "tint": {"attribute": "tint"}}},
-    "petal_wind": {"program": "petals_sim", "inputs": {"wind": WIND.tolist(), "cam": cam[0].tolist(), "life": LIFE,
+    "petal_wind": {"program": "petals_sim", "inputs": {"home": {"buffer": "p_home"},
+        "param": {"buffer": "p_param"},
+        "extra": {"buffer": "p_extra"},
+        "flow": {"buffer": "p_flow"},
+        "flowpar": {"buffer": "p_flowpar"},
+        "flowq": {"buffer": "p_flowq"},
+        "height": {"buffer": "p_height"},
+        "translation": {"buffer": "p_t"},
+        "rotation": {"buffer": "p_r"},
+        "scale": {"buffer": "p_s"},
+        "wind": WIND.tolist(), "cam": cam[0].tolist(), "life": LIFE,
                    "px_rad": float(2 * np.arctan(18.0 / 24.0) / RESOLUTION[0]), "min_px": 1.7,
                    "hmap": [float(hxs[0]), float(hzs[0]), float(hcell)], "hmap_w": float(HW), "flow_pts": float(NPTS)}},
 }
@@ -674,9 +684,7 @@ for base, flutter in (("blossom", ".035"), ("bark", "0.")) if NSWAY else ():
     programs[base + "_sway"] = {"file": f"shaders/{base}_sway.slang"}
 programs.update(grass_programs)
 programs.update({n: {"file": f"shaders/{n}.slang"} for n in ("grass", "comp_shaftsrc", "comp_shafts", "comp_merge", "comp_bright", "comp_blur", "comp_finish")})
-programs["petals_sim"] = {"file": "shaders/petals_sim.slang", "schedule": "frame", "dispatch": NP,
-                          "bindings": {"home": "p_home", "param": "p_param", "extra": "p_extra", "flow": "p_flow", "flowpar": "p_flowpar", "flowq": "p_flowq", "height": "p_height",
-                                       "translation": "p_t", "rotation": "p_r", "scale": "p_s"}}
+programs["petals_sim"] = {"file": "shaders/petals_sim.slang", "schedule": "frame", "dispatch": NP}
 images = {"blossom_atlas": {"file": "prepared/blossom_atlas.png"}, "bark": {"file": "prepared/bark_diff.jpg"},
           "grass_blades": {"file": "prepared/grass_diff.png"}}
 materials.update(grass_materials)

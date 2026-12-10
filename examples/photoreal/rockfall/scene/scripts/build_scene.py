@@ -1148,7 +1148,7 @@ def main():
             "collider": colliders,
         },
     }
-    rigid_req_p = WORK / "rigid_req.json"
+    rigid_req_p = ROOT / "rigid_req.json"
     rigid_reply_p = ROOT / "rigid_reply.json"
     rigid_req_p.write_text(json.dumps(rigid_req))
     print(f"Running vork sim rigid with {len(bodies)} bodies and {len(colliders)} colliders (dt=1/480)...")

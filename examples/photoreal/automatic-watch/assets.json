@@ -1,0 +1,127 @@
+{
+  "assets": [
+    {
+      "id": "watch-ticking-contact-mic",
+      "file": "audio/watch-ticking-contact-mic.mp3",
+      "url": "https://cdn.freesound.org/previews/478/478738_10201334-hq.mp3",
+      "sha256": "57631f6d10c2496d1f06041bb6f7a6dca9b01cfcda9996acaba4a31956db94c2",
+      "bytes": 1118976,
+      "license": "CC0-1.0",
+      "creator": "Astounded",
+      "source": "https://freesound.org/people/Astounded/sounds/478738/",
+      "attribution": "watch-ticking-contact-mic.wav by Astounded",
+      "modifications": "single ticks of a real 28,800 vph watch, laid on the simulated tick times"
+    },
+    {
+      "id": "pocket-watch-ticking-and-winding",
+      "file": "audio/pocket-watch-ticking-and-winding.mp3",
+      "url": "https://cdn.freesound.org/previews/847/847217_9813501-hq.mp3",
+      "sha256": "1055e4d7454e91f3c14c994509f58485aa77689042922376875b1fdae3776ea7",
+      "bytes": 2374560,
+      "license": "CC0-1.0",
+      "creator": "apintofmild",
+      "source": "https://freesound.org/people/apintofmild/sounds/847217/",
+      "attribution": "Antique Pocket Watch Ticking and Winding by apintofmild",
+      "modifications": "the click dropping behind a ratchet tooth"
+    },
+    {
+      "id": "stopwatch-winding",
+      "file": "audio/stopwatch-winding.mp3",
+      "url": "https://cdn.freesound.org/previews/353/353108_2247456-hq.mp3",
+      "sha256": "11c35627093ed393f1f75878a01fddbbd6923bbdd6524af07d46d8a7fd73425d",
+      "bytes": 363000,
+      "license": "CC0-1.0",
+      "creator": "Kinoton",
+      "source": "https://freesound.org/people/Kinoton/sounds/353108/",
+      "attribution": "Analog Stopwatch Winding by Kinoton",
+      "modifications": "bright part of the ratchet and claw clicks"
+    },
+    {
+      "id": "micrometer-clicking",
+      "file": "audio/micrometer-clicking.mp3",
+      "url": "https://cdn.freesound.org/previews/639/639574_9813501-hq.mp3",
+      "sha256": "6352c97a9ce5c2ee4c125eeb26488e4b73229c77d177e8e5b2777e9dafd423c3",
+      "bytes": 1162464,
+      "license": "CC0-1.0",
+      "creator": "apintofmild",
+      "source": "https://freesound.org/people/apintofmild/sounds/639574/",
+      "attribution": "Micrometer Clicking by apintofmild",
+      "modifications": "the claws of the pawl lever dropping over the teeth of the pawl wheel"
+    },
+    {
+      "id": "spinner-close",
+      "file": "audio/spinner-close.mp3",
+      "url": "https://cdn.freesound.org/previews/398/398202_6070740-hq.mp3",
+      "sha256": "99a163ef6c4fdd41ded6f939d948a412ce41ce88a4c9a7588736821fb08b24aa",
+      "bytes": 1202976,
+      "license": "CC0-1.0",
+      "creator": "softwalls",
+      "source": "https://freesound.org/people/softwalls/sounds/398202/",
+      "attribution": "spinner toy. Extremely close record by softwalls",
+      "modifications": "a small ball bearing spinning: the rotor on its bearing"
+    },
+    {
+      "id": "Aileron-Regular",
+      "file": "fonts/Aileron-Regular.otf",
+      "url": "https://dotcolon.net/files/fonts/aileron_0102.zip",
+      "sha256": "2762f4fc2ebad8323264aea52ffa2260b86c9677493d3ce2dc4f34e5851d2aa2",
+      "bytes": 27644,
+      "license": "CC0-1.0",
+      "creator": "dotcolon (Sora Sagano)",
+      "source": "https://dotcolon.net/fonts/aileron/",
+      "attribution": "Aileron Regular 0.102 by dotcolon (Sora Sagano)",
+      "modifications": "dial printing",
+      "zip_member": "Aileron-Regular.otf"
+    },
+    {
+      "id": "Aileron-Bold",
+      "file": "fonts/Aileron-Bold.otf",
+      "url": "https://dotcolon.net/files/fonts/aileron_0102.zip",
+      "sha256": "750ed54a5aa461dc7fd25ae86f6d555778801e2c2bbc83bb524d7e4f4d1e5017",
+      "bytes": 29196,
+      "license": "CC0-1.0",
+      "creator": "dotcolon (Sora Sagano)",
+      "source": "https://dotcolon.net/fonts/aileron/",
+      "attribution": "Aileron Bold 0.102 by dotcolon (Sora Sagano)",
+      "modifications": "engraved lettering, dial name, on-part labels",
+      "zip_member": "Aileron-Bold.otf"
+    },
+    {
+      "id": "Aileron-Heavy",
+      "file": "fonts/Aileron-Heavy.otf",
+      "url": "https://dotcolon.net/files/fonts/aileron_0102.zip",
+      "sha256": "a6ae98e4a64cc123b52ca7e3111f2c53d4090f353ee332e4f1f666a7440ed63e",
+      "bytes": 30060,
+      "license": "CC0-1.0",
+      "creator": "dotcolon (Sora Sagano)",
+      "source": "https://dotcolon.net/fonts/aileron/",
+      "attribution": "Aileron Heavy 0.102 by dotcolon (Sora Sagano)",
+      "modifications": "captions",
+      "zip_member": "Aileron-Heavy.otf"
+    },
+    {
+      "id": "studio_small_08_2k",
+      "file": "hdri/studio_small_08_2k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/2k/studio_small_08_2k.exr",
+      "sha256": "94be57ef5d7f987c699bf54c993eedfac73f859ea070144c8e761b7a21e80391",
+      "bytes": 3766354,
+      "license": "CC0-1.0",
+      "creator": "Sergej Majboroda (Poly Haven)",
+      "source": "https://polyhaven.com/a/studio_small_08",
+      "attribution": "Studio Small 08 by Sergej Majboroda (Poly Haven)",
+      "modifications": "dim surround reflected in flanks and bevels in the studio shots"
+    },
+    {
+      "id": "potsdamer_platz_2k",
+      "file": "hdri/potsdamer_platz_2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/potsdamer_platz_2k.hdr",
+      "sha256": "bd71819f767a03f1342aa4c1abb56dbed7bd53c6b9ce414184366267dc9d8320",
+      "bytes": 6042302,
+      "license": "CC0-1.0",
+      "creator": "Greg Zaal (Poly Haven)",
+      "source": "https://polyhaven.com/a/potsdamer_platz",
+      "attribution": "Potsdamer Platz by Greg Zaal (Poly Haven)",
+      "modifications": "the street behind and around the watch in the opening shot"
+    }
+  ]
+}

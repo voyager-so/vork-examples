@@ -54,6 +54,106 @@
     ]
   },
   {
+    "slug": "automatic-watch",
+    "title": "Automatic Watch",
+    "category": "photoreal",
+    "tags": [
+      "horology",
+      "macro",
+      "contact simulation",
+      "path tracing",
+      "word-highlighted captions"
+    ],
+    "poster": "examples/photoreal/automatic-watch/media/poster.jpg",
+    "clip": "examples/photoreal/automatic-watch/media/film-vertical-share.mp4",
+    "shots": [
+      {
+        "id": "a_wrist",
+        "title": "Wrist",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/a_wrist.jpg"
+        }
+      },
+      {
+        "id": "b1_rotor",
+        "title": "Rotor",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/b1_rotor.jpg"
+        }
+      },
+      {
+        "id": "b2_gravity",
+        "title": "Gravity",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/b2_gravity.jpg"
+        }
+      },
+      {
+        "id": "c1_drive",
+        "title": "Drive",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/c1_drive.jpg"
+        }
+      },
+      {
+        "id": "c2_hooks",
+        "title": "Hooks",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/c2_hooks.jpg"
+        }
+      },
+      {
+        "id": "c3_oneway",
+        "title": "Oneway",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/c3_oneway.jpg"
+        }
+      },
+      {
+        "id": "d1_coil",
+        "title": "Coil",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/d1_coil.jpg"
+        }
+      },
+      {
+        "id": "d2_day",
+        "title": "Day",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/d2_day.jpg"
+        }
+      },
+      {
+        "id": "d3_slip",
+        "title": "Slip",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/d3_slip.jpg"
+        }
+      },
+      {
+        "id": "e1_train",
+        "title": "Train",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/e1_train.jpg"
+        }
+      },
+      {
+        "id": "e2_tick",
+        "title": "Tick",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/e2_tick.jpg"
+        }
+      },
+      {
+        "id": "e3_hands",
+        "title": "Hands",
+        "media": {
+          "poster": "examples/photoreal/automatic-watch/media/e3_hands.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "critter-cam",
     "title": "Critter cam",
     "category": "photoreal",

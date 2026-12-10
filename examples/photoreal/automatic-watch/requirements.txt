@@ -1,0 +1,9 @@
+numpy
+scipy
+pillow
+shapely
+mapbox-earcut
+manifold3d
+fonttools
+soundfile
+pyloudnorm

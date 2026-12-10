@@ -1,0 +1,9 @@
+This watch is powered by the movement of your arm.
+
+Inside is a heavy half-moon of metal on a bearing. When your arm moves, it doesn't. Gravity holds it down, and the watch turns around it.
+
+That spin drives this little lever. It has two hooks: one pulls, one pushes. So whichever way the weight turns, this wheel only goes one way. Forward.
+
+Swing by swing, it coils a spring. A day on your wrist stores two days of power. And when it's full, the spring slips instead of snapping.
+
+Then that spring is let out one tick at a time, eight times a second, and that's what moves the hands.

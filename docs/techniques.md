@@ -60,3 +60,6 @@
 | Smoke driven by rigid impacts | Rockfall 2 reads the rigid take, locates collisions and fast bouncers, and emits 774 pulses into a second, replayable smoke simulation. [Motion extraction](../examples/photoreal/rockfall-2/scene/extract_motion.py) · [Dust producer](../examples/photoreal/rockfall-2/scene/build_dust.py) |
 | Embedding scanned scree | Rockfall 2 lowers 1,245 scattered rocks into the flank by about 42% of their radius and shades them to match the slope. [Placement](../examples/photoreal/rockfall-2/scene/build_play.py) · [Rock shader](../examples/photoreal/rockfall-2/scene/shaders/rock_detail.slang) |
 | Bidirectional automatic winding | The rotor drives an eccentric and two sprung claws. Their contacts determine the advance and recoil of a single pawl wheel. [Automatic Watch](../examples/photoreal/automatic-watch/) |
+
+- [Red-Dwarf Terminator](../examples/photoreal/red-dwarf-terminator/) uses the visible fraction of a fixed star to place frost and vegetation, then develops scene-linear EXRs with a custom highlight curve.
+- [Forest Moon](../examples/photoreal/forest-moon/) combines instanced thin-walled stalks, height fog and compositor steam with an analytic ringed planet in the environment shader.

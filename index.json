@@ -229,6 +229,19 @@
     ]
   },
   {
+    "slug": "forest-moon",
+    "title": "Forest Moon",
+    "category": "photoreal",
+    "tags": [
+      "path tracing",
+      "procedural vegetation",
+      "height fog",
+      "planetary environment"
+    ],
+    "poster": "examples/photoreal/forest-moon/media/poster.jpg",
+    "clip": "examples/photoreal/forest-moon/media/film-share.mp4"
+  },
+  {
     "slug": "heist",
     "title": "Heist",
     "category": "photoreal",
@@ -382,6 +395,19 @@
         }
       }
     ]
+  },
+  {
+    "slug": "red-dwarf-terminator",
+    "title": "Red-Dwarf Terminator",
+    "category": "photoreal",
+    "tags": [
+      "path tracing",
+      "procedural vegetation",
+      "height fog",
+      "planetary environment"
+    ],
+    "poster": "examples/photoreal/red-dwarf-terminator/media/poster.jpg",
+    "clip": "examples/photoreal/red-dwarf-terminator/media/film-share.mp4"
   },
   {
     "slug": "rockfall",

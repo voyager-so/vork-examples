@@ -661,7 +661,11 @@ materials = {
         "scale": {"buffer": "p_s"},
         "wind": WIND.tolist(), "cam": cam[0].tolist(), "life": LIFE,
                    "px_rad": float(2 * np.arctan(18.0 / 24.0) / RESOLUTION[0]), "min_px": 1.7,
-                   "hmap": [float(hxs[0]), float(hzs[0]), float(hcell)], "hmap_w": float(HW), "flow_pts": float(NPTS)}},
+                   "hmap": [float(hxs[0]), float(hzs[0]), float(hcell)], "hmap_w": float(HW), "flow_pts": float(NPTS),
+                   "home": {"buffer": "p_home"}, "param": {"buffer": "p_param"}, "extra": {"buffer": "p_extra"},
+                   "flow": {"buffer": "p_flow"}, "flowpar": {"buffer": "p_flowpar"}, "flowq": {"buffer": "p_flowq"},
+                   "height": {"buffer": "p_height"}, "translation": {"buffer": "p_t"},
+                   "rotation": {"buffer": "p_r"}, "scale": {"buffer": "p_s"}}},
 }
 programs = {n: {"file": f"shaders/{n}.slang"} for n in ("terrain", "blossom", "bark", "petal", "sky", "comp_ink")}
 SWAY = """float3 displace(DisplacementContext ctx, Inputs inputs) {

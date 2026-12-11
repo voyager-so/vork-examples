@@ -1,7 +1,9 @@
 # vork examples
 
-[vork](https://github.com/voyager-so/vork) is a headless GPU renderer. Describe a scene in JSON, then render a frame or a sequence from the command line.
-Fork an example to change its camera, lighting or materials yourself or with a coding agent.
+[vork](https://vork.world) is the 3D, VFX and motion graphics engine for AI agents. These are complete shots written as code.
+Fork one and change its camera, lighting or materials, yourself or with a coding agent.
+
+[vork.world](https://vork.world) · [Engine on GitHub](https://github.com/voyager-so/vork) · [Render your first frame](docs/getting-started.md)
 
 <!-- gallery:start -->
 <table>

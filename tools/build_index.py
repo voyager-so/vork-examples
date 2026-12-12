@@ -25,6 +25,8 @@ def credits(data):
         link = LICENCES.get(licence)
         if licence == "fal-generated":
             link = asset["terms_url"]
+        if licence in {"MIT", "CMU motion capture"}:
+            link = asset["license_url"]
         if licence == "CC-BY":
             link = asset["license_url"]
             licence = "CC BY (version unspecified)"
@@ -84,7 +86,11 @@ def main():
                     media["clip"] = clip.relative_to(ROOT).as_posix()
                 entry["shots"].append({"id": shot["id"], "title": shot["title"], "media": media})
         entries.append(entry)
-        (folder / "CREDITS.md").write_text(credits(data))
+        text = credits(data)
+        notices = folder / "NOTICES.md"
+        if notices.is_file():
+            text += "\n" + notices.read_text()
+        (folder / "CREDITS.md").write_text(text)
     gallery = ["<table>"]
     for i in range(0, len(entries), 3):
         gallery.append("<tr>")

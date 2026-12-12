@@ -2,6 +2,7 @@
 
 | Technique | Where to look |
 | --- | --- |
+| Crowd animation | [Penn Station](../examples/photoreal/penn-station/) retargets walking cycles to a crowd of 683. [Crystal Palace](../examples/photoreal/crystal-palace/) combines arm gestures with walking routes around the fountain. |
 | Custom fisheye and rolling shutter | In [Critter cam's lens](../examples/photoreal/critter-cam/scene/shaders/fisheye.slang), screen radius sets ray angle for a 150° horizontal field of view. Per-frame yaw, pitch and roll rates turn the ray according to its row. |
 | Fog and volumes | The [forest fog shader](../examples/photoreal/critter-cam/scene/shaders/fog.slang) reduces density with height. A box encloses the run and climb. Forward scattering makes the low sun visible between the trees. |
 | Alpha-cut foliage | [Critter cam preparation](../examples/photoreal/critter-cam/scene/prep.py) finds connected regions in opacity atlases. The [generator](../examples/photoreal/critter-cam/scene/gen.py) bends cards, assigns the matching colour and opacity coordinates, and instances them across the floor and canopy. |

@@ -1,0 +1,49 @@
+- [Commons — Pennsylvania_Station%2C_NYC%2C_Waiting_Room%2C_Cassatt_Statue.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d1/Pennsylvania_Station%2C_NYC%2C_Waiting_Room%2C_Cassatt_Statue.jpg) • date unverified
+- [Commons — Brooklyn_Museum_-_Pennsylvania_Station_Excavation_-_George_Wesley_Bellows_-_overall.jpg](https://upload.wikimedia.org/wikipedia/commons/9/91/Brooklyn_Museum_-_Pennsylvania_Station_Excavation_-_George_Wesley_Bellows_-_overall.jpg) • date unverified
+- [Commons — Excavation_Penn_Station_Ernest_Lawson_1906.jpeg](https://upload.wikimedia.org/wikipedia/commons/2/25/Excavation_Penn_Station_Ernest_Lawson_1906.jpeg) • date unverified
+- [Commons — Pennstation1910.jpg](https://upload.wikimedia.org/wikipedia/commons/1/11/Pennstation1910.jpg) • date unverified
+- [Commons — Penn_station.png](https://upload.wikimedia.org/wikipedia/commons/a/ae/Penn_station.png) • date unverified
+- [Commons — NYP_LOC4.jpg](https://upload.wikimedia.org/wikipedia/commons/5/50/NYP_LOC4.jpg) • date unverified
+- [Commons — Penn_Station_demolition%2C_June_25%2C_1966.jpg](https://upload.wikimedia.org/wikipedia/commons/6/6d/Penn_Station_demolition%2C_June_25%2C_1966.jpg) • date unverified
+- [Commons — PennsylvaniaStationNYStairs_02.JPG](https://upload.wikimedia.org/wikipedia/commons/a/ab/PennsylvaniaStationNYStairs_02.JPG) • date unverified
+- [Commons — Penn_NY_original_floor.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a8/Penn_NY_original_floor.jpg) • date unverified
+- [Commons — Penn_stationimg023.jpg](https://upload.wikimedia.org/wikipedia/commons/9/97/Penn_stationimg023.jpg) • date unverified
+- [Library of Congress — Track level and concourses, Penn. [Pennsylvania] Station, New York, N.Y.](https://www.loc.gov/item/2016815391/) • ['c[between 1905 and 1915]']
+- [Library of Congress — Pennsylvania Station, 370 Seventh Avenue (from West 31st to West 33rd Streets between 7th and 8th Avenues), New York County, NY](https://www.loc.gov/item/ny0411/) • ['Documentation compiled after 1933']
+- [HABS NY-0411 file 1](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119989pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 2](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119990pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 3](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119991pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 4](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119992pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 5](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119993pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 6](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119994pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 7](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119995pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 8](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119996pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 9](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119997pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 10](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119998pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 11](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119999pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 12](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120000pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 13](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120001pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 14](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120002pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 15](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120003pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 16](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120004pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 17](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120005pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 18](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120006pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 19](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120007pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 20](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120008pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 21](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120009pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 22](https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/120010pv.jpg) • bw_photos • documentation after 1933
+- [HABS NY-0411 file 23](https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny0400/ny0411/data/ny0411data.pdf) • data • documentation after 1933
+- [Berenice Abbott, Penn. Station, Interior, NYPL](https://old-digitalcollections.nypl.org/items/931a85d0-9992-013a-0d12-0242ac110003) • date unverified
+- [plan.png](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Pennsylvania_Station_New_York_street_level_floor_plan.png/960px-Pennsylvania_Station_New_York_street_level_floor_plan.png) • Commons thumbnail
+- [Moynihan.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Moynihan_Train_Hall_interior%2C_Dec_27_2022.jpg/960px-Moynihan_Train_Hall_interior%2C_Dec_27_2022.jpg) • Commons thumbnail
+
+Local comparison sources only
+- [Gabrielm199, 21 January 2010, Grand Central interior](https://commons.wikimedia.org/wiki/File:GCT_video.webm)
+- [Union Station, Washington, seated passengers](https://www.loc.gov/item/2013651416/)
+- [Grand Central print, disqualified](https://www.loc.gov/item/2003673554/)
+- [Station control 0, Newyork_grandcentralterminal.jpg](https://upload.wikimedia.org/wikipedia/commons/b/b3/Newyork_grandcentralterminal.jpg) • Commons, judging only
+- [Station control 1, Grand_Central_Terminal_main_concourse.jpg](https://upload.wikimedia.org/wikipedia/commons/0/0a/Grand_Central_Terminal_main_concourse.jpg) • Commons, judging only
+- [Station control 2, Main_concourse,_Grand_Central_Terminal.jpg](https://upload.wikimedia.org/wikipedia/commons/f/fe/Main_concourse%2C_Grand_Central_Terminal.jpg) • Commons, judging only
+- [Station control 3, Moynihan_Train_Hall_interior,_Dec_27_2022.jpg](https://upload.wikimedia.org/wikipedia/commons/9/9d/Moynihan_Train_Hall_interior%2C_Dec_27_2022.jpg) • Commons, judging only
+- [[Train station crowded with servicemen and women and a large U.S. flag]](https://www.loc.gov/item/2016680420/) • Library of Congress • ['[1943]']
+- [New York, New York. Concourse at the Pennsylvania railroad station](https://www.loc.gov/item/2017835483/) • Library of Congress • ['1942 Aug.?']

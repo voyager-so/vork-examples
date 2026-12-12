@@ -169,6 +169,19 @@
     "poster": "examples/photoreal/critter-cam/media/poster.jpg"
   },
   {
+    "slug": "crystal-palace",
+    "title": "Crystal Palace",
+    "category": "photoreal",
+    "tags": [
+      "path tracing",
+      "architectural reconstruction",
+      "crowds",
+      "motion capture"
+    ],
+    "poster": "examples/photoreal/crystal-palace/media/poster.jpg",
+    "clip": "examples/photoreal/crystal-palace/media/film-share.mp4"
+  },
+  {
     "slug": "domino-mural",
     "title": "Domino Mural",
     "category": "photoreal",
@@ -395,6 +408,19 @@
         }
       }
     ]
+  },
+  {
+    "slug": "penn-station",
+    "title": "Penn Station",
+    "category": "photoreal",
+    "tags": [
+      "path tracing",
+      "architectural reconstruction",
+      "crowds",
+      "motion capture"
+    ],
+    "poster": "examples/photoreal/penn-station/media/poster.jpg",
+    "clip": "examples/photoreal/penn-station/media/film-share.mp4"
   },
   {
     "slug": "red-dwarf-terminator",

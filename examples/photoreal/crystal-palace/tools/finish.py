@@ -1,0 +1,43 @@
+from pathlib import Path
+import subprocess as sp
+
+for label, opt in [("", ["-crf", "15"]), ("-share", ["-b:v", "3800k"])]:
+    sp.run(
+        [
+            "ffmpeg",
+            "-loglevel",
+            "error",
+            "-y",
+            "-framerate",
+            "24",
+            "-i",
+            "renders/frames/%06d.png",
+            "-i",
+            "generated/mix.wav",
+            "-filter_complex_threads",
+            "6",
+            "-filter_complex_script",
+            "tools/grade.txt",
+            "-map",
+            "[graded]",
+            "-map",
+            "1:a",
+            "-colorspace",
+            "bt709",
+            "-c:v",
+            "libx264",
+            "-threads",
+            "8",
+            "-preset",
+            "fast",
+            *opt,
+            "-c:a",
+            "aac",
+            "-b:a",
+            "160k",
+            "-movflags",
+            "+faststart",
+            "renders/film" + label + ".mp4",
+        ],
+        check=True,
+    )
